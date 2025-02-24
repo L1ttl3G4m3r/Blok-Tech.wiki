@@ -20,4 +20,13 @@ In deze week heb ik ook nagedacht over welke kant van coderen ik nou liever zou 
 In week 3 zijn we begonnen met het maken van groepen en zijn we dan ook meteen begonnen met onze eerste idee generatie. Deze ideeën staan duidelijk uitgelegd in onze read.me. Dit omdat wij dit gezamenlijk hebben besproken en bedacht. Deze informatie vind je onder het kopje Documentatie.
 
 Vervolgens kregen wij de opdracht om 5 job stories te schrijven t.b.v. de gebruiker om zo gezamenlijk tot een list of requirements te kunnen komen. Bij deze de 5 job stories waar ik op ben gekomen:
-* test
+* **Levens inspiratie**:
+Wanneer ik een tattoo overweeg, wil ik op basis van mijn levensfase suggesties krijgen, zodat mijn tattoo niet alleen bij mijn smaak, maar ook bij mijn persoonlijke groei past.
+* **Onconventionele tattoo-plaatsing**:
+Wanneer ik een unieke tattoo wil, wil ik suggesties krijgen voor minder gebruikelijke lichaamsplekken en hoe die het ontwerp beïnvloeden, zodat ik een opvallende en persoonlijke keuze kan maken.
+* **Geschikte artiest vinden**:
+Wanneer ik een tattoo ontwerp heb dat ik mooi vind, wil ik kunnen zien welke tattoo-artiesten gespecialiseerd zijn in deze stijl, zodat ik de juiste persoon kan kiezen om mijn idee tot leven te brengen.
+* **Betekenisvolle tattoo ontwerpen**:
+Wanneer ik een tattoo wil laten zetten met een persoonlijke betekenis, wil ik geholpen worden met het vertalen van mijn verhaal naar een passend ontwerp, zodat mijn tattoo echt iets voor mij betekent.
+* **Twijfels wegnemen**:
+Wanneer ik moeite heb met het kiezen van een tattoo, wil ik verschillende stijlen en ideeën kunnen vergelijken, zodat ik zeker weet dat mijn keuze bij mij past en ik hier geen spijt van krijg.
