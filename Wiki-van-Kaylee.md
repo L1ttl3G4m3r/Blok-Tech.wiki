@@ -1,0 +1,22 @@
+Welkom bij de Wiki pagina van Kaylee. Hierin schrijf ik mijn vooruitgangen en iteraties. Bij vragen of onduidelijkheden hoor ik het graag.
+
+Veel annotaties zijn gemaakt in Goodnotes. Hier de link: <a href scr="https://share.goodnotes.com/s/v0llwUKun51bNXlygKV1sJ">Goodnotes</a>
+
+## Week 1
+In week 1 heb ik mij aangesloten bij de lessen die voornamelijk gingen over herhaling van JavaScript en desbetreffende kennis die je na deze week zou moeten beheersen. Zo kreeg ik de opdracht om opdrachten hierbij te maken en deze heb ik uitegewerkt in Scrimba. Hierbij dan ook de link naar mijn Scrimba account met mijn scrims hierin: <a href src="https://scrimba.com/@L1ttl3G4m3r:scrims">Scrimba account</a>
+
+Hier ben ik dan ook thuis mee verder aan de slag gegaan, omdat er in de les geen tijd meer voor was.
+
+
+Na de basis uitleg ben ik verder informatie gaan verschaffen over API's en hoe en wat een json bestand is. Hier heb ik geen aantekeningen van hoeven te maken.
+
+## Week 2
+Over week 2 heb ik een aantal aantekeningen gemaakt te vinden in bovenstaande link naar Goodnotes. Verder ben ik aan de slag gegaan met de eerste opzet voor de webserver en de eerste documenten voor het gezamenlijke project. Hier heb ik een soort template van gemaakt dat als ik samen ga werken in het team wij gemakkelijk dingen kunnen aanpassen. Hierbij heb ik ook meteen gecheckt of het uiteindelijk natuurlijk werkt, anders hebben we er uiteindelijk alsnog niks aan.
+
+In deze week heb ik ook nagedacht over welke kant van coderen ik nou liever zou willen doen en toen ben ik gekomen op Backend. Ik wilde hier sowieso nog meer in leren en als ik deze vaardigheid en kennis kan vergroten door in dit project deze functie te kiezen help ik mijzelf er alleen maar mee.
+
+## Week 3
+In week 3 zijn we begonnen met het maken van groepen en zijn we dan ook meteen begonnen met onze eerste idee generatie. Deze ideeën staan duidelijk uitgelegd in onze read.me. Dit omdat wij dit gezamenlijk hebben besproken en bedacht. Deze informatie vind je onder het kopje Documentatie.
+
+Vervolgens kregen wij de opdracht om 5 job stories te schrijven t.b.v. de gebruiker om zo gezamenlijk tot een list of requirements te kunnen komen. Bij deze de 5 job stories waar ik op ben gekomen:
+* test
