@@ -1,6 +1,6 @@
 Welkom bij de Wiki pagina van Kaylee. Hierin schrijf ik mijn vooruitgangen en iteraties. Bij vragen of onduidelijkheden hoor ik het graag.
 
-Veel annotaties zijn gemaakt in Goodnotes. Hier de link: <a href scr="https://share.goodnotes.com/s/v0llwUKun51bNXlygKV1sJ">Goodnotes</a>
+Veel annotaties zijn gemaakt in Goodnotes. Hier de link: <a href scr="https://share.goodnotes.com/s/v0IIwUKun51bNXIygKV1sJ">Goodnotes</a>
 
 ## Week 1
 In week 1 heb ik mij aangesloten bij de lessen die voornamelijk gingen over herhaling van JavaScript en desbetreffende kennis die je na deze week zou moeten beheersen. Zo kreeg ik de opdracht om opdrachten hierbij te maken en deze heb ik uitegewerkt in Scrimba. Hierbij dan ook de link naar mijn Scrimba account met mijn scrims hierin: <a href src="https://scrimba.com/@L1ttl3G4m3r:scrims">Scrimba account</a>
