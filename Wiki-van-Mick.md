@@ -118,6 +118,6 @@ _Technische eisen_
 ## Fase 2 _Wireframes_
 
 * Ik heb een aantal lo-fi wireframes gemaakt in Figma die ik vrijdag ga voorstellen:
-
+![Figma wireframes](https://github.com)
 
 Feedbackvraag - is dit haalbaar? Hoe voeg je standaard camerasystemen toe tot een app?
