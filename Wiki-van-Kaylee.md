@@ -31,4 +31,11 @@ Wanneer ik een tattoo wil laten zetten met een persoonlijke betekenis, wil ik ge
 * **Twijfels wegnemen**:
 Wanneer ik moeite heb met het kiezen van een tattoo, wil ik verschillende stijlen en ideeën kunnen vergelijken, zodat ik zeker weet dat mijn keuze bij mij past en ik hier geen spijt van krijg.
 
-Bij de tweede les van deze week begreep ik helemaal niks meer van wat ik eerder had gecodeerd. Ik ben daarom opnieuw begonnen en toen ik dat deed werkte het live zetten van de webserver weer.
+Bij de tweede les van deze week begreep ik helemaal niks meer van wat ik eerder had gecodeerd. Ik ben daarom opnieuw begonnen en toen ik dat deed werkte het live zetten van de webserver weer. Zo heb ik ook een eerste invulformulier gemaakt en zal ik later ook een pagina gaan toevoegen voor als het formulier ingevuld is.
+
+Ik heb 3 lo-fi wireframes gemaakt in Figma die ik vrijdag ga voorstellen om te kijken of dit goed is of dat er nog dingen aangepast moeten worden.
+![Figma wireframes](https://github.com/user-attachments/assets/456627d7-907b-4c14-9b0b-7e4813d4fe52)
+
+### Feedback
+**Vragen**
+* 
