@@ -103,7 +103,7 @@ _Technische eisen_
 * Matchsysteem om bij een klantvoorkeur passende artiesten te vinden.
 * Boekingfunctie om klanten snel en gemakkelijker aan te trekken.
 
-## Fase 2 _Jobstories Mick_
+## Fase 2 _Jobstories_
 
 1. **Tattoo inspiratie generator** - Wanneer ik een tattoo overweeg, wil ik een gepersonaliseerde lijst met ontwerpen op basis van mijn voorkeuren, zodat ik makkelijker een keuze kan maken.
 
@@ -114,3 +114,10 @@ _Technische eisen_
 4. **Filters op stijl** - Wanneer ik een tattoo zoek, wil ik kunnen filteren op stijlen en betekenissen, zodat ik een ontwerp vind dat echt bij mij past.
 
 5. **Klanten kunnen matchen** - Wanneer een gebruiker een tattoo-stijl kiest die overeenkomt met mijn werk, wil ik dat mijn profiel wordt aanbevolen, zodat ik meer relevante klanten krijg.
+
+## Fase 2 _Wireframes_
+
+* Ik heb een aantal lo-fi wireframes gemaakt in Figma die ik vrijdag ga voorstellen:
+
+
+Feedbackvraag - is dit haalbaar? Hoe voeg je standaard camerasystemen toe tot een app?
