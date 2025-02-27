@@ -30,3 +30,5 @@ Wanneer ik een tattoo ontwerp heb dat ik mooi vind, wil ik kunnen zien welke tat
 Wanneer ik een tattoo wil laten zetten met een persoonlijke betekenis, wil ik geholpen worden met het vertalen van mijn verhaal naar een passend ontwerp, zodat mijn tattoo echt iets voor mij betekent.
 * **Twijfels wegnemen**:
 Wanneer ik moeite heb met het kiezen van een tattoo, wil ik verschillende stijlen en ideeën kunnen vergelijken, zodat ik zeker weet dat mijn keuze bij mij past en ik hier geen spijt van krijg.
+
+Bij de tweede les van deze week begreep ik helemaal niks meer van wat ik eerder had gecodeerd. Ik ben daarom opnieuw begonnen en toen ik dat deed werkte het live zetten van de webserver weer.
