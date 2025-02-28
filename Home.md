@@ -95,3 +95,18 @@ Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. 
 
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
+
+
+
+## Feedback
+<!--Hier alle feedback momenten weergeven.-->
+
+**Feedback moment 1:**
+
+Algemene Vragen:
+* Wat vinden jullie van de won't have?
+* Missen we informatie of iets in onze wiki's tot nu toe?
+* Wat vinden jullie van ons concept?
+
+
+<p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
