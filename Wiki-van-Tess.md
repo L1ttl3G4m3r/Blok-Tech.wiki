@@ -27,19 +27,33 @@ Men gebruikt Pinterest voor verschillende redenen:
 Naam: Bowie
 Leeftijd: 19 
 Aantal tattoo's: 1
+
 _1. Waarom heb je een tattoo laten zetten?_
+
 Hij wou het altijd graag al willen hebben, omdat hij het mooi vond staan bij anderen.
+
 _2. Hoe heb je voor dit design gekozen?_
+
 Hij was naar de tattoo-conferentie gegaan in Amsterdam en zag dat een artiest een mooi design had. Deze wou hij graag een keer laten zetten, maar hij wou wel dat er een paar aanpassingen werden gemaakt. 
+
 _3. Was het moeilijk om een design uit te zoeken?_
+
 "jazeker, want je weet ongeveer wat je wilt hebben, maar het is moeilijk om iets te vinden wat precies is wat je zocht en en wat jij mooi vindt."
+
 _4. Wat vind je van ons concept om een matching website te maken over het zoeken van tattoo designs?_
+
 "Cool, want er zijn genoeg mensen die een tattoo willen maar niet weten waar ze moeten beginnen met zoeken."
+
 _5. Wat is voor jou erg van belang om in de app te zetten?_
+
 Hij wilt graag dat er visueel duidelijk wordt gemaakt wat de verschillende stijlen zijn. Ook wil hij een efficiënt filter-systeem dat je helpt zoeken.
+
 _6. Wat vind je van onze functionaliteiten tot nu toe?_ 
+
 "Ze zijn goed, want jullie denken al goed na over de verschillende aspecten die erbij komen als je een design wilt zoeken en laten zetten.
+
 _7. Zou je de website gebruiken voor je volgende tattoo?_
+
 "Zeker"
 
 ## Lo-Fi schermschetsen - 
