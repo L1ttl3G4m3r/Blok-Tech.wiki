@@ -44,3 +44,5 @@ _7. Zou je de website gebruiken voor je volgende tattoo?_
 
 ## Lo-Fi schermschetsen - 
 <img width="734" alt="Lo-Fi schermschetsen (tattoo)" src="https://github.com/user-attachments/assets/03970a45-59fb-4425-83a9-3dc4de1641a0" />
+
+Als de gebruiker op een afbeelding klikt komt hij bij het eerste scherm. Als je op de deelknop drukt kom je bij het tweede scherm. En als je op de opslaan knop drukt wordt de knop ingekleurd als feedback. 
