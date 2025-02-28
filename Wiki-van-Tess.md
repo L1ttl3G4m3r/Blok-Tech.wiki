@@ -43,3 +43,4 @@ _7. Zou je de website gebruiken voor je volgende tattoo?_
 "Zeker"
 
 ## Lo-Fi schermschetsen - 
+<img width="734" alt="Lo-Fi schermschetsen (tattoo)" src="https://github.com/user-attachments/assets/03970a45-59fb-4425-83a9-3dc4de1641a0" />
