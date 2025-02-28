@@ -4,6 +4,17 @@
 [Figma link](https://www.figma.com/design/3OAuN2IeLESEPVOFF2RBT9/Lowfi-wireframes-Tech?node-id=0-1&t=9FvgBj6m6uY5arpc-1)
 
 
+## Project Voortgang
+
+- [x] Concept bedenken
+- [x] 5 job stories p.p.
+- [ ] Lo-Fi wireframes
+- [ ] Coding standards maken
+
+<p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
+
+
+
 ### Algemene documentatie
 <!-- Hier alle info die we samen besproken hebben.-->
 #### Week 3
