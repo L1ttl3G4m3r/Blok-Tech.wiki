@@ -7,7 +7,7 @@
 ## Project Voortgang
 
 - [x] Concept bedenken
-- [x] 5 job stories p.p.
+- [x] 5 job stories p.p. + requirementlist
 - [ ] Lo-Fi wireframes
 - [ ] Coding standards maken
 
