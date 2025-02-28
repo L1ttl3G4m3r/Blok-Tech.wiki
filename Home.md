@@ -32,8 +32,88 @@ _Technische analyse_
 * Mobiel eerst -> daarna kijken voor andere mogelijkheden
 * Account aanmaken
 * Selecteren / Filteren / Sorteren
+## Fase 1 _Oriënteren_
 
-**Fase 2**: Conceptualiseren
+_Gebruikersbelangen_
+
+* Gebruiksvriendelijkheid – De website moet intuïtief en eenvoudig te navigeren zijn.
+* Betrouwbaarheid – Gebruikers moeten erop kunnen vertrouwen dat hun voorkeuren correct worden opgeslagen en gebruikt.
+* Veiligheid & Privacy – Gevoelige gegevens zoals accountinformatie en voorkeuren moeten goed beveiligd worden.
+* Personalisatie – Gebruikers moeten relevante matches krijgen op basis van hun voorkeuren.
+* Snelheid & Prestaties – Filtering en sortering moeten soepel verlopen zonder lange laadtijden.
+* Toegankelijkheid – De website moet toegankelijk zijn voor een breed publiek, inclusief mensen met een beperking.
+
+_Technische eisen_
+
+* Authenticatie & Autorisatie – Implementatie van een veilig inlogsysteem (met HHTPS).
+* Databasebeheer - die gebruikersvoorkeuren verwerkt en match-algoritmes uitvoert (mongo.db).
+* Filtering & Sortering – Efficiënte queries en indexering in de database voor snelle resultaten (mongo.db).
+* Opslag van gebruikersvoorkeuren – In een gestructureerd format zoals JSON in de database of via sessions/local storage 
+
+
+
+## Fase 1 _Doelgroep_
+
+🎨 **1. Twijfelende beginners**
+
+**Wat vinden ze leuk?**
+
+* Inspiratie opdoen zonder direct een beslissing te hoeven nemen.
+* Betekenisvolle of trendy tattoos ontdekken.
+* Eenvoudige en laagdrempelige tools om ideeën te verkennen.
+
+**Uitdagingen & wensen**
+
+* Twijfel – Welke stijl, waar op het lichaam, doet het pijn?
+* Informatiegebrek – Wat zijn de kosten, hoe lang duurt het genezen
+
+**Functionaliteiten**
+
+* Een tattoo-inspiratie generator op basis van voorkeuren.
+* Informatie over betekenissen van tattoos en stijlen.
+* Visualisatie-tool om een ontwerp op een lichaamsdeel te bekijken.
+
+🖌️ **2. Tattoo-liefhebbers**
+
+**Wat vinden ze leuk?**
+
+* Nieuwe stijlen en trends ontdekken.
+* Unieke en custom ontwerpen vinden.
+* Een community waarin ze hun tattoos kunnen delen.
+
+**Uitdagingen & wensen**
+
+* Origineel blijven – Hoe voorkom je dat je tattoo te basic is?
+* Combineren van stijlen – Hoe past een nieuwe tattoo bij de bestaande?
+
+**Functionaliteiten**
+
+* Geavanceerde filters op bijvoorbeeld stijl (lineart, mandala, etc.).
+* Persoonlijke collecties waar ze hun favoriete tattoos kunnen opslaan.
+* Matchen met tattoo-artists die gespecialiseerd zijn in hun favoriete stijl.
+
+
+🎭 **3. Tattoo-artists & shops**
+
+**Wat vinden ze leuk?**
+
+* Hun portfolio tonen aan potentiële klanten.
+* Mensen helpen met het kiezen van de juiste tattoo.
+* Directe interactie met geïnteresseerde klanten.
+
+**Uitdagingen & wensen**
+
+* Klanten aantrekken, hoe bereik je de klanten via de website?
+* Duidelijke communicatie, hoe voorkom je misverstanden over prijzen en afspraken?
+* Locaties via de website zichtbaar.
+
+**Functionaliteiten**
+
+* Portfolio-pagina’s waar ze hun werk kunnen tonen.
+* Matchsysteem om bij een klantvoorkeur passende artiesten te vinden.
+* Boekingfunctie om klanten snel en gemakkelijker aan te trekken.
+
+## **Fase 2**: Conceptualiseren
 Alle ideeën + uitleg:
 * _Huisdieren + daten_ = Het idee is om dan d.m.v. huisdieren een partner te vinden. Als je huisdieren matchen moet dat met de baasjes ook goed komen. Wij hebben deze alleen uiteindelijk niet gekomen omdat het voornamelijk met de data een ding kon worden aangezien er geen API is met deze specifieke data.
 * _Studiepartner matchen_ = Door interesses te volgen en te filteren op studies je perfecte studie date te vinden. Ook deze hebben wij niet gekozen vanwege dezelfde reden dat deze niet makkelijk te koppelen zal zijn met een API en dat vonden wij bij het bepalen van het concept belangrijk.
