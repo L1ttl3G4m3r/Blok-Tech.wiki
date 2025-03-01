@@ -18,3 +18,6 @@
 ![Image](https://github.com/user-attachments/assets/834aa2d5-a07b-46be-bee6-277b4def81f1)
 
 Feedbackvraag - is dit haalbaar? Hoe voeg je standaard camerasystemen toe tot een app?
+
+* Ik heb een aantalwireframes toegevoegd, onze feedback was het kunnen laten zien van mensen hun tattoo's in de vorm van een post. Hier heb ik uiteindelijk 6 wireframes voor gemaakt. Je kunt artiesten taggen, maar ook tags toevoegen zodat die toepasbaar zijn voor de gebruiker.
+![Image](https://github.com/user-attachments/assets/834aa2d5-a07b-46be-bee6-277b4def81f1)
