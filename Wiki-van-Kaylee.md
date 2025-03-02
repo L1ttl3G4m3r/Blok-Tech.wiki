@@ -37,5 +37,7 @@ Ik heb 3 lo-fi wireframes gemaakt in Figma die ik vrijdag ga voorstellen om te k
 ![Figma wireframes](https://github.com/user-attachments/assets/456627d7-907b-4c14-9b0b-7e4813d4fe52)
 
 ### Feedback
-**Vragen**
-* 
+Deze feedback ronde had ik geen vragen nog. Wellicht komen die volgende week als ik wat meer nog hebben coderen en het lukt niet. Vaak vraag ik deze dingen al namelijk in de les dus dan hoef ik die niet tijdens de feedback te vragen.
+
+## Week 4
+Na de feedback zijn we in call gegaan om wat taken te verdelen. Mijn taak is geworden dat ik de GitHub bijhoud en voor nu dat ik de klaar.ejs bestand aanmaak zodat we volgende week hier meteen mee aan de slag mee kunnen als Christian de Database heeft opgezet.
