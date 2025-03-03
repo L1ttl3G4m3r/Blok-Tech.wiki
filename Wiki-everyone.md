@@ -15,10 +15,7 @@
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
 
 
-
-### Algemene documentatie
-<!-- Hier alle info die we samen besproken hebben.-->
-#### Week 3
+## Week 3
 **Fase 1**: Oriënteren
 Bepaal welke gebruikersbelangen een rol spelen in dit ontwerpproces en welke technische eisen er aan het prototype worden gesteld vanuit de opdracht.
 
@@ -33,6 +30,8 @@ _Technische analyse_
 * Mobiel eerst -> daarna kijken voor andere mogelijkheden
 * Account aanmaken
 * Selecteren / Filteren / Sorteren
+
+
 ## Fase 1 _Oriënteren_
 
 _Gebruikersbelangen_
@@ -52,67 +51,56 @@ _Technische eisen_
 * Opslag van gebruikersvoorkeuren – In een gestructureerd format zoals JSON in de database of via sessions/local storage 
 
 
-
 ## Fase 1 _Doelgroep_
 
 🎨 **1. Twijfelende beginners**
-
-**Wat vinden ze leuk?**
-
+_Wat vinden ze leuk?_
 * Inspiratie opdoen zonder direct een beslissing te hoeven nemen.
 * Betekenisvolle of trendy tattoos ontdekken.
 * Eenvoudige en laagdrempelige tools om ideeën te verkennen.
 
-**Uitdagingen & wensen**
-
+_Uitdagingen & wensen_
 * Twijfel – Welke stijl, waar op het lichaam, doet het pijn?
 * Informatiegebrek – Wat zijn de kosten, hoe lang duurt het genezen
 
-**Functionaliteiten**
-
+_Functionaliteiten_
 * Een tattoo-inspiratie generator op basis van voorkeuren.
 * Informatie over betekenissen van tattoos en stijlen.
 * Visualisatie-tool om een ontwerp op een lichaamsdeel te bekijken.
 
+
 🖌️ **2. Tattoo-liefhebbers**
-
-**Wat vinden ze leuk?**
-
+_Wat vinden ze leuk?_
 * Nieuwe stijlen en trends ontdekken.
 * Unieke en custom ontwerpen vinden.
 * Een community waarin ze hun tattoos kunnen delen.
 
-**Uitdagingen & wensen**
-
+_Uitdagingen & wensen_
 * Origineel blijven – Hoe voorkom je dat je tattoo te basic is?
 * Combineren van stijlen – Hoe past een nieuwe tattoo bij de bestaande?
 
-**Functionaliteiten**
-
+_Functionaliteiten_
 * Geavanceerde filters op bijvoorbeeld stijl (lineart, mandala, etc.).
 * Persoonlijke collecties waar ze hun favoriete tattoos kunnen opslaan.
 * Matchen met tattoo-artists die gespecialiseerd zijn in hun favoriete stijl.
 
 
-🎭 **3. Tattoo-artists & shops**
-
-**Wat vinden ze leuk?**
-
+🎭 **3. Tattoo-artiesten & shops**
+_Wat vinden ze leuk?_
 * Hun portfolio tonen aan potentiële klanten.
 * Mensen helpen met het kiezen van de juiste tattoo.
 * Directe interactie met geïnteresseerde klanten.
 
-**Uitdagingen & wensen**
-
+_Uitdagingen & wensen_
 * Klanten aantrekken, hoe bereik je de klanten via de website?
 * Duidelijke communicatie, hoe voorkom je misverstanden over prijzen en afspraken?
 * Locaties via de website zichtbaar.
 
-**Functionaliteiten**
-
+_Functionaliteiten_
 * Portfolio-pagina’s waar ze hun werk kunnen tonen.
 * Matchsysteem om bij een klantvoorkeur passende artiesten te vinden.
 * Boekingfunctie om klanten snel en gemakkelijker aan te trekken.
+
 
 ## **Fase 2**: Conceptualiseren
 Alle ideeën + uitleg:
@@ -189,16 +177,15 @@ Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
 
 
-
 ## Feedback
 <!--Hier alle feedback momenten weergeven.-->
 
-**Feedback moment 1:**
+### **Feedback moment 1:**
+Tijdens het eerste feedback moment hebben wij voornamelijk veel van ons concept en progressie uitgelegd. We hadden geen vragen die wij niet al beantwoord hebben gekregen in de les.
 
-Algemene Vragen:
-* Wat vinden jullie van de won't have?
-* Missen we informatie of iets in onze wiki's tot nu toe?
-* Wat vinden jullie van ons concept?
+### **Feedback moment 2:**
+Vragen:
+* .
 
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
