@@ -18,7 +18,7 @@
 
 - [ ] Lo-Fi wireframes + Flow (Tess)
 - [ ] Stijlblad (Mick)
-- [ ] Onderzoek API's + oefeningen hoe, wat, waar? (Kaylee)
+- [x] Onderzoek API's + oefeningen hoe, wat, waar? (Kaylee)
 - [ ] Login coderen (Christian)
 - [ ] Prototype maken
 
