@@ -1,4 +1,4 @@
-  * [Home](https://github.com/L1ttl3G4m3r/Blok-Tech/wiki/Wiki-everyone)
+  * [Home](https://github.com/L1ttl3G4m3r/Blok-Tech/wiki)
     * [Christian](https://github.com/L1ttl3G4m3r/Blok-Tech/wiki/Wiki-van-Christian)
     * [Kaylee](https://github.com/L1ttl3G4m3r/Blok-Tech/wiki/Wiki-van-Kaylee)
     * [Mick](https://github.com/L1ttl3G4m3r/Blok-Tech/wiki/Wiki-van-Mick)
