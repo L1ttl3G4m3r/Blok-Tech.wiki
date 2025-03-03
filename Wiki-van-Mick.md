@@ -23,4 +23,4 @@
 ### Oefening over _list.js_
 
 * Ik heb de oefening voor het filteren van zoekfuncties gedaan, dit is een erg handige en makkelijke manier om zoekresultaten te filteren. We kunnen dit gebruiken voor het taggen van verschillende artiesten en het toevoegen van tags bij tatoos op een post
-
+<img width="1680" alt="Image" src="https://github.com/user-attachments/assets/74d3af92-6f20-41c8-986d-9769960aca24"/>
