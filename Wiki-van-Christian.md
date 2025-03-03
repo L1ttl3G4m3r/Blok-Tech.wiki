@@ -8,3 +8,15 @@ Job stories Christian
 5. Wanneer ik filter wil ik eenvoudig mijn filters uit kunnen zetten, zodat ik niet hoef te zoeken tussen de filter opties.  
 
 ![image](https://github.com/user-attachments/assets/a8a0dac6-5a2e-410d-853f-d2c9024b8c46)
+
+
+
+
+mongodb toegevoegd
+
+- .env file aangemaakt
+- mongodb database aangemaakt
+
+![image](https://github.com/user-attachments/assets/957cc2f8-de47-46a8-83ab-ff652c6fa64b)
+![image](https://github.com/user-attachments/assets/bdb2fda8-87d5-40e7-b7c9-3e4c95fa707c)
+
