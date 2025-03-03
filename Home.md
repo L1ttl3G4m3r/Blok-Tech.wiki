@@ -1,3 +1,13 @@
+## Inhoudsopgave
+1. [Documentatie](#documentatie)
+2. [Project Voortgang](#project-voortgang)
+3. [Fase 1](#fase-1)
+4. [Fase 2](#fase-2)
+5. [List of Requirements](#list-of-requirements)
+6. [Overzicht schema API's](#overzicht-schema-api's)
+7. [Feedback](#feedback)
+
+
 ## Documentatie
 
 ### Links naar verschillende platformen die wij gebruiken
@@ -15,8 +25,7 @@
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
 
 
-## Week 3
-**Fase 1**: Oriënteren
+## **Fase 1**: Oriënteren
 Bepaal welke gebruikersbelangen een rol spelen in dit ontwerpproces en welke technische eisen er aan het prototype worden gesteld vanuit de opdracht.
 
 _Gebruikersbelangen_
@@ -32,7 +41,7 @@ _Technische analyse_
 * Selecteren / Filteren / Sorteren
 
 
-## Fase 1 _Oriënteren_
+### Fase 1 _Oriënteren_
 
 _Gebruikersbelangen_
 
@@ -51,7 +60,7 @@ _Technische eisen_
 * Opslag van gebruikersvoorkeuren – In een gestructureerd format zoals JSON in de database of via sessions/local storage 
 
 
-## Fase 1 _Doelgroep_
+_Doelgroep_
 
 🎨 **1. Twijfelende beginners**
 
@@ -120,6 +129,8 @@ Ons gekozen concept is dus Tattoo samenstellen. voor de data API dachten we aan 
 
 Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. De volgende job stories zijn een **requirement list** geworden:
 
+## **List of Requirements**
+
 | **List of requirements** | **Methods** |
 | :-- | :-- |
 | Preview van Tattoo | Could have |
@@ -137,7 +148,7 @@ Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. 
 | Delen met anderen | Could have |
 
 
-### Overzicht Schema API's
+## Overzicht Schema API's
 
 | API Naam | Functie | Integratie |
 | :-- | :-- | :-- |
