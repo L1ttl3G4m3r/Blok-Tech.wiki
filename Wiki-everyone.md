@@ -54,6 +54,7 @@ _Technische eisen_
 ## Fase 1 _Doelgroep_
 
 🎨 **1. Twijfelende beginners**
+
 _Wat vinden ze leuk?_
 * Inspiratie opdoen zonder direct een beslissing te hoeven nemen.
 * Betekenisvolle of trendy tattoos ontdekken.
@@ -70,6 +71,7 @@ _Functionaliteiten_
 
 
 🖌️ **2. Tattoo-liefhebbers**
+
 _Wat vinden ze leuk?_
 * Nieuwe stijlen en trends ontdekken.
 * Unieke en custom ontwerpen vinden.
@@ -86,6 +88,7 @@ _Functionaliteiten_
 
 
 🎭 **3. Tattoo-artiesten & shops**
+
 _Wat vinden ze leuk?_
 * Hun portfolio tonen aan potentiële klanten.
 * Mensen helpen met het kiezen van de juiste tattoo.
