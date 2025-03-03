@@ -1,38 +1,38 @@
-# clean-code-javascript
+# Coding standaarden
 
-## Table of Contents
+## Inhoudsopgave
 
-1. [Variables](#variables)
-2. [Functions](#functions)
-3. [Objects and Data Structures](#objects-and-data-structures)
+1. [Variabelen](#variabelen)
+2. [Functies](#functies)
+3. [Objecten en data structuren](#objecten-en-data-structuren)
 4. [Classes](#classes)
 5. [SOLID](#solid)
-6. [Testing](#testing)
-7. [Concurrency](#concurrency)
-8. [Error Handling](#error-handling)
-9. [Comments](#comments)
+6. [Testen](#testen)
+7. [Munteenheid](#munteenheid)
+8. [Error handelingen](#error-handelingen)
+9. [Commenten](#commenten)
 
-## **Variables**
+## **Variabelen**
 
-### Use meaningful and pronounceable variable names
+### Gebruik betekenisvolle en goeie spelling met variabele namen
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 const yyyymmdstr = moment().format("YYYY/MM/DD");
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 const currentDate = moment().format("YYYY/MM/DD");
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Use the same vocabulary for the same type of variable
+### Gebruik dezelde vocabulaire voor de zelfde type variabel
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 getUserInfo();
@@ -40,32 +40,32 @@ getClientData();
 getCustomerRecord();
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 getUser();
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Use searchable names
+### Gebruik zoekbare namen
 
-We will read more code than we will ever write. It's important that the code we
-do write is readable and searchable. By _not_ naming variables that end up
-being meaningful for understanding our program, we hurt our readers.
-Make your names searchable. Tools like
-[buddy.js](https://github.com/danielstjules/buddy.js) and
+We zullen meer code lezen dan we ooit zullen schrijven. Het is belangrijk dat de code die we
+schrijven leesbaar en doorzoekbaar is. Door variabelen die uiteindelijk
+betekenisvol zijn voor het begrijpen van ons programma _geen_ naam te geven, schaden we onze lezers.
+Maak je namen doorzoekbaar. Hulpmiddelen zoals
+[buddy.js](https://github.com/danielstjules/buddy.js) en
 [ESLint](https://github.com/eslint/eslint/blob/660e0918933e6e7fede26bc675a0763a6b357c94/docs/rules/no-magic-numbers.md)
-can help identify unnamed constants.
+kunnen helpen bij het identificeren van naamloze constanten.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 // What the heck is 86400000 for?
 setTimeout(blastOff, 86400000);
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 // Declare them as capitalized named constants.
@@ -74,11 +74,11 @@ const MILLISECONDS_PER_DAY = 60 * 60 * 24 * 1000; //86400000;
 setTimeout(blastOff, MILLISECONDS_PER_DAY);
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Use explanatory variables
+### Gebruik verklaarbare variabelen
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 const address = "One Infinite Loop, Cupertino 95014";
@@ -87,7 +87,7 @@ const [_, city, zipCode] = address.match(cityZipCodeRegex) || [];
 saveCityZipCode(city, zipCode);
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 const address = "One Infinite Loop, Cupertino 95014";
@@ -98,13 +98,13 @@ saveCityZipCode(
 );
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudseopgave)**
 
-### Avoid Mental Mapping
+### Vermijd mentale mapping
 
-Explicit is better than implicit.
+Expliciet is beter dan impliciet.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 const locations = ["Austin", "New York", "San Francisco"];
@@ -119,7 +119,7 @@ locations.forEach(l => {
 });
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 const locations = ["Austin", "New York", "San Francisco"];
@@ -133,14 +133,13 @@ locations.forEach(location => {
 });
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Don't add unneeded context
+### Voeg geen onnodige context toe
 
-If your class/object name tells you something, don't repeat that in your
-variable name.
+Als je class/object naam jouw iets verteld, herhaal dat niet in je variabele namen.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 const Car = {
@@ -154,7 +153,7 @@ function paintCar(car, color) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 const Car = {
@@ -168,16 +167,14 @@ function paintCar(car, color) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ Terug naar boven](#inhoudsopgave)**
 
-### Use default parameters instead of short circuiting or conditionals
+### Gebruik standaard parameters i.p.v. een "short circuiting" of "conditionals"
 
-Default parameters are often cleaner than short circuiting. Be aware that if you
-use them, your function will only provide default values for `undefined`
-arguments. Other "falsy" values such as `''`, `""`, `false`, `null`, `0`, and
-`NaN`, will not be replaced by a default value.
+Standaardparameters zijn vaak schoner dan "short circuiting". Houd er rekening mee dat als u ze gebruikt, uw functie alleen standaardwaarden voor `undefined`-argumenten zal bieden. Andere "falsy"-waarden zoals `''`, `""`, `false`, `null`, `0` en
+`NaN` worden niet vervangen door een standaardwaarde.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function createMicrobrewery(name = "Hipster Brew Co.") {
@@ -185,7 +182,7 @@ function createMicrobrewery(name = "Hipster Brew Co.") {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function createMicrobrewery(name) {
@@ -194,41 +191,35 @@ function createMicrobrewery(name) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-## **Functions**
+## **Functies**
 
-### Function arguments (2 or fewer ideally)
+### Argumentele functies (2 of minder ideaal)
 
-Limiting the amount of function parameters is incredibly important because it
-makes testing your function easier. Having more than three leads to a
-combinatorial explosion where you have to test tons of different cases with
-each separate argument.
+Het beperken van het aantal functieparameters is ongelooflijk belangrijk omdat het
+het testen van uw functie gemakkelijker maakt. Meer dan drie leidt tot een
+combinatorische explosie waarbij u tonnen verschillende gevallen moet testen met
+elk afzonderlijk argument.
 
-One or two arguments is the ideal case, and three should be avoided if possible.
-Anything more than that should be consolidated. Usually, if you have
-more than two arguments then your function is trying to do too much. In cases
-where it's not, most of the time a higher-level object will suffice as an
+Eén of twee argumenten is het ideale geval, en drie moet je indien mogelijk vermijden.
+Alles wat meer is, moet worden geconsolideerd. Als je
+meer dan twee argumenten hebt, probeert je functie meestal te veel te doen. In gevallen
+waar dat niet het geval is, is een object op een hoger niveau meestal voldoende als
 argument.
 
-Since JavaScript allows you to make objects on the fly, without a lot of class
-boilerplate, you can use an object if you are finding yourself needing a
-lot of arguments.
+Omdat JavaScript het mogelijk maakt om objecten on-the-fly te maken, zonder veel class
+boilerplate, kun je een object gebruiken als je merkt dat je veel argumenten nodig hebt.
 
-To make it obvious what properties the function expects, you can use the ES2015/ES6
-destructuring syntax. This has a few advantages:
+Om duidelijk te maken welke eigenschappen de functie verwacht, kunt u de ES2015/ES6
+destructureringssyntaxis gebruiken. Dit heeft een paar voordelen:
 
-1. When someone looks at the function signature, it's immediately clear what
-   properties are being used.
-2. It can be used to simulate named parameters.
-3. Destructuring also clones the specified primitive values of the argument
-   object passed into the function. This can help prevent side effects. Note:
-   objects and arrays that are destructured from the argument object are NOT
-   cloned.
-4. Linters can warn you about unused properties, which would be impossible
-   without destructuring.
+1. Wanneer iemand naar de functiehandtekening kijkt, is het meteen duidelijk welke eigenschappen worden gebruikt.
+2. Het kan worden gebruikt om benoemde parameters te simuleren.
+3. Destructurering kloont ook de opgegeven primitieve waarden van het argument object dat aan de functie is doorgegeven. Dit kan helpen bijwerkingen te voorkomen. Opmerking: objecten en arrays die worden gedestructureerd van het argument object worden NIET gekloond.
+4. Linters kunnen u waarschuwen voor ongebruikte eigenschappen, wat onmogelijk zou zijn zonder destructurering.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function createMenu(title, body, buttonText, cancellable) {
@@ -239,7 +230,7 @@ createMenu("Foo", "Bar", "Baz", true);
 
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function createMenu({ title, body, buttonText, cancellable }) {
@@ -254,17 +245,17 @@ createMenu({
 });
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Functions should do one thing
+### Functies moeten maar een ding doen
 
-This is by far the most important rule in software engineering. When functions
-do more than one thing, they are harder to compose, test, and reason about.
-When you can isolate a function to just one action, it can be refactored
-easily and your code will read much cleaner. If you take nothing else away from
-this guide other than this, you'll be ahead of many developers.
+Dit is veruit de belangrijkste regel in software engineering. Wanneer functies
+meer dan één ding doen, zijn ze moeilijker te componeren, testen en te beredeneren.
+Wanneer u een functie kunt isoleren tot slechts één actie, kan deze
+gemakkelijk worden gerefactoriseerd en zal uw code veel schoner worden gelezen. Als u niets anders uit
+deze gids meeneemt dan dit, zult u veel ontwikkelaars voor zijn.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function emailClients(clients) {
@@ -277,7 +268,7 @@ function emailClients(clients) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function emailActiveClients(clients) {
@@ -290,11 +281,11 @@ function isActiveClient(client) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Function names should say what they do
+### Namen van functies moeten zeggen wat ze doen
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function addToDate(date, month) {
@@ -307,7 +298,7 @@ const date = new Date();
 addToDate(date, 1);
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function addMonthToDate(month, date) {
@@ -318,15 +309,15 @@ const date = new Date();
 addMonthToDate(1, date);
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Functions should only be one level of abstraction
+### Functies zouden een level van abstratie mogen bevatten
 
-When you have more than one level of abstraction your function is usually
-doing too much. Splitting up functions leads to reusability and easier
-testing.
+Als je meer dan één abstractieniveau hebt, doet je functie meestal
+te veel. Het opsplitsen van functies leidt tot herbruikbaarheid en gemakkelijker
+testen.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function parseBetterJSAlternative(code) {
@@ -353,7 +344,7 @@ function parseBetterJSAlternative(code) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function parseBetterJSAlternative(code) {
@@ -390,32 +381,29 @@ function parse(tokens) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Remove duplicate code
+### Verwijder dubbele code
 
-Do your absolute best to avoid duplicate code. Duplicate code is bad because it
-means that there's more than one place to alter something if you need to change
-some logic.
+Doe je uiterste best om dubbele code te vermijden. Dubbele code is slecht omdat het
+betekent dat er meer dan één plek is om iets te veranderen als je
+wat logica moet veranderen.
 
-Imagine if you run a restaurant and you keep track of your inventory: all your
-tomatoes, onions, garlic, spices, etc. If you have multiple lists that
-you keep this on, then all have to be updated when you serve a dish with
-tomatoes in them. If you only have one list, there's only one place to update!
+Stel je voor dat je een restaurant runt en je houdt je inventaris bij: al je
+tomaten, uien, knoflook, kruiden, etc. Als je meerdere lijsten hebt waarop je dit bijhoudt, dan moeten ze allemaal worden bijgewerkt wanneer je een gerecht serveert met
+tomaten erin. Als je maar één lijst hebt, is er maar één plek om bij te werken!
 
-Oftentimes you have duplicate code because you have two or more slightly
-different things, that share a lot in common, but their differences force you
-to have two or more separate functions that do much of the same things. Removing
-duplicate code means creating an abstraction that can handle this set of
-different things with just one function/module/class.
+Vaak heb je dubbele code omdat je twee of meer licht
+verschillende dingen hebt, die veel gemeen hebben, maar hun verschillen dwingen je
+om twee of meer afzonderlijke functies te hebben die veel van dezelfde dingen doen. Het verwijderen
+van dubbele code betekent het creëren van een abstractie die deze set van verschillende dingen kan verwerken met slechts één functie/module/klasse.
 
-Getting the abstraction right is critical, that's why you should follow the
-SOLID principles laid out in the _Classes_ section. Bad abstractions can be
-worse than duplicate code, so be careful! Having said this, if you can make
-a good abstraction, do it! Don't repeat yourself, otherwise you'll find yourself
-updating multiple places anytime you want to change one thing.
+Het is cruciaal om de abstractie goed te krijgen, daarom moet u de
+SOLID-principes volgen die in de sectie _Classes_ zijn uiteengezet. Slechte abstracties kunnen
+erger zijn dan dubbele code, dus wees voorzichtig! Dit gezegd hebbende, als u
+een goede abstractie kunt maken, doe het dan! Herhaal uzelf niet, anders zult u merken dat u meerdere plaatsen moet updaten wanneer u één ding wilt veranderen.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function showDeveloperList(developers) {
@@ -449,7 +437,7 @@ function showManagerList(managers) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function showEmployeeList(employees) {
@@ -476,11 +464,11 @@ function showEmployeeList(employees) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Set default objects with Object.assign
+### Zet standaard objecten met Object.assign
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 const menuConfig = {
@@ -501,7 +489,7 @@ function createMenu(config) {
 createMenu(menuConfig);
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 const menuConfig = {
@@ -529,13 +517,13 @@ function createMenu(config) {
 createMenu(menuConfig);
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Don't use flags as function parameters
+### Gebruik geen vlaggen als functie parameters
 
-Flags tell your user that this function does more than one thing. Functions should do one thing. Split out your functions if they are following different code paths based on a boolean.
+Flags vertellen uw gebruiker dat deze functie meer dan één ding doet. Functies moeten één ding doen. Splits uw functies op als ze verschillende codepaden volgen op basis van een boolean.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function createFile(name) {
@@ -547,7 +535,7 @@ function createTempFile(name) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function createFile(name, temp) {
@@ -559,26 +547,26 @@ function createFile(name, temp) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Avoid Side Effects (part 1)
+### Vermijd bijwerkingen (onderdeel 1)
 
-A function produces a side effect if it does anything other than take a value in
-and return another value or values. A side effect could be writing to a file,
-modifying some global variable, or accidentally wiring all your money to a
-stranger.
+Een functie produceert een neveneffect als het iets anders doet dan een waarde in
+nemen en een andere waarde of waarden retourneren. Een neveneffect kan zijn: schrijven naar een bestand,
+een globale variabele wijzigen of per ongeluk al uw geld naar een
+vreemde overmaken.
 
-Now, you do need to have side effects in a program on occasion. Like the previous
-example, you might need to write to a file. What you want to do is to
-centralize where you are doing this. Don't have several functions and classes
-that write to a particular file. Have one service that does it. One and only one.
+Nu moet je af en toe bijwerkingen in een programma hebben. Zoals in het vorige
+voorbeeld, moet je misschien naar een bestand schrijven. Wat je wilt doen is om te
+centraliseren waar je dit doet. Heb niet meerdere functies en klassen
+die naar een bepaald bestand schrijven. Heb één service die het doet. Eén en slechts één.
 
-The main point is to avoid common pitfalls like sharing state between objects
-without any structure, using mutable data types that can be written to by anything,
-and not centralizing where your side effects occur. If you can do this, you will
-be happier than the vast majority of other programmers.
+Het belangrijkste punt is om veelvoorkomende valkuilen te vermijden, zoals het delen van status tussen objecten
+zonder enige structuur, het gebruiken van veranderlijke gegevenstypen die door alles kunnen worden beschreven,
+en het niet centraliseren van waar uw bijwerkingen optreden. Als u dit kunt doen, zult u
+gelukkiger zijn dan de overgrote meerderheid van de andere programmeurs.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 // Global variable referenced by following function.
@@ -594,7 +582,7 @@ splitIntoFirstAndLastName();
 console.log(name); // ['Ryan', 'McDermott'];
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function splitIntoFirstAndLastName(name) {
@@ -608,47 +596,39 @@ console.log(name); // 'Ryan McDermott';
 console.log(newName); // ['Ryan', 'McDermott'];
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Avoid Side Effects (part 2)
+### Vermijd bijwerkingen (onderdeel 2)
 
-In JavaScript, some values are unchangeable (immutable) and some are changeable 
-(mutable). Objects and arrays are two kinds of mutable values so it's important 
-to handle them carefully when they're passed as parameters to a function. A 
-JavaScript function can change an object's properties or alter the contents of 
-an array which could easily cause bugs elsewhere.
+In JavaScript zijn sommige waarden onveranderlijk (immutable) en sommige zijn veranderbaar 
+(mutable). Objecten en arrays zijn twee soorten veranderbare waarden, dus het is belangrijk 
+om ze voorzichtig te behandelen wanneer ze als parameters aan een functie worden doorgegeven. Een 
+JavaScript-functie kan de eigenschappen van een object wijzigen of de inhoud van 
+een array aanpassen, wat elders gemakkelijk bugs kan veroorzaken.
 
-Suppose there's a function that accepts an array parameter representing a 
-shopping cart. If the function makes a change in that shopping cart array - 
-by adding an item to purchase, for example - then any other function that 
-uses that same `cart` array will be affected by this addition. That may be 
-great, however it could also be bad. Let's imagine a bad situation:
+Stel dat er een functie is die een arrayparameter accepteert die een 
+winkelwagentje vertegenwoordigt. Als de functie een wijziging aanbrengt in die winkelwagenarray - 
+door bijvoorbeeld een artikel toe te voegen om te kopen - dan zal elke andere functie die 
+diezelfde `cart`-array gebruikt, worden beïnvloed door deze toevoeging. Dat kan 
+geweldig zijn, maar het kan ook slecht zijn. Laten we ons een slechte situatie voorstellen:
 
-The user clicks the "Purchase" button which calls a `purchase` function that
-spawns a network request and sends the `cart` array to the server. Because
-of a bad network connection, the `purchase` function has to keep retrying the
-request. Now, what if in the meantime the user accidentally clicks an "Add to Cart"
-button on an item they don't actually want before the network request begins?
-If that happens and the network request begins, then that purchase function
-will send the accidentally added item because the `cart` array was modified.
+De gebruiker klikt op de knop 'Aankopen', die een 'aankoop'-functie aanroept die
+een netwerkverzoek genereert en de 'winkelwagen'-array naar de server stuurt. Vanwege
+een slechte netwerkverbinding moet de 'aankoop'-functie het verzoek steeds opnieuw proberen. Wat nu als de gebruiker in de tussentijd per ongeluk op de knop 'Toevoegen aan winkelwagen'
+klikt op een item dat hij eigenlijk niet wil voordat het netwerkverzoek begint?
+Als dat gebeurt en het netwerkverzoek begint, dan zal die aankoopfunctie
+het per ongeluk toegevoegde item verzenden omdat de 'winkelwagen'-array is gewijzigd.
 
-A great solution would be for the `addItemToCart` function to always clone the 
-`cart`, edit it, and return the clone. This would ensure that functions that are still
-using the old shopping cart wouldn't be affected by the changes.
+Een geweldige oplossing zou zijn dat de `addItemToCart`-functie altijd de 
+`winkelwagen` kloont, bewerkt en de kloon retourneert. Dit zou ervoor zorgen dat functies die nog steeds de oude winkelwagen gebruiken, niet worden beïnvloed door de wijzigingen.
 
-Two caveats to mention to this approach:
+Bij deze aanpak moeten twee kanttekeningen worden geplaatst:
 
-1. There might be cases where you actually want to modify the input object,
-   but when you adopt this programming practice you will find that those cases
-   are pretty rare. Most things can be refactored to have no side effects!
+1. Er kunnen gevallen zijn waarin u het invoerobject daadwerkelijk wilt wijzigen, maar wanneer u deze programmeerpraktijk toepast, zult u merken dat die gevallen vrij zeldzaam zijn. De meeste dingen kunnen worden gerefactored zodat ze geen bijwerkingen hebben!
 
-2. Cloning big objects can be very expensive in terms of performance. Luckily,
-   this isn't a big issue in practice because there are
-   [great libraries](https://facebook.github.io/immutable-js/) that allow
-   this kind of programming approach to be fast and not as memory intensive as
-   it would be for you to manually clone objects and arrays.
+2. Het klonen van grote objecten kan erg duur zijn in termen van prestaties. Gelukkig is dit in de praktijk geen groot probleem omdat er [geweldige bibliotheken](https://facebook.github.io/immutable-js/) zijn die dit soort programmeeraanpak snel en niet zo geheugenintensief maken als het zou zijn als u handmatig objecten en arrays zou klonen.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 const addItemToCart = (cart, item) => {
@@ -656,7 +636,7 @@ const addItemToCart = (cart, item) => {
 };
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 const addItemToCart = (cart, item) => {
@@ -664,11 +644,11 @@ const addItemToCart = (cart, item) => {
 };
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Encapsulate conditionals
+### Encapsuleer "conditionals"
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 if (fsm.state === "fetching" && isEmpty(listNode)) {
@@ -676,7 +656,7 @@ if (fsm.state === "fetching" && isEmpty(listNode)) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function shouldShowSpinner(fsm, listNode) {
@@ -688,20 +668,20 @@ if (shouldShowSpinner(fsmInstance, listNodeInstance)) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Avoid conditionals
+### Vermijd "conditionals"
 
-This seems like an impossible task. Upon first hearing this, most people say,
-"how am I supposed to do anything without an `if` statement?" The answer is that
-you can use polymorphism to achieve the same task in many cases. The second
-question is usually, "well that's great but why would I want to do that?" The
-answer is a previous clean code concept we learned: a function should only do
-one thing. When you have classes and functions that have `if` statements, you
-are telling your user that your function does more than one thing. Remember,
-just do one thing.
+Dit lijkt een onmogelijke taak. Als je dit voor het eerst hoort, zeggen de meeste mensen:
+"Hoe kan ik iets doen zonder een `if`-statement?" Het antwoord is dat
+je polymorfisme kunt gebruiken om in veel gevallen dezelfde taak te bereiken. De tweede
+vraag is meestal: "Nou, dat is geweldig, maar waarom zou ik dat willen doen?" Het
+antwoord is een eerder concept van schone code dat we hebben geleerd: een functie mag maar
+één ding doen. Wanneer je klassen en functies hebt met `if`-statements,
+vertel je je gebruiker dat je functie meer dan één ding doet. Onthoud,
+doe maar één ding.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 class Airplane {
@@ -719,7 +699,7 @@ class Airplane {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class Airplane {
@@ -748,17 +728,16 @@ class Cessna extends Airplane {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Don't over-optimize
+### Overoptimaliseer niet
 
-Modern browsers do a lot of optimization under-the-hood at runtime. A lot of
-times, if you are optimizing then you are just wasting your time. [There are good
-resources](https://github.com/petkaantonov/bluebird/wiki/Optimization-killers)
-for seeing where optimization is lacking. Target those in the meantime, until
-they are fixed if they can be.
+Moderne browsers voeren veel optimalisatie uit onder de motorkap tijdens runtime. Vaak verspilt u uw tijd als u optimaliseert. [Er zijn goede
+bronnen](https://github.com/petkaantonov/bluebird/wiki/Optimization-killers)
+om te zien waar de optimalisatie tekortschiet. Richt u daar in de tussentijd op, totdat
+ze zijn opgelost als dat kan.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 // On old browsers, each iteration with uncached `list.length` would be costly
@@ -768,7 +747,7 @@ for (let i = 0, len = list.length; i < len; i++) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 for (let i = 0; i < list.length; i++) {
@@ -776,15 +755,15 @@ for (let i = 0; i < list.length; i++) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Remove dead code
+### Verwijder dode code
 
-Dead code is just as bad as duplicate code. There's no reason to keep it in
-your codebase. If it's not being called, get rid of it! It will still be safe
-in your version history if you still need it.
+Dode code is net zo erg als dubbele code. Er is geen reden om het in
+je codebase te houden. Als het niet wordt aangeroepen, verwijder het dan! Het zal nog steeds veilig zijn
+in je versiegeschiedenis als je het nog nodig hebt.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function oldRequestModule(url) {
@@ -799,7 +778,7 @@ const req = newRequestModule;
 inventoryTracker("apples", req, "www.inventory-awesome.io");
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function newRequestModule(url) {
@@ -810,25 +789,23 @@ const req = newRequestModule;
 inventoryTracker("apples", req, "www.inventory-awesome.io");
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-## **Objects and Data Structures**
+## **Objecten and Data Structuren**
 
-### Use getters and setters
+### Gebruik getters en setters
 
-Using getters and setters to access data on objects could be better than simply
-looking for a property on an object. "Why?" you might ask. Well, here's an
-unorganized list of reasons why:
+Getters en setters gebruiken om toegang te krijgen tot gegevens over objecten kan beter zijn dan simpelweg
+zoeken naar een eigenschap van een object. "Waarom?", vraagt ​​u zich misschien af. Nou, hier is een
+ongeorganiseerde lijst met redenen waarom:
 
-- When you want to do more beyond getting an object property, you don't have
-  to look up and change every accessor in your codebase.
-- Makes adding validation simple when doing a `set`.
-- Encapsulates the internal representation.
-- Easy to add logging and error handling when getting and setting.
-- You can lazy load your object's properties, let's say getting it from a
-  server.
+- Als u meer wilt doen dan alleen een objecteigenschap ophalen, hoeft u niet elke accessor in uw codebase op te zoeken en te wijzigen.
+- Maakt het toevoegen van validatie eenvoudig bij het uitvoeren van een `set`.
+- Encapsuleert de interne representatie.
+- Gemakkelijk om logging en foutafhandeling toe te voegen bij het ophalen en instellen.
+- U kunt de eigenschappen van uw object lazy loaden, bijvoorbeeld door ze van een server te halen.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function makeBankAccount() {
@@ -844,7 +821,7 @@ const account = makeBankAccount();
 account.balance = 100;
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function makeBankAccount() {
@@ -873,58 +850,17 @@ const account = makeBankAccount();
 account.setBalance(100);
 ```
 
-**[⬆ back to top](#table-of-contents)**
-
-### Make objects have private members
-
-This can be accomplished through closures (for ES5 and below).
-
-**Bad:**
-
-```javascript
-const Employee = function(name) {
-  this.name = name;
-};
-
-Employee.prototype.getName = function getName() {
-  return this.name;
-};
-
-const employee = new Employee("John Doe");
-console.log(`Employee name: ${employee.getName()}`); // Employee name: John Doe
-delete employee.name;
-console.log(`Employee name: ${employee.getName()}`); // Employee name: undefined
-```
-
-**Good:**
-
-```javascript
-function makeEmployee(name) {
-  return {
-    getName() {
-      return name;
-    }
-  };
-}
-
-const employee = makeEmployee("John Doe");
-console.log(`Employee name: ${employee.getName()}`); // Employee name: John Doe
-delete employee.name;
-console.log(`Employee name: ${employee.getName()}`); // Employee name: John Doe
-```
-
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
 ## **Classes**
 
-### Prefer ES2015/ES6 classes over ES5 plain functions
+### Geef de voorkeur aan ES2015/ES6-klassen boven gewone ES5-functies
 
-It's very difficult to get readable class inheritance, construction, and method
-definitions for classical ES5 classes. If you need inheritance (and be aware
-that you might not), then prefer ES2015/ES6 classes. However, prefer small functions over
-classes until you find yourself needing larger and more complex objects.
+Het is erg moeilijk om leesbare klasse-overerving, constructie en methodedefinities te krijgen voor klassieke ES5-klassen. Als u overerving nodig hebt (en wees u ervan bewust
+dat u dat misschien niet hebt), geef dan de voorkeur aan ES2015/ES6-klassen. Geef echter de voorkeur aan kleine functies boven
+klassen totdat u merkt dat u grotere en complexere objecten nodig hebt.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 const Animal = function(age) {
@@ -964,7 +900,7 @@ Human.prototype.constructor = Human;
 Human.prototype.speak = function speak() {};
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class Animal {
@@ -1000,17 +936,17 @@ class Human extends Mammal {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Use method chaining
+### Gebruik method chaining
 
-This pattern is very useful in JavaScript and you see it in many libraries such
-as jQuery and Lodash. It allows your code to be expressive, and less verbose.
-For that reason, I say, use method chaining and take a look at how clean your code
-will be. In your class functions, simply return `this` at the end of every function,
-and you can chain further class methods onto it.
+Dit patroon is erg handig in JavaScript en je ziet het in veel bibliotheken zoals
+jQuery en Lodash. Het zorgt ervoor dat je code expressief is en minder omslachtig.
+Daarom zeg ik: gebruik method chaining en kijk hoe schoon je code
+zal zijn. In je class functions, retourneer je gewoon `this` aan het einde van elke functie,
+en je kunt er verdere class methods aan koppelen.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 class Car {
@@ -1042,7 +978,7 @@ car.setColor("pink");
 car.save();
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class Car {
@@ -1080,28 +1016,26 @@ class Car {
 const car = new Car("Ford", "F-150", "red").setColor("pink").save();
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Prefer composition over inheritance
+### Geef de voorkeur aan compositie boven overerving
 
-As stated famously in [_Design Patterns_](https://en.wikipedia.org/wiki/Design_Patterns) by the Gang of Four,
-you should prefer composition over inheritance where you can. There are lots of
-good reasons to use inheritance and lots of good reasons to use composition.
-The main point for this maxim is that if your mind instinctively goes for
-inheritance, try to think if composition could model your problem better. In some
-cases it can.
+Zoals beroemd gesteld in [_Design Patterns_](https://en.wikipedia.org/wiki/Design_Patterns) door de Gang of Four,
+moet je compositie verkiezen boven overerving waar je kunt. Er zijn veel
+goede redenen om overerving te gebruiken en veel goede redenen om compositie te gebruiken.
+Het belangrijkste punt voor deze stelregel is dat als je geest instinctief voor
+overerving kiest, probeer dan te bedenken of compositie je probleem beter zou kunnen modelleren. In sommige
+gevallen kan dat.
 
-You might be wondering then, "when should I use inheritance?" It
-depends on your problem at hand, but this is a decent list of when inheritance
-makes more sense than composition:
+U vraagt ​​zich misschien af: "Wanneer moet ik overerving gebruiken?" Het
+hangt af van uw probleem, maar dit is een behoorlijke lijst van wanneer overerving
+meer zin heeft dan compositie:
 
-1. Your inheritance represents an "is-a" relationship and not a "has-a"
-   relationship (Human->Animal vs. User->UserDetails).
-2. You can reuse code from the base classes (Humans can move like all animals).
-3. You want to make global changes to derived classes by changing a base class.
-   (Change the caloric expenditure of all animals when they move).
+1. Je erfenis vertegenwoordigt een "is-a"-relatie en geen "has-a"- relatie (Mens->Dier vs. Gebruiker->Gebruikersgegevens).
+2. Je kunt code van de basisklassen hergebruiken (Mensen kunnen bewegen zoals alle dieren).
+3. Je wilt globale wijzigingen aanbrengen in afgeleide klassen door een basisklasse te wijzigen. (Verander het calorieverbruik van alle dieren wanneer ze bewegen).
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 class Employee {
@@ -1125,7 +1059,7 @@ class EmployeeTaxData extends Employee {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class EmployeeTaxData {
@@ -1150,22 +1084,15 @@ class Employee {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
 ## **SOLID**
 
 ### Single Responsibility Principle (SRP)
 
-As stated in Clean Code, "There should never be more than one reason for a class
-to change". It's tempting to jam-pack a class with a lot of functionality, like
-when you can only take one suitcase on your flight. The issue with this is
-that your class won't be conceptually cohesive and it will give it many reasons
-to change. Minimizing the amount of times you need to change a class is important.
-It's important because if too much functionality is in one class and you modify
-a piece of it, it can be difficult to understand how that will affect other
-dependent modules in your codebase.
+Zoals vermeld in Clean Code, "Er mag nooit meer dan één reden zijn voor een klasse om te veranderen". Het is verleidelijk om een ​​klasse vol te proppen met veel functionaliteit, zoals wanneer je maar één koffer mee mag nemen op je vlucht. Het probleem hiermee is dat je klasse niet conceptueel samenhangend is en dat het veel redenen geeft om te veranderen. Het is belangrijk om het aantal keren dat je een klasse moet veranderen te minimaliseren. Het is belangrijk omdat als er te veel functionaliteit in één klasse zit en je een deel ervan wijzigt, het moeilijk kan zijn om te begrijpen hoe dat andere afhankelijke modules in je codebase zal beïnvloeden.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 class UserSettings {
@@ -1185,7 +1112,7 @@ class UserSettings {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class UserAuth {
@@ -1212,16 +1139,15 @@ class UserSettings {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
 ### Open/Closed Principle (OCP)
 
-As stated by Bertrand Meyer, "software entities (classes, modules, functions,
-etc.) should be open for extension, but closed for modification." What does that
-mean though? This principle basically states that you should allow users to
-add new functionalities without changing existing code.
+Zoals Bertrand Meyer stelt: "software-entiteiten (klassen, modules, functies,
+enz.) moeten open zijn voor uitbreiding, maar gesloten voor modificatie." Wat
+betekent dat eigenlijk? Dit principe stelt in principe dat u gebruikers moet toestaan ​​om nieuwe functionaliteiten toe te voegen zonder bestaande code te veranderen.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 class AjaxAdapter extends Adapter {
@@ -1265,7 +1191,7 @@ function makeHttpCall(url) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class AjaxAdapter extends Adapter {
@@ -1303,24 +1229,24 @@ class HttpRequester {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
 ### Liskov Substitution Principle (LSP)
 
-This is a scary term for a very simple concept. It's formally defined as "If S
-is a subtype of T, then objects of type T may be replaced with objects of type S
-(i.e., objects of type S may substitute objects of type T) without altering any
-of the desirable properties of that program (correctness, task performed,
-etc.)." That's an even scarier definition.
+Dit is een angstaanjagende term voor een heel eenvoudig concept. Het is formeel gedefinieerd als "Als S
+een subtype van T is, dan kunnen objecten van type T vervangen worden door objecten van type S
+(d.w.z. objecten van type S kunnen objecten van type T vervangen) zonder enige
+wenselijke eigenschappen van dat programma te veranderen (correctheid, uitgevoerde taak,
+enz.)." Dat is een nog angstaanjagendere definitie.
 
-The best explanation for this is if you have a parent class and a child class,
-then the base class and child class can be used interchangeably without getting
-incorrect results. This might still be confusing, so let's take a look at the
-classic Square-Rectangle example. Mathematically, a square is a rectangle, but
-if you model it using the "is-a" relationship via inheritance, you quickly
-get into trouble.
+De beste verklaring hiervoor is als je een bovenliggende klasse en een onderliggende klasse hebt,
+dan kunnen de basisklasse en onderliggende klasse door elkaar worden gebruikt zonder
+onjuiste resultaten te krijgen. Dit kan nog steeds verwarrend zijn, dus laten we eens kijken naar het
+klassieke Square-Rectangle-voorbeeld. Wiskundig gezien is een vierkant een rechthoek, maar
+als je het modelleert met behulp van de "is-a"-relatie via overerving, kom je snel
+in de problemen.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 class Rectangle {
@@ -1375,7 +1301,7 @@ const rectangles = [new Rectangle(), new Rectangle(), new Square()];
 renderLargeRectangles(rectangles);
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class Shape {
@@ -1422,25 +1348,25 @@ const shapes = [new Rectangle(4, 5), new Rectangle(4, 5), new Square(5)];
 renderLargeShapes(shapes);
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
 ### Interface Segregation Principle (ISP)
 
-JavaScript doesn't have interfaces so this principle doesn't apply as strictly
-as others. However, it's important and relevant even with JavaScript's lack of
-type system.
+JavaScript heeft geen interfaces, dus dit principe is niet zo strikt van toepassing
+als andere. Het is echter belangrijk en relevant, zelfs met het gebrek aan
+typesysteem van JavaScript.
 
-ISP states that "Clients should not be forced to depend upon interfaces that
-they do not use." Interfaces are implicit contracts in JavaScript because of
+ISP stelt dat "Clients niet gedwongen moeten worden om afhankelijk te zijn van interfaces die
+ze niet gebruiken." Interfaces zijn impliciete contracten in JavaScript vanwege
 duck typing.
 
-A good example to look at that demonstrates this principle in JavaScript is for
-classes that require large settings objects. Not requiring clients to setup
-huge amounts of options is beneficial, because most of the time they won't need
-all of the settings. Making them optional helps prevent having a
-"fat interface".
+Een goed voorbeeld om naar te kijken dat dit principe in JavaScript demonstreert, is voor
+klassen die grote instellingenobjecten nodig hebben. Het is voordelig om clients niet te laten instellen
+enorme hoeveelheden opties, omdat ze meestal niet
+alle instellingen nodig hebben. Door ze optioneel te maken, voorkom je dat je een
+"dikke interface" hebt.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 class DOMTraverser {
@@ -1466,7 +1392,7 @@ const $ = new DOMTraverser({
 });
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class DOMTraverser {
@@ -1500,32 +1426,28 @@ const $ = new DOMTraverser({
 });
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
 ### Dependency Inversion Principle (DIP)
 
-This principle states two essential things:
+Dit principe stelt twee essentiële dingen:
 
-1. High-level modules should not depend on low-level modules. Both should
-   depend on abstractions.
-2. Abstractions should not depend upon details. Details should depend on
-   abstractions.
+1. Hoogwaardige modules zouden niet afhankelijk moeten zijn van laagwaardige modules. Beide zouden afhankelijk moeten zijn van abstracties.
+2. Abstracties zouden niet afhankelijk moeten zijn van details. Details zouden afhankelijk moeten zijn van abstracties.
 
-This can be hard to understand at first, but if you've worked with AngularJS,
-you've seen an implementation of this principle in the form of Dependency
-Injection (DI). While they are not identical concepts, DIP keeps high-level
-modules from knowing the details of its low-level modules and setting them up.
-It can accomplish this through DI. A huge benefit of this is that it reduces
-the coupling between modules. Coupling is a very bad development pattern because
-it makes your code hard to refactor.
+Dit kan in eerste instantie moeilijk te begrijpen zijn, maar als je met AngularJS hebt gewerkt,
+heb je een implementatie van dit principe gezien in de vorm van Dependency
+Injection (DI). Hoewel het geen identieke concepten zijn, zorgt DIP ervoor dat modules op hoog niveau de details van hun modules op laag niveau niet kennen en ze niet kunnen instellen.
+Het kan dit bereiken via DI. Een groot voordeel hiervan is dat het de
+koppeling tussen modules vermindert. Koppeling is een heel slecht ontwikkelingspatroon omdat het je code moeilijk te refactoren maakt.
 
-As stated previously, JavaScript doesn't have interfaces so the abstractions
-that are depended upon are implicit contracts. That is to say, the methods
-and properties that an object/class exposes to another object/class. In the
-example below, the implicit contract is that any Request module for an
-`InventoryTracker` will have a `requestItems` method.
+Zoals eerder vermeld, heeft JavaScript geen interfaces, dus de abstracties
+waarvan afhankelijk is, zijn impliciete contracten. Dat wil zeggen, de methoden
+en eigenschappen die een object/klasse blootstelt aan een ander object/klasse. In het
+voorbeeld hieronder is het impliciete contract dat elke Request-module voor een
+`InventoryTracker` een `requestItems`-methode zal hebben.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 class InventoryRequester {
@@ -1558,7 +1480,7 @@ const inventoryTracker = new InventoryTracker(["apples", "bananas"]);
 inventoryTracker.requestItems();
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 class InventoryTracker {
@@ -1603,33 +1525,29 @@ const inventoryTracker = new InventoryTracker(
 inventoryTracker.requestItems();
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-## **Testing**
+## **Testen**
 
-Testing is more important than shipping. If you have no tests or an
-inadequate amount, then every time you ship code you won't be sure that you
-didn't break anything. Deciding on what constitutes an adequate amount is up
-to your team, but having 100% coverage (all statements and branches) is how
-you achieve very high confidence and developer peace of mind. This means that
-in addition to having a great testing framework, you also need to use a
-[good coverage tool](https://gotwarlost.github.io/istanbul/).
+Testen is belangrijker dan verzenden. Als je geen tests of een
+onvoldoende hoeveelheid hebt, dan weet je niet zeker of je elke keer dat je code verzendt, niets kapot hebt gemaakt. Beslissen wat een voldoende hoeveelheid is, is aan je team, maar met 100% dekking (alle statements en branches) bereik je een zeer hoog vertrouwen en gemoedsrust voor de ontwikkelaar. Dit betekent dat je naast een geweldig testframework ook een
+[goede dekkingstool](https://gotwarlost.github.io/istanbul/) moet gebruiken.
 
-There's no excuse to not write tests. There are [plenty of good JS test frameworks](https://jstherightway.org/#testing-tools), so find one that your team prefers.
-When you find one that works for your team, then aim to always write tests
-for every new feature/module you introduce. If your preferred method is
-Test Driven Development (TDD), that is great, but the main point is to just
-make sure you are reaching your coverage goals before launching any feature,
-or refactoring an existing one.
+Er is geen excuus om geen tests te schrijven. Er zijn [genoeg goede JS-testframeworks](https://jstherightway.org/#testing-tools), dus zoek er een die je team prefereert.
+Wanneer je er een vindt die voor je team werkt, streef er dan naar om altijd tests te schrijven
+voor elke nieuwe feature/module die je introduceert. Als je voorkeursmethode
+Test Driven Development (TDD) is, is dat geweldig, maar het belangrijkste is om er gewoon voor te zorgen
+dat je je dekkingsdoelen bereikt voordat je een feature lanceert,
+of een bestaande feature refactort.
 
-## **Concurrency**
+## **Munteenheid**
 
-### Use Promises, not callbacks
+### Gebruik Promises, geen callbacks
 
-Callbacks aren't clean, and they cause excessive amounts of nesting. With ES2015/ES6,
-Promises are a built-in global type. Use them!
+Callbacks zijn niet schoon en veroorzaken buitensporige hoeveelheden nesting. Met ES2015/ES6,
+Promises zijn een ingebouwd globaal type. Gebruik ze!
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 import { get } from "request";
@@ -1653,7 +1571,7 @@ get(
 );
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 import { get } from "request-promise";
@@ -1671,17 +1589,16 @@ get("https://en.wikipedia.org/wiki/Robert_Cecil_Martin")
   });
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Async/Await are even cleaner than Promises
+### Async/Await zijn zelfs schoner dan Promises
 
-Promises are a very clean alternative to callbacks, but ES2017/ES8 brings async and await
-which offer an even cleaner solution. All you need is a function that is prefixed
-in an `async` keyword, and then you can write your logic imperatively without
-a `then` chain of functions. Use this if you can take advantage of ES2017/ES8 features
-today!
+Promises zijn een heel schoon alternatief voor callbacks, maar ES2017/ES8 brengt async en await
+die een nog schonere oplossing bieden. Het enige dat u nodig hebt is een functie die voorafgegaan wordt
+door een `async`-trefwoord, en dan kunt u uw logica dwingend schrijven zonder
+een `then`-keten van functies. Gebruik dit als u vandaag nog kunt profiteren van ES2017/ES8-functies!
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 import { get } from "request-promise";
@@ -1699,7 +1616,7 @@ get("https://en.wikipedia.org/wiki/Robert_Cecil_Martin")
   });
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 import { get } from "request-promise";
@@ -1720,25 +1637,24 @@ async function getCleanCodeArticle() {
 getCleanCodeArticle()
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-## **Error Handling**
+## **Error Handelen**
 
-Thrown errors are a good thing! They mean the runtime has successfully
-identified when something in your program has gone wrong and it's letting
-you know by stopping function execution on the current stack, killing the
-process (in Node), and notifying you in the console with a stack trace.
+Gegooide fouten zijn een goede zaak! Ze betekenen dat de runtime succesvol
+heeft geïdentificeerd wanneer er iets in uw programma is misgegaan en u dit laat weten
+door de uitvoering van de functie op de huidige stack te stoppen, het
+proces te beëindigen (in Node) en u in de console te informeren met een stack trace.
 
-### Don't ignore caught errors
+### Negeer geen caught errors
 
-Doing nothing with a caught error doesn't give you the ability to ever fix
-or react to said error. Logging the error to the console (`console.log`)
-isn't much better as often times it can get lost in a sea of things printed
-to the console. If you wrap any bit of code in a `try/catch` it means you
-think an error may occur there and therefore you should have a plan,
-or create a code path, for when it occurs.
+Niets doen met een opgevangen fout geeft je niet de mogelijkheid om ooit te repareren
+of te reageren op de fout. Het loggen van de fout naar de console (`console.log`)
+is niet veel beter, omdat het vaak verloren kan gaan in een zee van dingen die naar de console worden afgedrukt. Als je een stukje code in een `try/catch` verpakt, betekent dit dat je
+denkt dat er een fout kan optreden en daarom moet je een plan hebben,
+of een codepad maken, voor wanneer de fout optreedt.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 try {
@@ -1748,7 +1664,7 @@ try {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 try {
@@ -1764,12 +1680,11 @@ try {
 }
 ```
 
-### Don't ignore rejected promises
+### Negeer geen afgewezen promises
 
-For the same reason you shouldn't ignore caught errors
-from `try/catch`.
+Om dezelfde reden moet u de fouten die zijn caught in `try/catch` niet negeren.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 getdata()
@@ -1781,7 +1696,7 @@ getdata()
   });
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 getdata()
@@ -1799,15 +1714,15 @@ getdata()
   });
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-## **Comments**
+## **Commentaar**
 
-### Only comment things that have business logic complexity.
+### Geef alleen commentaar op zaken die een complexe bedrijfslogica hebben.
 
-Comments are an apology, not a requirement. Good code _mostly_ documents itself.
+Commentaar is een verontschuldiging, geen vereiste. Goede code documenteert zichzelf _meestal_.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 function hashIt(data) {
@@ -1829,7 +1744,7 @@ function hashIt(data) {
 }
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 function hashIt(data) {
@@ -1846,13 +1761,13 @@ function hashIt(data) {
 }
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Don't leave commented out code in your codebase
+### Laat geen uit commentaar gehaalde code in uw codebase staan
 
-Version control exists for a reason. Leave old code in your history.
+Versiebeheer bestaat niet voor niets. Laat oude code in je geschiedenis staan.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 doStuff();
@@ -1861,20 +1776,20 @@ doStuff();
 // doSoMuchStuff();
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 doStuff();
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
 
-### Avoid positional markers
+### Vermijd positiemarkeringen
 
-They usually just add noise. Let the functions and variable names along with the
-proper indentation and formatting give the visual structure to your code.
+Ze voegen meestal alleen maar ruis toe. Laat de functies en variabelenamen samen met de
+juiste inspringing en opmaak de visuele structuur aan uw code geven. Echter voor hoofdzaken maak je kleine kopjes.
 
-**Bad:**
+**Slecht:**
 
 ```javascript
 ////////////////////////////////////////////////////////////////////////////////
@@ -1893,7 +1808,7 @@ const actions = function() {
 };
 ```
 
-**Good:**
+**Goed:**
 
 ```javascript
 ///////////////////////////////
@@ -1912,4 +1827,4 @@ const actions = function() {
 };
 ```
 
-**[⬆ back to top](#table-of-contents)**
+**[⬆ terug naar boven](#inhoudsopgave)**
