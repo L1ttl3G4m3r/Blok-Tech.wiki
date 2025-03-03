@@ -119,62 +119,23 @@ Alle ideeën + uitleg:
 Ons gekozen concept is dus Tattoo samenstellen. voor de data API dachten we aan Picsart's AI Tattoo Generator. Pinterest zal ons helpen voor ideeën maar deze website heeft geen aparte API.
 
 Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. De volgende job stories zijn een **requirement list** geworden:
-<table align="center">
-        <tr>
-            <td><strong>List of requirements</strong></td>
-            <td><strong>Moscow methode</strong></td>
-        </tr>
-        <tr>      
-            <td>Preview van Tattoo</td>
-            <td>Could have</td>
-        </tr>
-        <tr>      
-            <td>Eigen font kiezen</td>
-            <td>Should have</td>
-        </tr>    
-            <td>Tattoo ideeën opslaan</td>
-            <td>Must have</td>
-        </tr>
-        <tr>      
-            <td>Kleur en grootte van tattoo aanpassen</td>
-            <td>Could have</td>
-            </tr>    
-            <td>Overzicht tattooshops/artiesten</td>
-            <td>Should have</td>
-        </tr>
-        <tr>      
-            <td>Afbeeldingen voor verduidelijking</td>
-            <td>Must have</td>
-        </tr>
-        <tr>      
-            <td>Sorteren op prijs</td>
-            <td>Should have</td>
-        </tr>
-        <tr>      
-            <td>Filters kunnen verwijderen en/of aanpassen</td>
-            <td>Must have</td>
-        </tr>
-        <tr>      
-            <td>Gerelateerde content verkrijgen</td>
-            <td>Should have</td>
-        </tr>
-        <tr>      
-            <td>Informatie over symbolen + vertalingen</td>
-            <td>Should have</td>
-        </tr>
-        <tr>      
-            <td>Op generatie suggesties krijgen</td>
-            <td>Could have</td>
-        </tr>
-        <tr>      
-            <td>Stijlen en ideeën vergelijken</td>
-            <td>Won't have</td>
-        </tr>
-        <tr>      
-            <td>Delen met anderen</td>
-            <td>Could have</td>
-        </tr>
-</table>
+
+| **List of requirements** | **Methods** |
+| :-- | :-- |
+| Preview van Tattoo | Could have |
+| Eigen font kiezen | Should have |
+| Tattoo ideeën opslaan | Must have |
+| Kleur en grootte van tattoo aanpassen | Could have |
+| Overzicht tattooshops/artiesten | Should have |
+| Afbeeldingen voor verduidelijking | Must have |
+| Sorteren op prijs | Should have |
+| Filters kunnen verwijderen en/of aanpassen | Must have |
+| Gerelateerde content verkrijgen| Should have |
+| Informatie over symbolen + vertalingen | Should have |
+| Op generatie suggesties krijgen | Could have |
+| Stijlen en ideeën vergelijken | Won't have |
+| Delen met anderen | Could have |
+
 
 ### Overzicht Schema API's
 
