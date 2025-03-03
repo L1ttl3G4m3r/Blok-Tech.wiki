@@ -40,4 +40,9 @@ Ik heb 3 lo-fi wireframes gemaakt in Figma die ik vrijdag ga voorstellen om te k
 Deze feedback ronde had ik geen vragen nog. Wellicht komen die volgende week als ik wat meer nog hebben coderen en het lukt niet. Vaak vraag ik deze dingen al namelijk in de les dus dan hoef ik die niet tijdens de feedback te vragen.
 
 ## Week 4
-Na de feedback zijn we in call gegaan om wat taken te verdelen. Mijn taak is geworden dat ik de GitHub bijhoud en voor nu dat ik de klaar.ejs bestand aanmaak zodat we volgende week hier meteen mee aan de slag mee kunnen als Christian de Database heeft opgezet.
+Na de feedback zijn we in call gegaan om wat taken te verdelen. Mijn taak is geworden dat ik de GitHub bijhoud en voor nu dat ik de klaar.ejs bestand aanmaak zodat we volgende week hier meteen mee aan de slag mee kunnen als Christian de Database heeft opgezet. Dit is gelukt. De code heb ik gepushed naar de development branch.
+![image](https://github.com/user-attachments/assets/f3f55981-5b24-4d76-9590-77a3206d02d1)
+
+Tijdens de eerste les van week 4 hebben Tess en ik de coding standards aangemaakt en aangepast. Deze heb ik naar het Nederlands vertaald zodat dit overeen komt met alle andere onderdelen binnen onze repository.
+
+In de les hebben we taken besproken. Mijn taak is om onderzoek te doen naar API's en welke wij waar in de code gaan gebruiken zodat dit overzichtelijker wordt voor ons als team.
