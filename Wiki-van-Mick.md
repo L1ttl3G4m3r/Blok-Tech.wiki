@@ -19,3 +19,8 @@
 
 * Ik heb een aantalwireframes toegevoegd, onze feedback was het kunnen laten zien van mensen hun tattoo's in de vorm van een post. Hier heb ik uiteindelijk 6 wireframes voor gemaakt. Je kunt artiesten taggen, maar ook tags toevoegen zodat die toepasbaar zijn voor de gebruiker.
 ![Image](https://github.com/user-attachments/assets/cb371d51-a63b-40d5-8a79-7ea5906b3d9d)
+
+### Oefening over _list.js_
+
+* Ik heb de oefening voor het filteren van zoekfuncties gedaan, dit is een erg handige en makkelijke manier om zoekresultaten te filteren. We kunnen dit gebruiken voor het taggen van verschillende artiesten en het toevoegen van tags bij tatoos op een post
+
