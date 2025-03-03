@@ -6,10 +6,11 @@
 
 ## Project Voortgang
 
-- [x] Concept bedenken
-- [x] 5 job stories p.p. + requirementlist
-- [ ] Lo-Fi wireframes
-- [ ] Coding standards maken
+- [ ] Lo-Fi wireframes + Flow (Tess)
+- [ ] Stijlblad (Mick)
+- [ ] Onderzoek API's + oefeningen hoe, wat, waar? (Kaylee)
+- [ ] Login coderen (Christian)
+- [ ] Prototype maken
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
 
