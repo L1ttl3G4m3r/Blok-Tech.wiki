@@ -10,7 +10,7 @@
 6. [Testen](#testen)
 7. [Munteenheid](#munteenheid)
 8. [Error handelingen](#error-handelingen)
-9. [Commenten](#commenten)
+9. [Commentaar](#commentaar)
 
 ## **Variabelen**
 
