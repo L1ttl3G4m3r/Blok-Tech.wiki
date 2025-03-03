@@ -45,4 +45,119 @@ Na de feedback zijn we in call gegaan om wat taken te verdelen. Mijn taak is gew
 
 Tijdens de eerste les van week 4 hebben Tess en ik de coding standards aangemaakt en aangepast. Deze heb ik naar het Nederlands vertaald zodat dit overeen komt met alle andere onderdelen binnen onze repository.
 
-In de les hebben we taken besproken. Mijn taak is om onderzoek te doen naar API's en welke wij waar in de code gaan gebruiken zodat dit overzichtelijker wordt voor ons als team.
+In de les hebben we taken besproken. Mijn taak is om onderzoek te doen naar API's en welke wij waar in de code gaan gebruiken zodat dit overzichtelijker wordt voor ons als team. Bij deze het onderdeel over API's:
+
+### Onderzoek API's
+
+#### 1. **ListJS**
+
+- **Functie**: Sorteer en filter systeem voor interactieve lijsten.
+- **Integratie**: Gebruik in frontend met JavaScript om interactieve lijsten te maken.
+
+
+#### 2. **Pinterest API**
+
+- **Functie**: Data voor tattoo-ideeën.
+- **Integratie**:
+    - Installeer `pinterest-node-api` met npm.
+    - Gebruik OAuth 2.0 voor authenticatie.
+    - Haal data op van Pinterest met behulp van API-methoden.
+
+
+#### 3. **Artisan Tattoo Assistant API**
+
+- **Functie**: Lijst van artiesten en shops.
+- **Integratie**:
+    - Clone de repository van GitHub.
+    - Installeer vereiste dependencies (Node.js, PostgreSQL of SQLite).
+    - Gebruik de API om artiesten en shops op te halen.
+
+
+#### 4. **Augmented Reality (AR) API**
+
+- **Functie**: Preview van tattoo op lichaam.
+- **Integratie**:
+    - Gebruik een AR-bibliotheek zoals AR.js of A-Frame.
+    - Integreer in frontend om AR-functionaliteit te bieden.
+
+
+#### Voorbeeld van AR.js Integratie
+
+```javascript
+// Voorbeeld van AR.js integratie
+const arjs = require('ar-js');
+
+// Maak een AR-scène
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(70, window.innerWidth / window.innerHeight, 0.01, 20);
+const renderer = new THREE.WebGLRenderer({
+  canvas: document.getElementById('canvas'),
+  antialias: true
+});
+
+// Voeg AR-functionaliteit toe
+const arButton = ARJS.Button.createButton(renderer, {
+  // Parameters
+});
+
+// Voeg tattoo-model toe aan de AR-scène
+const tattooModel = new THREE.Mesh(new THREE.SphereGeometry(0.5, 32, 32), new THREE.MeshBasicMaterial({ color: 0xffffff }));
+scene.add(tattooModel);
+
+// Update de AR-scène
+function animate() {
+  requestAnimationFrame(animate);
+  renderer.render(scene, camera);
+}
+animate();
+```
+
+
+#### Voorbeeld van Pinterest API Integratie
+
+```javascript
+// Voorbeeld van Pinterest API integratie
+const PinterestAPI = require('pinterest-node-api');
+const pinterest = new PinterestAPI({
+  app_id: 'YOUR_APP_ID',
+  app_secret: 'YOUR_APP_SECRET'
+});
+
+// Haal boards op
+pinterest.boards.getBoards({
+  fields: 'id,name'
+}, (err, response) => {
+  if (err) {
+    console.error(err);
+  } else {
+    console.log(response);
+  }
+});
+```
+
+
+#### Voorbeeld van Artisan Tattoo Assistant API Integratie
+
+```javascript
+// Voorbeeld van Artisan Tattoo Assistant API integratie
+const axios = require('axios');
+
+// Haal artiesten op
+axios.get('http://localhost:8080/artists')
+  .then(response => {
+    console.log(response.data);
+  })
+  .catch(error => {
+    console.error(error);
+  });
+```
+
+
+### Overzicht Schema
+
+| API Naam | Functie | Integratie |
+| :-- | :-- | :-- |
+| **ListJS** | Sorteer en filter systeem | Gebruik in frontend voor interactieve lijsten |
+| **Pinterest API** | Data voor tattoo-ideeën | Gebruik `pinterest-node-api` voor toegang tot Pinterest data |
+| **Artisan Tattoo Assistant API** | Lijst van artiesten en shops | Gebruik de API van GitHub voor artiesten en shops |
+| **Augmented Reality (AR) API** | Preview van tattoo op lichaam | Gebruik een AR-bibliotheek zoals AR.js of A-Frame |
