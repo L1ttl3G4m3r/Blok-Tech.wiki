@@ -17,7 +17,7 @@
 * Ik heb een aantal lo-fi wireframes gemaakt in Figma die ik vrijdag ga voorstellen:
 ![Image](https://github.com/user-attachments/assets/834aa2d5-a07b-46be-bee6-277b4def81f1)
 
-* Ik heb een aantalwireframes toegevoegd, onze feedback was het kunnen laten zien van mensen hun tattoo's in de vorm van een post. Hier heb ik uiteindelijk 6 wireframes voor gemaakt. Je kunt artiesten taggen, maar ook tags toevoegen zodat die toepasbaar zijn voor de gebruiker.
+* Ik heb een aantal wireframes toegevoegd, onze feedback was het kunnen laten zien van mensen hun tattoo's in de vorm van een post. Hier heb ik uiteindelijk 6 wireframes voor gemaakt. Je kunt artiesten taggen, maar ook tags toevoegen zodat die toepasbaar zijn voor de gebruiker.
 ![Image](https://github.com/user-attachments/assets/cb371d51-a63b-40d5-8a79-7ea5906b3d9d)
 
 ### Oefening over _list.js_
