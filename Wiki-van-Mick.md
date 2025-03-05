@@ -22,5 +22,22 @@
 
 ### Oefening over _list.js_
 
-* Ik heb de oefening voor het filteren van zoekfuncties gedaan, dit is een erg handige en makkelijke manier om zoekresultaten te filteren. We kunnen dit gebruiken voor het taggen van verschillende artiesten en het toevoegen van tags bij tatoos op een post
+* Ik heb de oefening voor het filteren van zoekfuncties gedaan, dit is een erg handige en makkelijke manier om zoekresultaten te filteren. We kunnen dit gebruiken voor het taggen van verschillende artiesten en het toevoegen van tags bij tatoos op een post.
 <img width="1680" alt="Image" src="https://github.com/user-attachments/assets/74d3af92-6f20-41c8-986d-9769960aca24"/>
+
+## Fase 2 _Visualisatie_
+
+### Moodboard
+
+* Voordat we een visuele identiteit konden creëren heb ik eerst gekeken naar inspirerende visuals van andere mensen. Dit heb ik uiteindelijk in één moodboard verwerkt. Zo willen we gebruik maken van capslock headers en donkere achtergronden met daarop lichte opvallende kleuren op het zwart. 
+
+![Image](https://github.com/user-attachments/assets/5af85680-bbcf-4431-a5c1-448d71043fcc)
+
+### Logo ontwerp
+
+* Het logo van Inkspire heeft een naald om het tattoeëren te symboliseren mar ook dat er uit die naald iets moois ontstaat. We hebben bij het logo gebruik gemaakt van een "in your face" lettertype. Ik heb ook een aantal variaties uitgeprobeerd zodat ik uit meerdere logo's kon kiezen.
+
+![Image](https://github.com/user-attachments/assets/f47113cc-a375-4ce2-86d3-9036283f0a7e)
+
+![Image](https://github.com/user-attachments/assets/21cdc4c3-1029-40d7-8542-a93462d2ffe6)
+Uiteindelijke resultaat
