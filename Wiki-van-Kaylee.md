@@ -162,8 +162,41 @@ axios.get('http://localhost:8080/artists')
 | **Artisan Tattoo Assistant API** | Lijst van artiesten en shops | Gebruik de API van GitHub voor artiesten en shops |
 | **Augmented Reality (AR) API** | Preview van tattoo op lichaam | Gebruik een AR-bibliotheek zoals AR.js of A-Frame |
 
-In de tweede les hebben we uitleg gekregen over hashing, validators en xss. Dit heb ik meteen toegevoegd aan onze code zodat deze beter beschermd is.
+In de tweede les hebben we uitleg gekregen over hashing, validators en xss. Dit heb ik meteen toegevoegd aan onze code zodat deze beter beschermd is. Ook heb ik Christian geholpen met het uitleggen van het maken van een login pagina.
 
 ![image](https://github.com/user-attachments/assets/e3fe9a99-1ed7-47f3-bbd3-237f61b70706)
 ![image](https://github.com/user-attachments/assets/fa548e37-2e6d-4082-81d1-509a1eb6420d)
 
+Hierna wilde ik toch wat dieper duiden in de API's en of er niet betere opties zijn. Hier komt de volgende informatie vandaan:
+
+### API research
+
+1. **Pinterest API:** De API kan worden gebruikt om pins en borden op te halen, echter vereist dit wel goedkeuring van Pinterest en dat maakt het mogelijk beperkt.
+
+2. **Alternatieve API's:** Voor meer flexibiliteit heb ik de volgende API's gevonden:
+* Getty Images API: Biedt een grote collectie stockfoto's, waaronder tattoo-afbeeldingen.
+* Unsplash API: Gratis te gebruiken en biedt een breed scala aan afbeeldingen, inclusieg tattoo's.
+
+
+Hieruit is wel gekomen dat Pinterest niet de meest fijne manier is om deze data op te halen. Daarom heb ik ervoor gekozen om dit aan te passen naar Unsplash API.
+
+Mijn volgende vraag gaat over **Artisan Tattoo Assistant API**. Wat kan dit en is het echt geschikt voor ons? Dit heb ik gevonden:
+
+De database gaat over het opvragen van shops, artiesten, customers en appointments. Nou willen wij customers niet gaan gebruiken dus die zullen we eruit laten, maar deze api zou wel fijn kunnen werken met onze andere API van Unsplash.
+
+
+Deze zelfde vraag heb ik over **Augmented Reality (AR) API** en zijn werking hiervan:
+
+We kunnen ARKit of ARCore gebruiken om oppervlaktes te detecteren en hier objecten op te plakken, maar de database van eventuele afbeeldingen kunnen wij niet zomaar vanuit een plaatje zomaar koppelen vanwege background etc. Dit zal dus ook een optie worden die wij als laatste gaan uitproberen en testen. Wel kunnen we dan denken aan de volgende onderdelen:
+
+1. Huiddetectie: Door het gebruik van computervision-algoritmen kan de huid gedetecteerd worden en daarop een plaatje geplaatst worden.
+2. Tattoo-overlay: Het plaatsen van virtuele tattoo-ontwerpen op de huis en deze realtime aan kunnen passen.
+3. Aanpassing: Hiermee zorg je dat de gebruiker de grootte, positie en rotatie kan aanpassen van de virtuele tattoo.
+4. Realistische weergave: Hiermee implementeer je geavanceerde renderingtechnieken om de virtuele tattoo er natuurlijk uit te laten zien.
+
+
+### Feedback
+
+Vragen die ik zelf heb:
+* Hoe combineer je API's op een makkelijke manier. We hebben nu een api met artiesten en shops etc. Hoe koppel je deze aan bijvoorbeeld unsplash api waarbij je allemaal plaatjes hebt van tattoo's.
+* Hoe kan je op een makkelijke manier tags koppelen aan foto's? Er is geen API voor.
