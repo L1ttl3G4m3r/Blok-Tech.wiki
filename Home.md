@@ -153,7 +153,7 @@ Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. 
 | API Naam | Functie | Integratie |
 | :-- | :-- | :-- |
 | **ListJS** | Sorteer en filter systeem | Gebruik in frontend voor interactieve lijsten |
-| **Pinterest API** | Data voor tattoo-ideeën | Gebruik `pinterest-node-api` voor toegang tot Pinterest data |
+| **Unsplash API** | Data voor afbeeldingen, waaronder tattoo's | Gebruik `unsplash.node.api` voor toegang tot Pinterest data |
 | **Artisan Tattoo Assistant API** | Lijst van artiesten en shops | Gebruik de API van GitHub voor artiesten en shops |
 | **Augmented Reality (AR) API** | Preview van tattoo op lichaam | Gebruik een AR-bibliotheek zoals AR.js of A-Frame |
 
