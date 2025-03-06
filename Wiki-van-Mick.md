@@ -27,12 +27,12 @@
 
 ## Fase 2 _Visualisatie_
 
-### Dark & Bold (Zwart + Accenten)
-* **Waarom?** Veel tattoo-artists werken met zwarte inkt en gedetailleerde lijnen. Een donkere UI met contrasterende kleuren geeft deze uitstraling goed weer.
 
 ### Moodboard
 
 * Voordat we een visuele identiteit konden creëren heb ik eerst gekeken naar inspirerende visuals van andere mensen. Dit heb ik uiteindelijk in één moodboard verwerkt. Zo willen we gebruik maken van capslock headers en donkere achtergronden met daarop lichte opvallende kleuren op het zwart voor extra contrast en dus bevorderen van de leesbaarheid. 
+
+* **Waarom?** Veel tattoo-artists werken met zwarte inkt en gedetailleerde lijnen. Een donkere UI met contrasterende kleuren geeft deze uitstraling goed weer.
 
 ![Image](https://github.com/user-attachments/assets/5af85680-bbcf-4431-a5c1-448d71043fcc)
 
@@ -42,7 +42,7 @@
 
 ![Image](https://github.com/user-attachments/assets/f47113cc-a375-4ce2-86d3-9036283f0a7e)
 
-![Image](https://github.com/user-attachments/assets/21cdc4c3-1029-40d7-8542-a93462d2ffe6)
-Uiteindelijke resultaat
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/21cdc4c3-1029-40d7-8542-a93462d2ffe6" />
 
+<img width="1079" alt="Image" src="https://github.com/user-attachments/assets/4dfe6cc8-69fe-48b8-9ce6-5c4a2be76f28" />
 
