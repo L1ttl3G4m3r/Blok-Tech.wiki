@@ -1,4 +1,4 @@
-# Oriënteren en begrijpen 
+# Week 3 - Oriënteren en begrijpen 
 
 ## Online onderzoek populariteit van tatoeages
 In Nederland stijgt al jaren de populariteit van tatoeages. In 2019 meldde het academische ziekenhuis [Amsterdam UMC](https://www.vumc.nl/nieuws/nieuwsdetail/zeven-feitjes-over-de-tattoopoli.htm?.com) dat ongeveer 10-12 procent van Nederlanders een tatoeage had. Drie jaar later suggereerde de [NOS](https://nos.nl/artikel/2502919-tatoeage-is-populair-aantal-tattooshops-amsterdam-stijgt-explosief?.com)dat dit percentage was gestegen naar ongeveer een derde van de Nederlandse bevolking. Deze groei wordt ook weerspiegeld in het aantal tattooshops: in 2013 waren er 958 shops, maar in 2020 was het gestegen naar 2041 shops, volgens [NU.nl](https://www.nu.nl/economie/6071640/nederlanders-zetten-steeds-vaker-tatoeages-aantal-shops-ruim-verdubbeld.html?.com%2F). 
@@ -60,3 +60,9 @@ _7. Zou je de website gebruiken voor je volgende tattoo?_
 <img width="734" alt="Lo-Fi schermschetsen (tattoo)" src="https://github.com/user-attachments/assets/03970a45-59fb-4425-83a9-3dc4de1641a0" />
 
 Als de gebruiker op een afbeelding klikt komt hij bij het eerste scherm. Als je op de deelknop drukt kom je bij het tweede scherm. En als je op de opslaan knop drukt wordt de knop ingekleurd als feedback. 
+
+# Week 4 
+
+## Prototype 
+<img width="744" alt="Schermafbeelding 2025-03-06 om 19 23 15" src="https://github.com/user-attachments/assets/c0e004e3-2409-49d8-be86-32ef7613b142" />
+
