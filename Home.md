@@ -16,7 +16,7 @@
 
 ## Project Voortgang
 
-- [ ] Lo-Fi wireframes + Flow (Tess)
+- [x] Lo-Fi wireframes + Flow (Tess)
 - [ ] Stijlblad (Mick)
 - [x] Onderzoek API's + oefeningen hoe, wat, waar? (Kaylee)
 - [ ] Login coderen (Christian)
