@@ -161,3 +161,8 @@ axios.get('http://localhost:8080/artists')
 | **Pinterest API** | Data voor tattoo-ideeën | Gebruik `pinterest-node-api` voor toegang tot Pinterest data |
 | **Artisan Tattoo Assistant API** | Lijst van artiesten en shops | Gebruik de API van GitHub voor artiesten en shops |
 | **Augmented Reality (AR) API** | Preview van tattoo op lichaam | Gebruik een AR-bibliotheek zoals AR.js of A-Frame |
+
+In de tweede les hebben we uitleg gekregen over hashing, validators en xss. Dit heb ik meteen toegevoegd aan onze code zodat deze beter beschermd is.
+![image](https://github.com/user-attachments/assets/e3fe9a99-1ed7-47f3-bbd3-237f61b70706)
+![image](https://github.com/user-attachments/assets/fa548e37-2e6d-4082-81d1-509a1eb6420d)
+
