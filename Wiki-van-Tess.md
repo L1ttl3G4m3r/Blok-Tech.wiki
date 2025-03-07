@@ -66,3 +66,6 @@ Als de gebruiker op een afbeelding klikt komt hij bij het eerste scherm. Als je 
 ## Prototype 
 <img width="744" alt="Schermafbeelding 2025-03-06 om 19 23 15" src="https://github.com/user-attachments/assets/c0e004e3-2409-49d8-be86-32ef7613b142" />
 
+## Feedback vragen
+
+
