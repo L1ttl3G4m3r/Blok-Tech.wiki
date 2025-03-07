@@ -35,17 +35,24 @@ welkom pagina aangemaakt
 
 onderzoek naar Apple Sign In voor onze app. 
 voordelen 
-Privacyvriendelijk – Apple deelt minder persoonlijke gegevens dan andere inlogmethoden. Gebruikers kunnen zelfs hun e-mailadres verbergen.
-Eenvoudige gebruikerservaring – Inloggen met Face ID of Touch ID maakt het snel en veilig.
-Verplicht voor iOS-apps met andere sociale logins – Als je Google of Facebook-login aanbiedt in een iOS-app, vereist Apple dat je ook "Sign in with Apple" ondersteunt.
-Sterke beveiliging – Gebruikt JWT (JSON Web Token) en OAuth 2.0 voor veilige authenticatie.
-Werkt cross-platform – Niet alleen voor iOS-apps, maar ook voor web-apps met de JavaScript SDK
+- Privacyvriendelijk – Apple deelt minder persoonlijke gegevens dan andere inlogmethoden. Gebruikers kunnen zelfs hun e-mailadres verbergen.
+
+- Eenvoudige gebruikerservaring – Inloggen met Face ID of Touch ID maakt het snel en veilig.
+
+- Verplicht voor iOS-apps met andere sociale logins – Als je Google of Facebook-login aanbiedt in een iOS-app, vereist Apple dat je ook "Sign in with Apple" ondersteunt.
+
+- Sterke beveiliging – Gebruikt JWT (JSON Web Token) en OAuth 2.0 voor veilige authenticatie.
+
+- Werkt cross-platform – Niet alleen voor iOS-apps, maar ook voor web-apps met de JavaScript SDK
 
 nadelen
-Beperkt tot Apple-gebruikers – Werkt alleen voor gebruikers met een Apple ID. Als je een breed publiek wilt bedienen, heb je andere inlogopties nodig (bijv. Google, Facebook, e-mail).
-E-mailafscherming kan lastig zijn – Als gebruikers kiezen om hun e-mailadres te verbergen, krijgen ze een door Apple gegenereerd @privaterelay.appleid.com-adres. Dit kan communicatie en accountbeheer bemoeilijken.
-Meer implementatiewerk dan standaard e-mail-login – Je moet JWT’s verwerken, Apple’s OAuth 2.0 begrijpen en zorgen dat het goed werkt op verschillende platforms.
-Beperkingen in gebruikersgegevens – Apple deelt minder informatie dan Google of Facebook, bijvoorbeeld geen profielafbeeldingen of demografische gegevens.
+- Beperkt tot Apple-gebruikers – Werkt alleen voor gebruikers met een Apple ID. Als je een breed publiek wilt bedienen, heb je andere inlogopties nodig (bijv. Google, Facebook, e-mail).
+
+- E-mailafscherming kan lastig zijn – Als gebruikers kiezen om hun e-mailadres te verbergen, krijgen ze een door Apple gegenereerd @privaterelay.appleid.com-adres. Dit kan communicatie en accountbeheer bemoeilijken.
+
+- Meer implementatiewerk dan standaard e-mail-login – Je moet JWT’s verwerken, Apple’s OAuth 2.0 begrijpen en zorgen dat het goed werkt op verschillende platforms.
+
+- Beperkingen in gebruikersgegevens – Apple deelt minder informatie dan Google of Facebook, bijvoorbeeld geen profielafbeeldingen of demografische gegevens.
 
 Wat vind de doelgroep?
 ik heb een aantal mensen gevraagd of ze apple sign in gebruiken en of ze het fijn vinden. De meeste antwoorden dat ze het zeker gebruiken omdat het heel makkelijk is en omdat het veilig is met de verificatie. Het overige deel zegt dat ze het niet gebruiken omdat het niet werkt met hun email.
