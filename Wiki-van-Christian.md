@@ -55,6 +55,7 @@ nadelen
 - Beperkingen in gebruikersgegevens – Apple deelt minder informatie dan Google of Facebook, bijvoorbeeld geen profielafbeeldingen of demografische gegevens.
 
 Wat vind de doelgroep?
+
 ik heb een aantal mensen gevraagd of ze apple sign in gebruiken en of ze het fijn vinden. De meeste antwoorden dat ze het zeker gebruiken omdat het heel makkelijk is en omdat het veilig is met de verificatie. Het overige deel zegt dat ze het niet gebruiken omdat het niet werkt met hun email.
 
 
