@@ -52,4 +52,5 @@
 
 * Vragen voor feedbacksessie
 
-* Is het visuele onderzoek voldoende of moet er extra onderbouwing komen.
+* Is het visuele onderzoek voldoende of moet er extra onderbouwing komen?
+* Hoe koppel je partials aan elkaar? index.ejs?
