@@ -49,3 +49,7 @@
 * Wij hebben gekozen voor een stijl die dichtbij het tatoeëren staat, maar ook gebruiksvriendelijk voor de gebruiker door contrasterende kleuren te gebruiken en een duidelijk leesbaar font (capslock bij headings en bij bodytekst een wat lichter non capslock font).
 * De gekozen stijl is in het geheel een redelijk simpele stijl met geen illustraties omdat de content van de app centraal moet staan. 
 * Wij maken gebruik van consistent kleurgebruik waardoor er echt één stijl wordt neergezet.
+
+* Vragen voor feedbacksessie
+
+* Is het visuele onderzoek voldoende of moet er extra onderbouwing komen.
