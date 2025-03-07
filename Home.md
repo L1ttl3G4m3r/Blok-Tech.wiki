@@ -21,6 +21,14 @@
 - [x] Onderzoek API's + oefeningen hoe, wat, waar? (Kaylee)
 - [ ] Login coderen (Christian)
 - [ ] Prototype maken
+- [ ] html + css homepage (Mick)
+- [ ] Loginpagina fixen (Christian)
+- [ ] Wachtwoord vergeten (Christian)
+- [ ] Collection artiesten (Christian)
+- [ ] API IOS onderzoeken (Kaylee)
+- [ ] API implementeren (Kaylee)
+
+
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
 
