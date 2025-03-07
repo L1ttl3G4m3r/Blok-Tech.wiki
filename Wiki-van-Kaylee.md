@@ -204,3 +204,14 @@ We kunnen ARKit of ARCore gebruiken om oppervlaktes te detecteren en hier object
 **Antwoord:**
 * Het eerste onderdeel over de API's combineren is niet echt realistisch en niet handig. Wat een betere optie is is om twee verschillende gebruikers te laten maken dat Artiesten zelf kunnen kiezen welke tattoo's zij kunnen maken om zo hun eigen portfolio aan te maken, waar gebruikers dan op kunnen vinden.
 * Tags koppelen is wat moeilijk. De docent geeft aan dat het misschien een betere optie is om een "achter de hand" data collectie te hebben waar alle tags instaan. Eventueel (zat ik zelf aan te denken) kan je bij het maken van een eigen collectie dat mensen dit zelf kunnen toevoegen i.p.v. dat wij alle afbeeldingen toevoegen. Zo maken we meer een community waar elke gebruiker kan bijdragen aan een betere app/website.
+
+## Week 5
+Na de feedback ben ik meteen aan de slag gegaan met het kijken naar de ios API voor het aan kunnen spreken van de camera en fotobibliotheek. Echter na wat onderzoek ben ik erachter gekomen dat er helemaal geen API voor nodig is. De benodigde code heb ik toegevoegd en werkt voor in ieder geval de website.
+
+![image](https://github.com/user-attachments/assets/1fd7d40a-8773-40de-8911-8b3150ae42c9)
+
+
+Nu wilde ik ook checken of het echt op ios werkt dus ben ik gaan uitzoeken hoe ik mijn localhost kan delen over wifi naar mijn telefoon. De volgende code heb ik alleen toe hoeven voegen en ook toen ik keek op mijn telefoon werkte de knop.
+
+![image](https://github.com/user-attachments/assets/0b2b9348-0865-4c1d-913c-5bffa21b162d)
+<img src="https://github.com/user-attachments/assets/2058899e-b7f9-4193-bd80-2d53d2dd93d5"  width=20%>
