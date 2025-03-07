@@ -27,6 +27,7 @@
 - [ ] Collection artiesten (Christian)
 - [x] API IOS onderzoeken (Kaylee)
 - [ ] API implementeren (Kaylee)
+- [ ] Aanpassingen commentaar verwerken Figma (Tess)
 
 
 
