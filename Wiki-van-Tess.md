@@ -66,6 +66,12 @@ Als de gebruiker op een afbeelding klikt komt hij bij het eerste scherm. Als je 
 ## Prototype 
 <img width="744" alt="Schermafbeelding 2025-03-06 om 19 23 15" src="https://github.com/user-attachments/assets/c0e004e3-2409-49d8-be86-32ef7613b142" />
 
+## Feedback 
+* Onderbouwen waarom ik iets gekozen heb in grote lijnen niet voor elk scherm. Dus bij de vragenlijst vertellen hoe ik erop ben gekomen en valideren waarom dit de beste keuze is.
+* Maak het formulier in divs, zodat het niet allemaal andere pagina's worden.
+* Bij vraag 4 (stijlen) moet ik meer plaatjes gebruiken.
+* Bij vraag 4 (stijlen) moet ik nog onderzoeken wat de beste manier is om deze grote vraag het beste kan visualiseren.
+* Mooie gedetailleerde schermen met goede flow, zodat het team een goede leidraad hebben. 
 
 
 
