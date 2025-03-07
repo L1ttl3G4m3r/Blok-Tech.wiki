@@ -197,6 +197,10 @@ We kunnen ARKit of ARCore gebruiken om oppervlaktes te detecteren en hier object
 
 ### Feedback
 
-Vragen die ik zelf heb:
+**Vragen die ik zelf heb:**
 * Hoe combineer je API's op een makkelijke manier. We hebben nu een api met artiesten en shops etc. Hoe koppel je deze aan bijvoorbeeld unsplash api waarbij je allemaal plaatjes hebt van tattoo's.
 * Hoe kan je op een makkelijke manier tags koppelen aan foto's? Er is geen API voor.
+
+**Antwoord:**
+* Het eerste onderdeel over de API's combineren is niet echt realistisch en niet handig. Wat een betere optie is is om twee verschillende gebruikers te laten maken dat Artiesten zelf kunnen kiezen welke tattoo's zij kunnen maken om zo hun eigen portfolio aan te maken, waar gebruikers dan op kunnen vinden.
+* Tags koppelen is wat moeilijk. De docent geeft aan dat het misschien een betere optie is om een "achter de hand" data collectie te hebben waar alle tags instaan. Eventueel (zat ik zelf aan te denken) kan je bij het maken van een eigen collectie dat mensen dit zelf kunnen toevoegen i.p.v. dat wij alle afbeeldingen toevoegen. Zo maken we meer een community waar elke gebruiker kan bijdragen aan een betere app/website.
