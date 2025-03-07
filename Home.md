@@ -25,7 +25,7 @@
 - [ ] Loginpagina fixen (Christian)
 - [ ] Wachtwoord vergeten (Christian)
 - [ ] Collection artiesten (Christian)
-- [ ] API IOS onderzoeken (Kaylee)
+- [x] API IOS onderzoeken (Kaylee)
 - [ ] API implementeren (Kaylee)
 
 
