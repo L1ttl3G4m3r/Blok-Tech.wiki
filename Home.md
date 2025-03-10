@@ -16,17 +16,12 @@
 
 ## Project Voortgang
 
-- [x] Lo-Fi wireframes + Flow (Tess)
-- [x] Stijlblad (Mick)
-- [x] Onderzoek API's + oefeningen hoe, wat, waar? (Kaylee)
-- [ ] Login coderen (Christian)
-- [ ] Prototype maken
+- [ ] (Voor iedereen) Probeer je code na het maken meteen op de development branche te zetten.
 - [ ] html + css homepage (Mick)
-- [ ] Loginpagina fixen (Christian)
 - [ ] Wachtwoord vergeten (Christian)
-- [ ] Collection artiesten (Christian)
-- [x] API IOS onderzoeken (Kaylee)
-- [ ] API implementeren (Kaylee)
+- [ ] Collection artiesten aanmaken in database (Christian)
+- [ ] API implementeren (Ik wacht totdat een aantal pagina's zijn aangemaakt voor verdere API's) (Kaylee)
+- [ ] Registratie pagina aanmaken artiesten (Kaylee)
 - [ ] Aanpassingen commentaar verwerken Figma (Tess)
 
 
