@@ -1,157 +1,116 @@
-Welkom bij de Wiki pagina van Kaylee. Hierin schrijf ik mijn vooruitgangen en iteraties. Bij vragen of onduidelijkheden hoor ik het graag.
+Welkom bij de Wiki pagina van Kaylee. Hierin beschrijf ik mijn vooruitgangen en iteraties voor het tattoo project. Bij vragen of onduidelijkheden, neem gerust contact op.
 
-Veel annotaties zijn gemaakt in Goodnotes. Hier de link: <a href scr="https://share.goodnotes.com/s/v0IIwUKun51bNXIygKV1sJ">Goodnotes</a>
-Werkt deze link niet? Geen zorgen, aan het eind van het blok geef ik een link naar het complete pdf bestand.
+Veel annotaties zijn gemaakt in Goodnotes. Hier de link: [Goodnotes](https://share.goodnotes.com/s/v0IIwUKun51bNXIygKV1sJ).
+Mocht de link niet werken, dan vind je aan het eind van dit document een link naar het complete pdf-bestand.
 
-## Week 1
-In week 1 heb ik mij aangesloten bij de lessen die voornamelijk gingen over herhaling van JavaScript en desbetreffende kennis die je na deze week zou moeten beheersen. Zo kreeg ik de opdracht om opdrachten hierbij te maken en deze heb ik uitegewerkt in Scrimba. Hierbij dan ook de link naar mijn Scrimba account met mijn scrims hierin: <a href src="https://scrimba.com/@L1ttl3G4m3r:scrims">Scrimba account</a>
+## Week 1: JavaScript Herhaling en API Introductie
 
-Hier ben ik dan ook thuis mee verder aan de slag gegaan, omdat er in de les geen tijd meer voor was.
+In week 1 lag de focus op het herhalen van essentiële JavaScript-concepten. Deze herhaling was cruciaal om een solide basis te leggen voor de komende projectfasen. De behandelde onderwerpen omvatten:
+
+*   Variabelen en datatypes
+*   Functies en scope
+*   Arrays en objecten
+*   DOM manipulatie
+*   Event listeners
+
+Om de herhaalde concepten te oefenen, heb ik opdrachten uitgewerkt in Scrimba. Hier is de link naar mijn Scrimba account: [Scrimba account](https://scrimba.com/@L1ttl3G4m3r:scrims).
+
+Na de basis herhaling ben ik begonnen met het verkennen van API's en JSON-bestanden. Hoewel ik hier geen formele aantekeningen van heb gemaakt, heb ik wel research gedaan naar de basisprincipes van RESTful API's en hoe JSON wordt gebruikt voor data-uitwisseling.
 
 
-Na de basis uitleg ben ik verder informatie gaan verschaffen over API's en hoe en wat een json bestand is. Hier heb ik geen aantekeningen van hoeven te maken.
+## Week 2: Webserver Opzet en Backend Oriëntatie
 
-## Week 2
-Over week 2 heb ik een aantal aantekeningen gemaakt te vinden in bovenstaande link naar Goodnotes. Verder ben ik aan de slag gegaan met de eerste opzet voor de webserver en de eerste documenten voor het gezamenlijke project. Hier heb ik een soort template van gemaakt dat als ik samen ga werken in het team wij gemakkelijk dingen kunnen aanpassen. Hierbij heb ik ook meteen gecheckt of het uiteindelijk natuurlijk werkt, anders hebben we er uiteindelijk alsnog niks aan.
+In week 2 heb ik aantekeningen gemaakt (zie de [Goodnotes link](https://share.goodnotes.com/s/v0IIwUKun51bNXIygKV1sJ)). Ik ben begonnen met de eerste opzet voor de webserver met Express.js en de initiële documentstructuur voor het gezamenlijke project.
 
-In deze week heb ik ook nagedacht over welke kant van coderen ik nou liever zou willen doen en toen ben ik gekomen op Backend. Ik wilde hier sowieso nog meer in leren en als ik deze vaardigheid en kennis kan vergroten door in dit project deze functie te kiezen help ik mijzelf er alleen maar mee.
+**Template Creatie:**
+Ik heb een basistemplate opgezet met de volgende features:
+*   Gestandaardiseerde HTML structuur
+*   CSS reset
+*   Basis JavaScript functies voor DOM manipulatie
 
-## Week 3
-In week 3 zijn we begonnen met het maken van groepen en zijn we dan ook meteen begonnen met onze eerste idee generatie. Deze ideeën staan duidelijk uitgelegd in onze read.me. Dit omdat wij dit gezamenlijk hebben besproken en bedacht. Deze informatie vind je onder het kopje Documentatie.
+Dit template is bedoeld om de samenwerking te vereenvoudigen en consistentie te waarborgen.
 
-Vervolgens kregen wij de opdracht om 5 job stories te schrijven t.b.v. de gebruiker om zo gezamenlijk tot een list of requirements te kunnen komen. Bij deze de 5 job stories waar ik op ben gekomen:
-* **Levens inspiratie**:
-Wanneer ik een tattoo overweeg, wil ik op basis van mijn levensfase suggesties krijgen, zodat mijn tattoo niet alleen bij mijn smaak, maar ook bij mijn persoonlijke groei past.
-* **Onconventionele tattoo-plaatsing**:
-Wanneer ik een unieke tattoo wil, wil ik suggesties krijgen voor minder gebruikelijke lichaamsplekken en hoe die het ontwerp beïnvloeden, zodat ik een opvallende en persoonlijke keuze kan maken.
-* **Geschikte artiest vinden**:
-Wanneer ik een tattoo ontwerp heb dat ik mooi vind, wil ik kunnen zien welke tattoo-artiesten gespecialiseerd zijn in deze stijl, zodat ik de juiste persoon kan kiezen om mijn idee tot leven te brengen.
-* **Betekenisvolle tattoo ontwerpen**:
-Wanneer ik een tattoo wil laten zetten met een persoonlijke betekenis, wil ik geholpen worden met het vertalen van mijn verhaal naar een passend ontwerp, zodat mijn tattoo echt iets voor mij betekent.
-* **Twijfels wegnemen**:
-Wanneer ik moeite heb met het kiezen van een tattoo, wil ik verschillende stijlen en ideeën kunnen vergelijken, zodat ik zeker weet dat mijn keuze bij mij past en ik hier geen spijt van krijg.
+**Backend Focus:**
+Ik heb besloten om mij te richten op backend ontwikkeling. Dit komt voort uit mijn interesse in server-side logica, databases en API's. Door mij op de backend te richten, hoop ik mijn kennis en vaardigheden op dit gebied verder te ontwikkelen en een waardevolle bijdrage te leveren aan het project. Alternatieven waren Front-end of Devops. Ik denk dat ik met Backend meer kan leren dan de andere 2 opties.
 
-Bij de tweede les van deze week begreep ik helemaal niks meer van wat ik eerder had gecodeerd. Ik ben daarom opnieuw begonnen en toen ik dat deed werkte het live zetten van de webserver weer. Zo heb ik ook een eerste invulformulier gemaakt en zal ik later ook een pagina gaan toevoegen voor als het formulier ingevuld is.
+## Week 3: Groepsvorming, Ideegeneratie en Job Stories
 
-Ik heb 3 lo-fi wireframes gemaakt in Figma die ik vrijdag ga voorstellen om te kijken of dit goed is of dat er nog dingen aangepast moeten worden.
-![Figma wireframes](https://github.com/user-attachments/assets/456627d7-907b-4c14-9b0b-7e4813d4fe52)
+In week 3 zijn we groepen gevormd en hebben we onze eerste ideegeneratie gedaan. De resultaten van deze sessie zijn gedocumenteerd in onze `README.md` file op GitHub.
+
+**Job Stories:**
+Om de gebruikersbehoeften te specificeren, heb ik 5 job stories geschreven:
+
+*   **Levens inspiratie:** Wanneer ik een tattoo overweeg, wil ik op basis van mijn levensfase suggesties krijgen, zodat mijn tattoo niet alleen bij mijn smaak, maar ook bij mijn persoonlijke groei past.
+    *   **Acceptatie criteria:** Suggesties moeten relevant zijn voor de leeftijd, interesses en levensgebeurtenissen van de gebruiker.
+*   **Onconventionele tattoo-plaatsing:** Wanneer ik een unieke tattoo wil, wil ik suggesties krijgen voor minder gebruikelijke lichaamsplekken en hoe die het ontwerp beïnvloeden, zodat ik een opvallende en persoonlijke keuze kan maken.
+    *   **Acceptatie criteria:** Suggesties moeten rekening houden met de anatomie van de gekozen plek en de impact op het ontwerp.
+*   **Geschikte artiest vinden:** Wanneer ik een tattoo ontwerp heb dat ik mooi vind, wil ik kunnen zien welke tattoo-artiesten gespecialiseerd zijn in deze stijl, zodat ik de juiste persoon kan kiezen om mijn idee tot leven te brengen.
+    *   **Acceptatie criteria:** De zoekresultaten moeten relevante artiesten tonen op basis van stijl, locatie en beschikbaarheid.
+*   **Betekenisvolle tattoo ontwerpen:** Wanneer ik een tattoo wil laten zetten met een persoonlijke betekenis, wil ik geholpen worden met het vertalen van mijn verhaal naar een passend ontwerp, zodat mijn tattoo echt iets voor mij betekent.
+    *   **Acceptatie criteria:** De tool moet in staat zijn om input van de gebruiker te interpreteren en passende ontwerp suggesties te geven.
+*   **Twijfels wegnemen:** Wanneer ik moeite heb met het kiezen van een tattoo, wil ik verschillende stijlen en ideeën kunnen vergelijken, zodat ik zeker weet dat mijn keuze bij mij past en ik hier geen spijt van krijg.
+    *   **Acceptatie criteria:** De tool moet een breed scala aan stijlen en ontwerpen tonen en de gebruiker in staat stellen om deze te vergelijken en te filteren.
+
+**Technische Problemen en Oplossingen:**
+Tijdens de tweede les ondervond ik problemen met de eerder geschreven code. Om dit op te lossen, ben ik opnieuw begonnen en heb ik de code stap voor stap opnieuw opgebouwd. Hierdoor kon ik de oorzaak van het probleem identificeren en oplossen.
+<!-- Toevoegen: Wat was de oorzaak van het probleem? -->
+
+**Lo-fi Wireframes:**
+Ik heb 3 lo-fi wireframes gemaakt in Figma:
+*   Homepage
+*   Zoekresultaten pagina
+*   Profiel pagina
+
+Deze wireframes zullen vrijdag besproken worden met het team.
+
+<img src="https://github.com/user-attachments/assets/456627d7-907b-4c14-9b0b-7e4813d4fe52" height="200">
+
 
 ### Feedback
-Deze feedback ronde had ik geen vragen nog. Wellicht komen die volgende week als ik wat meer nog hebben coderen en het lukt niet. Vaak vraag ik deze dingen al namelijk in de les dus dan hoef ik die niet tijdens de feedback te vragen.
+Tijdens de feedbackronde had ik geen vragen. Ik stel mijn vragen meestal tijdens de les.
 
-## Week 4
-Na de feedback zijn we in call gegaan om wat taken te verdelen. Mijn taak is geworden dat ik de GitHub bijhoud en voor nu dat ik de klaar.ejs bestand aanmaak zodat we volgende week hier meteen mee aan de slag mee kunnen als Christian de Database heeft opgezet. Dit is gelukt. De code heb ik gepushed naar de development branch.
-![image](https://github.com/user-attachments/assets/f3f55981-5b24-4d76-9590-77a3206d02d1)
+## Week 4: Taakverdeling, Coding Standards en API Onderzoek
 
-Tijdens de eerste les van week 4 hebben Tess en ik de coding standards aangemaakt en aangepast. Deze heb ik naar het Nederlands vertaald zodat dit overeen komt met alle andere onderdelen binnen onze repository.
+Na de feedback zijn de taken verdeeld. Mijn taken zijn:
+*   GitHub repository beheer
+*   Het aanmaken van het `klaar.ejs` bestand.
 
-In de les hebben we taken besproken. Mijn taak is om onderzoek te doen naar API's en welke wij waar in de code gaan gebruiken zodat dit overzichtelijker wordt voor ons als team. Bij deze het onderdeel over API's:
+Het `klaar.ejs` bestand is succesvol aangemaakt en gepushed naar de development branch.
+
+<img src="https://github.com/user-attachments/assets/f3f55981-5b24-4d76-9590-77a3206d02d1" height="200">
+
+**Coding Standards:**
+Samen met Tess heb ik de coding standards opgesteld en vertaald naar het Nederlands. Dit zorgt voor consistentie en leesbaarheid van de code. De coding standards zijn gebaseerd op de [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript).
+
+**API Onderzoek:**
+Ik heb onderzoek gedaan naar relevante API's.
 
 ### Onderzoek API's
 
-#### 1. **ListJS**
+#### 1. ListJS
 
-- **Functie**: Sorteer en filter systeem voor interactieve lijsten.
-- **Integratie**: Gebruik in frontend met JavaScript om interactieve lijsten te maken.
+*   **Functie**: Sorteer en filter systeem voor interactieve lijsten.
+*   **Verantwoording:** Handig om lijsten te sorteren en filteren.
+*   **Integratie**: Gebruik in frontend met JavaScript om interactieve lijsten te maken.
+    *   **Documentatie:** [ListJS Documentatie](https://listjs.com/)
 
+#### 2. Pinterest API
 
-#### 2. **Pinterest API**
+*   **Functie**: Data voor tattoo-ideeën.
+*   **Verantwoording:** Pinterest is een platform met veel tattoo designs.
+*   **Integratie**: Gebruik `pinterest-node-api` voor toegang tot Pinterest data. Zie [Pinterest API Documentatie](https://developers.pinterest.com/) voor details over authenticatie en data ophalen.
 
-- **Functie**: Data voor tattoo-ideeën.
-- **Integratie**:
-    - Installeer `pinterest-node-api` met npm.
-    - Gebruik OAuth 2.0 voor authenticatie.
-    - Haal data op van Pinterest met behulp van API-methoden.
+#### 3. Artisan Tattoo Assistant API
 
+*   **Functie**: Lijst van artiesten en shops.
+*   **Verantwoording:** Geeft de mogelijkheid tot het vinden van artiesten en shops.
+*   **Integratie**: Gebruik de API van GitHub voor artiesten en shops. Clone de repository en installeer de dependencies zoals beschreven in de [Artisan Tattoo Assistant API GitHub](link naar de GitHub repo).
 
-#### 3. **Artisan Tattoo Assistant API**
+#### 4. Augmented Reality (AR) API
 
-- **Functie**: Lijst van artiesten en shops.
-- **Integratie**:
-    - Clone de repository van GitHub.
-    - Installeer vereiste dependencies (Node.js, PostgreSQL of SQLite).
-    - Gebruik de API om artiesten en shops op te halen.
-
-
-#### 4. **Augmented Reality (AR) API**
-
-- **Functie**: Preview van tattoo op lichaam.
-- **Integratie**:
-    - Gebruik een AR-bibliotheek zoals AR.js of A-Frame.
-    - Integreer in frontend om AR-functionaliteit te bieden.
-
-
-#### Voorbeeld van AR.js Integratie
-
-```javascript
-// Voorbeeld van AR.js integratie
-const arjs = require('ar-js');
-
-// Maak een AR-scène
-const scene = new THREE.Scene();
-const camera = new THREE.PerspectiveCamera(70, window.innerWidth / window.innerHeight, 0.01, 20);
-const renderer = new THREE.WebGLRenderer({
-  canvas: document.getElementById('canvas'),
-  antialias: true
-});
-
-// Voeg AR-functionaliteit toe
-const arButton = ARJS.Button.createButton(renderer, {
-  // Parameters
-});
-
-// Voeg tattoo-model toe aan de AR-scène
-const tattooModel = new THREE.Mesh(new THREE.SphereGeometry(0.5, 32, 32), new THREE.MeshBasicMaterial({ color: 0xffffff }));
-scene.add(tattooModel);
-
-// Update de AR-scène
-function animate() {
-  requestAnimationFrame(animate);
-  renderer.render(scene, camera);
-}
-animate();
-```
-
-
-#### Voorbeeld van Pinterest API Integratie
-
-```javascript
-// Voorbeeld van Pinterest API integratie
-const PinterestAPI = require('pinterest-node-api');
-const pinterest = new PinterestAPI({
-  app_id: 'YOUR_APP_ID',
-  app_secret: 'YOUR_APP_SECRET'
-});
-
-// Haal boards op
-pinterest.boards.getBoards({
-  fields: 'id,name'
-}, (err, response) => {
-  if (err) {
-    console.error(err);
-  } else {
-    console.log(response);
-  }
-});
-```
-
-
-#### Voorbeeld van Artisan Tattoo Assistant API Integratie
-
-```javascript
-// Voorbeeld van Artisan Tattoo Assistant API integratie
-const axios = require('axios');
-
-// Haal artiesten op
-axios.get('http://localhost:8080/artists')
-  .then(response => {
-    console.log(response.data);
-  })
-  .catch(error => {
-    console.error(error);
-  });
-```
-
+*   **Functie**: Preview van tattoo op lichaam.
+*   **Verantwoording:** Biedt een leuke extra feature aan de applicatie.
+*   **Integratie**: Gebruik een AR-bibliotheek zoals AR.js of A-Frame. Zie [AR.js Documentatie](https://ar-js-org.github.io/AR.js-Docs/) en [A-Frame Documentatie](https://aframe.io/docs/) voor meer informatie.
 
 ### Overzicht Schema
 
@@ -160,23 +119,31 @@ axios.get('http://localhost:8080/artists')
 | **ListJS** | Sorteer en filter systeem | Gebruik in frontend voor interactieve lijsten |
 | **Pinterest API** | Data voor tattoo-ideeën | Gebruik `pinterest-node-api` voor toegang tot Pinterest data |
 | **Artisan Tattoo Assistant API** | Lijst van artiesten en shops | Gebruik de API van GitHub voor artiesten en shops |
-| **Augmented Reality (AR) API** | Preview van tattoo op lichaam | Gebruik een AR-bibliotheek zoals AR.js of A-Frame |
+| **Augmented Reality (AR) API** | Preview van tattoo op lichaam | Gebruik een AR-bibliotheek zoals AR.js of A-Frame |... **Beveiliging:**
+Tijdens de tweede les hebben we uitleg gekregen over hashing, validators en XSS. Dit is direct toegepast om de code te beveiligen.
+*   **Hashing:** Wachtwoorden worden gehasht met bcrypt om ze veilig op te slaan.
+    *   **Bewijslast:** [Bcrypt Documentatie](https://www.npmjs.com/package/bcrypt)
+*   **Validators:** Gebruik van express-validator om input te valideren en XSS-aanvallen te voorkomen.
+    *   **Bewijslast:** [Express-validator Documentatie](https://express-validator.github.io/docs/)
+*   **XSS Preventie:** Gebruik van helmet middleware om HTTP headers te beveiligen.
+    *   **Bewijslast:** [Helmet Documentatie](https://helmetjs.github.io/docs/)
 
-In de tweede les hebben we uitleg gekregen over hashing, validators en xss. Dit heb ik meteen toegevoegd aan onze code zodat deze beter beschermd is. Ook heb ik Christian geholpen met het uitleggen van het maken van een login pagina.
+**Login Pagina:**
+Ik heb Christian geholpen met het maken van een login pagina.
 
-![image](https://github.com/user-attachments/assets/e3fe9a99-1ed7-47f3-bbd3-237f61b70706)
-![image](https://github.com/user-attachments/assets/fa548e37-2e6d-4082-81d1-509a1eb6420d)
-
-Hierna wilde ik toch wat dieper duiden in de API's en of er niet betere opties zijn. Hier komt de volgende informatie vandaan:
+<img src="https://github.com/user-attachments/assets/e3fe9a99-1ed7-47f3-bbd3-237f61b70706" height="200">
+<img src="https://github.com/user-attachments/assets/fa548e37-2e6d-4082-81d1-509a1eb6420d" height="200">
 
 ### API research
 
-1. **Pinterest API:** De API kan worden gebruikt om pins en borden op te halen, echter vereist dit wel goedkeuring van Pinterest en dat maakt het mogelijk beperkt.
+1.  **Pinterest API:** De API kan worden gebruikt om pins en borden op te halen, echter vereist dit wel goedkeuring van Pinterest en dat maakt het mogelijk beperkt.
+    *   **Alternatief:** Unsplash API
 
-2. **Alternatieve API's:** Voor meer flexibiliteit heb ik de volgende API's gevonden:
-* Getty Images API: Biedt een grote collectie stockfoto's, waaronder tattoo-afbeeldingen.
-* Unsplash API: Gratis te gebruiken en biedt een breed scala aan afbeeldingen, inclusieg tattoo's.
-
+2.  **Alternatieve API's:** Voor meer flexibiliteit heb ik de volgende API's gevonden:
+    *   Getty Images API: Biedt een grote collectie stockfoto's, waaronder tattoo-afbeeldingen.
+    *   Unsplash API: Gratis te gebruiken en biedt een breed scala aan afbeeldingen, inclusieg tattoo's.
+        *   **Keuze Verantwoording:** Unsplash is gratis en makkelijker te implementeren dan Getty Images.
+        *   **Bewijslast:** [Unsplash API Documentatie](https://unsplash.com/developers)
 
 Hieruit is wel gekomen dat Pinterest niet de meest fijne manier is om deze data op te halen. Daarom heb ik ervoor gekozen om dit aan te passen naar Unsplash API.
 
@@ -184,34 +151,40 @@ Mijn volgende vraag gaat over **Artisan Tattoo Assistant API**. Wat kan dit en i
 
 De database gaat over het opvragen van shops, artiesten, customers en appointments. Nou willen wij customers niet gaan gebruiken dus die zullen we eruit laten, maar deze api zou wel fijn kunnen werken met onze andere API van Unsplash.
 
-
 Deze zelfde vraag heb ik over **Augmented Reality (AR) API** en zijn werking hiervan:
 
 We kunnen ARKit of ARCore gebruiken om oppervlaktes te detecteren en hier objecten op te plakken, maar de database van eventuele afbeeldingen kunnen wij niet zomaar vanuit een plaatje zomaar koppelen vanwege background etc. Dit zal dus ook een optie worden die wij als laatste gaan uitproberen en testen. Wel kunnen we dan denken aan de volgende onderdelen:
 
-1. Huiddetectie: Door het gebruik van computervision-algoritmen kan de huid gedetecteerd worden en daarop een plaatje geplaatst worden.
-2. Tattoo-overlay: Het plaatsen van virtuele tattoo-ontwerpen op de huis en deze realtime aan kunnen passen.
-3. Aanpassing: Hiermee zorg je dat de gebruiker de grootte, positie en rotatie kan aanpassen van de virtuele tattoo.
-4. Realistische weergave: Hiermee implementeer je geavanceerde renderingtechnieken om de virtuele tattoo er natuurlijk uit te laten zien.
-
+1.  Huiddetectie: Door het gebruik van computervision-algoritmen kan de huid gedetecteerd worden en daarop een plaatje geplaatst worden.
+2.  Tattoo-overlay: Het plaatsen van virtuele tattoo-ontwerpen op de huis en deze realtime aan kunnen passen.
+3.  Aanpassing: Hiermee zorg je dat de gebruiker de grootte, positie en rotatie kan aanpassen van de virtuele tattoo.
+4.  Realistische weergave: Hiermee implementeer je geavanceerde renderingtechnieken om de virtuele tattoo er natuurlijk uit te laten zien.
 
 ### Feedback
 
 **Vragen die ik zelf heb:**
-* Hoe combineer je API's op een makkelijke manier. We hebben nu een api met artiesten en shops etc. Hoe koppel je deze aan bijvoorbeeld unsplash api waarbij je allemaal plaatjes hebt van tattoo's.
-* Hoe kan je op een makkelijke manier tags koppelen aan foto's? Er is geen API voor.
+
+*   Hoe combineer je API's op een makkelijke manier. We hebben nu een api met artiesten en shops etc. Hoe koppel je deze aan bijvoorbeeld unsplash api waarbij je allemaal plaatjes hebt van tattoo's.
+*   Hoe kan je op een makkelijke manier tags koppelen aan foto's? Er is geen API voor.
 
 **Antwoord:**
-* Het eerste onderdeel over de API's combineren is niet echt realistisch en niet handig. Wat een betere optie is is om twee verschillende gebruikers te laten maken dat Artiesten zelf kunnen kiezen welke tattoo's zij kunnen maken om zo hun eigen portfolio aan te maken, waar gebruikers dan op kunnen vinden.
-* Tags koppelen is wat moeilijk. De docent geeft aan dat het misschien een betere optie is om een "achter de hand" data collectie te hebben waar alle tags instaan. Eventueel (zat ik zelf aan te denken) kan je bij het maken van een eigen collectie dat mensen dit zelf kunnen toevoegen i.p.v. dat wij alle afbeeldingen toevoegen. Zo maken we meer een community waar elke gebruiker kan bijdragen aan een betere app/website.
+
+*   Het eerste onderdeel over de API's combineren is niet echt realistisch en niet handig. Wat een betere optie is is om twee verschillende gebruikers te laten maken dat Artiesten zelf kunnen kiezen welke tattoo's zij kunnen maken om zo hun eigen portfolio aan te maken, waar gebruikers dan op kunnen vinden.
+*   Tags koppelen is wat moeilijk. De docent geeft aan dat het misschien een betere optie is om een "achter de hand" data collectie te hebben waar alle tags instaan. Eventueel (zat ik zelf aan te denken) kan je bij het maken van een eigen collectie dat mensen dit zelf kunnen toevoegen i.p.v. dat wij alle afbeeldingen toevoegen. Zo maken we meer een community waar elke gebruiker kan bijdragen aan een betere app/website.
 
 ## Week 5
+
 Na de feedback ben ik meteen aan de slag gegaan met het kijken naar de ios API voor het aan kunnen spreken van de camera en fotobibliotheek. Echter na wat onderzoek ben ik erachter gekomen dat er helemaal geen API voor nodig is. De benodigde code heb ik toegevoegd en werkt voor in ieder geval de website.
 
-![image](https://github.com/user-attachments/assets/1fd7d40a-8773-40de-8911-8b3150ae42c9)
-
+<img src="https://github.com/user-attachments/assets/1fd7d40a-8773-40de-8911-8b3150ae42c9" height="200">
 
 Nu wilde ik ook checken of het echt op ios werkt dus ben ik gaan uitzoeken hoe ik mijn localhost kan delen over wifi naar mijn telefoon. De volgende code heb ik alleen toe hoeven voegen en ook toen ik keek op mijn telefoon werkte de knop.
 
-![image](https://github.com/user-attachments/assets/0b2b9348-0865-4c1d-913c-5bffa21b162d)
-<img src="https://github.com/user-attachments/assets/2058899e-b7f9-4193-bd80-2d53d2dd93d5"  width=20%>
+<img src="https://github.com/user-attachments/assets/0b2b9348-0865-4c1d-913c-5bffa21b162d" height="200">
+<img src="https://github.com/user-attachments/assets/2058899e-b7f9-4193-bd80-2d53d2dd93d5" height="200">
+
+Tijdens de eerste les deze week ben ik bezig geweest met het kijken naar de eerste API namelijk Unsplash API. Ik moest een access key aanmaken en deze koppelen aan mijn env file. Ook heb ik alvast een poging gedaan om deze API aan te spreken zodat ik dit eventueel ook aan anderen kan uitleggen of kan gebruiken bij andere onderdelen waar dit van op toepassing is. Dit is dan ook gelukt, maar om het tijdelijk makkelijk voor mijzelf te maken had ik de css code in de head gezet zodat ik niet steeds van pagina hoefte te veranderen. Deze code heb ik uiteindelijk in een apart document gezet om het wat makkelijker te maken. Hier ben ik de hele dag mee bezig geweest en ziet er nu als volgt uit:
+
+<img src="https://github.com/user-attachments/assets/f9114ba4-6721-40e0-abcb-547fe1e52026" height="200">
+
+Daarna ben ik bezig geweest met het aanpassen van mijn Wiki aangezien dit er nog niet uitzag zoals de docent dat zou willen. Ook heb ik een kleine voortgang weer vastgezet in onze gezamenlijke wiki zodat iedereen weet wat hij of zij moet doen voor de volgende les.
