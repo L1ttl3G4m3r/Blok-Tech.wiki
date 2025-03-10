@@ -1,9 +1,10 @@
 # Week 3 - Oriënteren en begrijpen 
+In week 3 heb ik met mijn team een concept bedacht. Samen hebben wij de technische analyse gemaakt en grotendeels samen de gebruikersbelangen. Daarnaast heb ik nog zelf online onderzoek gedaan, omdat ik aan wou geven waarom ons concept nut gaat hebben. Tevens heb ik 5 Job Stories bedacht om ideeën te genereren over de functionaliteit die nodig is op onze matching site en een korte interview gehouden om nog te valideren of datgene dat is bedacht en onderzocht klopt. Als laatst, heb ik nog drie lo-fi schermen gemaakt in Figma.
 
-## Online onderzoek populariteit van tatoeages
+## Online onderzoek - populariteit van tatoeages
 In Nederland stijgt al jaren de populariteit van tatoeages. In 2019 meldde het academische ziekenhuis [Amsterdam UMC](https://www.vumc.nl/nieuws/nieuwsdetail/zeven-feitjes-over-de-tattoopoli.htm?.com) dat ongeveer 10-12 procent van Nederlanders een tatoeage had. Drie jaar later suggereerde de [NOS](https://nos.nl/artikel/2502919-tatoeage-is-populair-aantal-tattooshops-amsterdam-stijgt-explosief?.com)dat dit percentage was gestegen naar ongeveer een derde van de Nederlandse bevolking. Deze groei wordt ook weerspiegeld in het aantal tattooshops: in 2013 waren er 958 shops, maar in 2020 was het gestegen naar 2041 shops, volgens [NU.nl](https://www.nu.nl/economie/6071640/nederlanders-zetten-steeds-vaker-tatoeages-aantal-shops-ruim-verdubbeld.html?.com%2F). 
 
-## Pinterest vergelijken met ons concept
+## Online onderzoek - Pinterest vergelijken met ons concept
 Men gebruikt Pinterest voor verschillende redenen:
 1. Inspiratie en ideeën opdoen
 2. Plannen en organiseren 
@@ -16,7 +17,7 @@ Men gebruikt Pinterest voor verschillende redenen:
 [Aztrix](https://aztrix.me/waarom-je-als-bedrijf-aanwezig-moet-zijn-op-pinterest/?.com)
 [Webton](https://www.webton.nl/blog/waarom-pinterest-gebruiken/?.com)
 
-## Job stories Tess
+## Job Stories
 1. Wanneer ik aan het filteren ben, wil ik met plaatjes zien wat de website bedoelt, zodat ik zeker weet waar ik voor kies.
 2. Wanneer ik aan het scrollen ben door mijn resultaten van de zoekopdracht, wil ik kunnen sorteren op de geschatte prijs van de tattoo.
 3. Wanneer ik aan het scrollen ben door mijn resultaten van de zoekopdracht, wil ik makkelijk mijn filters kunnen verwijderen/aanpassen, zodat ik scherper/nauwkeuriger mijn zoekresultaten krijg.
@@ -61,17 +62,26 @@ _7. Zou je de website gebruiken voor je volgende tattoo?_
 
 Als de gebruiker op een afbeelding klikt komt hij bij het eerste scherm. Als je op de deelknop drukt kom je bij het tweede scherm. En als je op de opslaan knop drukt wordt de knop ingekleurd als feedback. 
 
-# Week 4 
+
+# Week 4 - verbeelden en conceptualiseren 
+In week 4 ben ik aan de slag geweest met het maken van de schermen en de flow van onze matching site - dit is Figma gemaakt. Om deze te bekijken is het beter om bij de algemene Wiki de link te openen naar het Figma bestand.
 
 ## Prototype 
 <img width="744" alt="Schermafbeelding 2025-03-06 om 19 23 15" src="https://github.com/user-attachments/assets/c0e004e3-2409-49d8-be86-32ef7613b142" />
+
+## Feedback vragen
+* Hoe kan ik bij vraag 4 (stijlen) de pagina nog slimmer weergeven?
+* Kan ik nog ergens extra uitleg vinden voor de theorie van de security?
+* Is het account scherm nu genoeg beveiligd?
 
 ## Feedback 
 * Onderbouwen waarom ik iets gekozen heb in grote lijnen niet voor elk scherm. Dus bij de vragenlijst vertellen hoe ik erop ben gekomen en valideren waarom dit de beste keuze is.
 * Maak het formulier in divs, zodat het niet allemaal andere pagina's worden.
 * Bij vraag 4 (stijlen) moet ik meer plaatjes gebruiken.
 * Bij vraag 4 (stijlen) moet ik nog onderzoeken wat de beste manier is om deze grote vraag het beste kan visualiseren.
-* Mooie gedetailleerde schermen met goede flow, zodat het team een goede leidraad hebben. 
+* Mooie gedetailleerde schermen met een goede flow, zodat het team een goede leidraad hebben. 
 
+
+# Week 5 - verbeelden en conceptualiseren & prototypen en uitwerken
 
 
