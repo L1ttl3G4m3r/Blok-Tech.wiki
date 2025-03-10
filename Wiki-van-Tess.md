@@ -85,4 +85,74 @@ In week 4 ben ik aan de slag geweest met het maken van de schermen en de flow va
 
 # Week 5 - verbeelden en conceptualiseren & prototypen en uitwerken
 
+## Onderzoek nieuwe vragenlijst
+Bij de feedback-sessie van week 4 heb ik de feedback gekregen om te onderbouwen waarom dit de beste keuze is voor onze site en hoe ik erop ben gekomen. Ik had dit dus niet gedaan, ik ging vanuit mijn oogpunt het beste uit en heb schermen gemaakt zonder dit goed te onderzoeken en te valideren.
+Nu in het begin van week 5 heb ik een aantal vragen bedacht die in de vragenlijst gesteld zouden kunnen en worden. Deze heb ik gedeeld met het dilemma; de vragenlijst is voor gebruikers die niet weten wat voor soort tatoeage ze willen of ongeveer maar niet tot in de detail, aan aantal mensen die binnen de doelgroep vallen om te vragen wat zij ervan vinden en wat zij eventueel zouden aanpassen. De vragenlijst zie je hieronder.
+
+### Vragenlijst
+1. Visuele ontdekkingstest 
+In plaats van tekstuele vragen, kan de gebruiker kiezen uit plaatjes of concepten. Bijvoorbeeld:
+✅ Welke van deze beelden spreekt je het meeste aan? (toon afbeeldingen van)
+* 🔲 Natuur & dieren
+* 🔲 Mythische symbolen
+* 🔲 Geometrische vormen
+* 🔲 Emoties & gezichten
+* 🔲 Kunstzinnige stijlen (watercolor, abstract)
+* 🔲 Sci-fi & futuristisch
+* 🔲 Muziek & popcultuur
+
+2. Tattoo Stijlen
+✅ Welke tattoo-stijlen spreken je het meest aan? 
+* 🔲 Fine line (dunne, subtiele lijnen)
+* 🔲 Traditional (klassieke bold lijnen & kleuren)
+* 🔲 Blackwork (alleen zwart inkt, schaduwrijk)
+* 🔲 Watercolor (verfachtige kleuren)
+* 🔲 Geometrisch & abstract
+* 🔲 Realistisch & portretten
+* 🔲 Dotwork & stippling
+* 🔲 Minimalistisch
+
+✅ Heb je een voorkeur voor kleur?
+* 🔲 Zwart-wit
+* 🔲 Volledig kleur
+
+3. Grootte & Plaatsing
+✅ Hoe groot wil je je tattoo?
+* 🔲 Klein (vinger, pols, enkel)
+* 🔲 Medium (onderarm, kuit, schouderblad)
+* 🔲 Groot (hele arm, rugstuk, borst)
+
+✅ Waar wil je de tattoo laten zetten?
+* 🔲 Arm
+* 🔲 Rug
+* 🔲 Been
+* 🔲 Nek
+* 🔲 Ribbenkast
+
+4. Plaats/woongebied
+✅ Waar woon je?
+
+### Resultaten onderzoek
+**Test persoon 1**
+* Ik vind het hele goede vragen om te krijgen. Het is overzichtelijk en makkelijk te beantwoorden. 
+* Ik zou het wel fijn vinden om bij elke keuze een afbeelding te krijgen, zodat ik weet waar de site het erover heeft.
+* De vraag voor hoe groot is nog niet nodig. Als je een design in de app ziet bepaal jij zelf wel hoe groot je het wil hebben.
+
+**Test persoon 2**
+* Goede vragen al!
+* Misschien is het handig om als gebruiker de stijl te kunnen mixen. 
+* Bij elk antwoord op een vraag een foto gebruiken om te kunnen zien hoe het er alvast uitziet.
+* Ik snap de woonplaats nog niet echt.
+* Misschien zou een gebruiker iets specifieks willen benoemen, dus dat zou ik nog niet uitsluiten.
+
+**Test persoon 3**
+* De grootte al kiezen is nog niet relevant een gebruiker bepaald het later zelf wel.
+* Het is slim om de gebruiker niet één maar meerdere plaatjes kunnen aanklikken, zodat hij/zij niet beperkt is.
+* Uitleg geven bij sommige vragen om te vertellen waarom deze vraag van belang is. 
+
+### Uiteindelijke vragenlijst
+Op basis van het onderzoek en goedkeuring van de testpersonen is het onderstaande nieuwe vragenlijst goedgekeurd!
+<img width="908" alt="Schermafbeelding 2025-03-10 om 15 11 04" src="https://github.com/user-attachments/assets/2e8b4882-0bca-45d7-ad2c-146972910d47" />
+
+
 
