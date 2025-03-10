@@ -75,6 +75,7 @@ In week 4 ben ik aan de slag geweest met het maken van de schermen en de flow va
 * Is het account scherm nu genoeg beveiligd?
 
 ## Feedback 
+* Eerste scherm aantrekkelijker maken.
 * Onderbouwen waarom ik iets gekozen heb in grote lijnen niet voor elk scherm. Dus bij de vragenlijst vertellen hoe ik erop ben gekomen en valideren waarom dit de beste keuze is.
 * Maak het formulier in divs, zodat het niet allemaal andere pagina's worden.
 * Bij vraag 4 (stijlen) moet ik meer plaatjes gebruiken.
