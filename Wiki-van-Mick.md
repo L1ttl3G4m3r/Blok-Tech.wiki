@@ -54,3 +54,9 @@
 
 * Is het visuele onderzoek voldoende of moet er extra onderbouwing komen?
 * Hoe koppel je partials aan elkaar? index.ejs?
+
+## Fase 3 _Prototypen_
+
+### Homepage
+* Ik ben bezig geweest met het maken van de homepage. Zo ben ik begonnen met het maken van de navigatiebar die op bijna elke pagina zichtbaar is. Hier heb ik een partial voor gemaakt om het makkelijk te implementeren in de andere pagina's. Ik heb ook een carousel ingebouwd voor de homepage, dit moet door de API van Unsplash unieke ideeën van tattoo's inladen.
+
