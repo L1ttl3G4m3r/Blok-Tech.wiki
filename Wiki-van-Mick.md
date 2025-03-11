@@ -61,4 +61,3 @@
 * Ik ben bezig geweest met het maken van de homepage. Zo ben ik begonnen met het maken van de navigatiebar die op bijna elke pagina zichtbaar is. Hier heb ik een partial voor gemaakt om het makkelijk te implementeren in de andere pagina's. Ik heb ook een carousel ingebouwd voor de homepage, dit moet door de API van Unsplash unieke ideeën van tattoo's inladen.
 
 ![Image](https://github.com/user-attachments/assets/461bf40e-34b3-43e2-b3ab-918b9ded2d43)
-![Image](https://github.com/user-attachments/assets/2beb295d-517b-4a1d-a329-4427a180f4fa)
