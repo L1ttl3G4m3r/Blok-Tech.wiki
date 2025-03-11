@@ -188,3 +188,9 @@ Tijdens de eerste les deze week ben ik bezig geweest met het kijken naar de eers
 <img src="https://github.com/user-attachments/assets/f9114ba4-6721-40e0-abcb-547fe1e52026" height="200">
 
 Daarna ben ik bezig geweest met het aanpassen van mijn Wiki aangezien dit er nog niet uitzag zoals de docent dat zou willen. Ook heb ik een kleine voortgang weer vastgezet in onze gezamenlijke wiki zodat iedereen weet wat hij of zij moet doen voor de volgende les.
+
+
+<!--De volgende code is niet gecheckt.-->
+Voor de les heb ik de registratie pagina gemaakt en gekoppeld aan de server.js zodat we allemaal verder kunnen.
+
+<img src="https://github.com/user-attachments/assets/61b8faf8-04c4-4073-8a79-8de16d0cf7f5" height="200">
