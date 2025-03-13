@@ -191,10 +191,30 @@ Daarna ben ik bezig geweest met het aanpassen van mijn Wiki aangezien dit er nog
 
 
 <!--De volgende code is niet gecheckt.-->
-Voor de les heb ik de registratie pagina gemaakt en gekoppeld aan de server.js zodat we allemaal verder kunnen.
+Voor week 6 heb ik de registratiepagina voltooid en gekoppeld aan `server.js`, zodat het team dit kan integreren.
 
 <img src="https://github.com/user-attachments/assets/61b8faf8-04c4-4073-8a79-8de16d0cf7f5" height="200">
 
-## Week 6
+## Week 6: GitHub Fixes, Code Opschonen & Prioriteiten
 
-We hadden een SO over onze huidige website. We hadden commentaar over de weinige toevoeging van templating en de weinige functies. Ook hebben we problemen met de pull and push in github
+**Doel:** Stabiliseren van de codebase en herdefiniëren van projectprioriteiten.
+
+**Belangrijkste punten SO:**
+
+*   Website mist templating en functionaliteiten.
+*   Prioriteit: Werkende website > Login functionaliteit.
+
+**GitHub Problemen & Oplossing:**
+
+*   Verkeerde branching veroorzaakte conflicten.
+*   Oplossing:
+    1.  Code gemerged naar `main`.
+    2.  2 uur besteed aan code opschonen en semantisch maken m.b.v. [Perplexity AI](https://www.perplexity.ai/search/maak-de-code-compleet-en-haal-zpmCtBoYRq6Uoc5sfsLIxw).
+    3.  Backend code gelimiteerd tot `server.js`.
+    4.  Afspraak: Aan het begin van elke week een werkend programma als basis.
+
+<img src="https://github.com/user-attachments/assets/3a8a61b0-009f-461b-8abe-e799730177d2" height="200">
+
+Deze wijzigingen en afspraken zijn vastgelegd in de gezamenlijke wiki.
+
+<!--De volgende code is niet gecheckt.-->
