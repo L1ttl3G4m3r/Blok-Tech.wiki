@@ -21,7 +21,6 @@
 - [ ] Wachtwoord vergeten (Christian)
 - [ ] Collection artiesten aanmaken in database (Christian)
 - [ ] API implementeren (Ik wacht totdat een aantal pagina's zijn aangemaakt voor verdere API's) (Kaylee)
-- [x] Registratie pagina aanmaken artiesten (Kaylee)
 - [ ] Aanpassingen commentaar verwerken Figma (Tess)
 
 
