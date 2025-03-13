@@ -194,3 +194,7 @@ Daarna ben ik bezig geweest met het aanpassen van mijn Wiki aangezien dit er nog
 Voor de les heb ik de registratie pagina gemaakt en gekoppeld aan de server.js zodat we allemaal verder kunnen.
 
 <img src="https://github.com/user-attachments/assets/61b8faf8-04c4-4073-8a79-8de16d0cf7f5" height="200">
+
+## Week 6
+
+We hadden een SO over onze huidige website. We hadden commentaar over de weinige toevoeging van templating en de weinige functies. Ook hebben we problemen met de pull and push in github
