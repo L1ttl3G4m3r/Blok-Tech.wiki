@@ -19,9 +19,10 @@
 - [ ] (Voor iedereen) Probeer je code na het maken meteen op de development branche te zetten.
 - [ ] html + css homepage (Mick)
 - [ ] Wachtwoord vergeten (Christian)
-- [ ] Collection artiesten aanmaken in database (Christian)
+- [ ] Routing fixen (Christian)
+- [ ] Sessions aanmaken en implementeren (Christian)
 - [ ] API implementeren (Ik wacht totdat een aantal pagina's zijn aangemaakt voor verdere API's) (Kaylee)
-- [ ] Aanpassingen commentaar verwerken Figma (Tess)
+- [ ] Vragenlijst maken (Tess)
 
 
 
