@@ -59,6 +59,7 @@
 
 ### Homepage
 * Ik ben bezig geweest met het maken van de homepage. Zo ben ik begonnen met het maken van de navigatiebar die op bijna elke pagina zichtbaar is. Hier heb ik een partial voor gemaakt om het makkelijk te implementeren in de andere pagina's. Ik heb ook een carousel ingebouwd voor de homepage, dit moet door de API van Unsplash unieke ideeën van tattoo's inladen. Ik ben begonnen met het maken van de navigatie omdat dit het snelst af is. Ik heb via het lesmateriaal een carousel van swiper toegevoegd.
+
 ![Image](https://github.com/user-attachments/assets/ac7ad0c1-a977-4b65-a444-529f5a5d1d0e)
 ![Image](https://github.com/user-attachments/assets/461bf40e-34b3-43e2-b3ab-918b9ded2d43)
 
@@ -70,9 +71,20 @@ De feature voor het filteren was een lastige, maar met behulp van perplexity.ai 
 * Filter button onder zoekbalk (in plaats van naast)
 * Transition toegevoegd voor esthetische doeleinden
 
+![Image](https://github.com/user-attachments/assets/b8d736a7-892b-44c5-bdb6-082f563536c7)
+![Image](https://github.com/user-attachments/assets/01420864-5d50-472c-ab43-9d8cfb807a72)
+![Image](https://github.com/user-attachments/assets/1372d5f1-459c-434d-a60d-a3d009333338)
+
 ### Sorteren
-Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in de ejs. en deze te stijlen tot een dropdownmenu. Ik heb met behulp van perplexity.ai javascript toegevoegd waardoor je als je pas op het dropdownmenu klikt je de opties te zien krijgt. Wanneer je op de optie klikt die al geselecteerd is ga je weer terug naar de normale pagina. In de css heb ik gebruik gemaakt van position: relative -en absolute om het menu in -en uitgeklapt op dezelfde plek te houden.
+Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in de ejs. en deze te stijlen tot een dropdownmenu. Eerst heb ik op MDN gekeken en daar kreeg ik de optie om een select tag in de html te doen, alleen dit kwam niet lekker uit op een mobiel formaat (het dropdown menu werd erg klein) dus heb ik dit maar niet gedaan. Ik heb met behulp van perplexity.ai javascript toegevoegd waardoor je als je pas op het dropdownmenu klikt je de opties te zien krijgt. Wanneer je op de optie klikt die al geselecteerd is ga je weer terug naar de normale pagina. In de css heb ik gebruik gemaakt van position: relative -en absolute om het menu in -en uitgeklapt op dezelfde plek te houden.
 
 **Gemaakte keuzes**
 * Position: relative en absolute gebruikt
 * Sorteren staat samen met filteren onder de zoekbalkfunctie
+* Geen select maar div's gebruikt
+
+![Image](https://github.com/user-attachments/assets/2acaa32c-40b4-4457-a367-b52468d1f8a2)
+
+![Image](https://github.com/user-attachments/assets/1408ae3b-63c6-4003-9512-972892fc79d2)
+
+
