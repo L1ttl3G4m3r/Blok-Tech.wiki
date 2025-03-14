@@ -150,6 +150,21 @@ Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. 
 | Stijlen en ideeën vergelijken | Won't have |
 | Delen met anderen | Could have |
 
+### Logo ontwerp
+
+* Het logo van Inkspire heeft een naald om het tattoeëren te symboliseren maar ook dat er uit die naald iets moois ontstaat. We hebben bij het logo gebruik gemaakt van een "in your face" lettertype. Ik heb ook een aantal variaties uitgeprobeerd zodat ik uit meerdere logo's kon kiezen.
+
+![Image](https://github.com/user-attachments/assets/f47113cc-a375-4ce2-86d3-9036283f0a7e)
+
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/21cdc4c3-1029-40d7-8542-a93462d2ffe6" />
+
+<img width="1039" alt="Image" src="https://github.com/user-attachments/assets/06e22ed7-4974-4836-a5f5-1da23a820d98"/>
+
+### Gemaakte keuzes
+* **Waarom?** Veel tattoo-artists werken met zwarte inkt en gedetailleerde lijnen. Een donkere UI met contrasterende kleuren geeft deze uitstraling goed weer.
+* Wij hebben gekozen voor een stijl die dichtbij het tatoeëren staat, maar ook gebruiksvriendelijk voor de gebruiker door contrasterende kleuren te gebruiken en een duidelijk leesbaar font (capslock bij headings en bij bodytekst een wat lichter non capslock font).
+* De gekozen stijl is in het geheel een redelijk simpele stijl met geen illustraties omdat de content van de app centraal moet staan. 
+* Wij maken gebruik van consistent kleurgebruik waardoor er echt één stijl wordt neergezet.
 
 ## Overzicht Schema API's
 
