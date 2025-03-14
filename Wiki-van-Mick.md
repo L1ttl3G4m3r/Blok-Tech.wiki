@@ -58,6 +58,21 @@
 ## Fase 3 _Prototypen_
 
 ### Homepage
-* Ik ben bezig geweest met het maken van de homepage. Zo ben ik begonnen met het maken van de navigatiebar die op bijna elke pagina zichtbaar is. Hier heb ik een partial voor gemaakt om het makkelijk te implementeren in de andere pagina's. Ik heb ook een carousel ingebouwd voor de homepage, dit moet door de API van Unsplash unieke ideeën van tattoo's inladen.
+* Ik ben bezig geweest met het maken van de homepage. Zo ben ik begonnen met het maken van de navigatiebar die op bijna elke pagina zichtbaar is. Hier heb ik een partial voor gemaakt om het makkelijk te implementeren in de andere pagina's. Ik heb ook een carousel ingebouwd voor de homepage, dit moet door de API van Unsplash unieke ideeën van tattoo's inladen. Ik ben begonnen met het maken van de navigatie omdat dit het snelst af is. Ik heb via het lesmateriaal een carousel van swiper toegevoegd.
 ![Image](https://github.com/user-attachments/assets/ac7ad0c1-a977-4b65-a444-529f5a5d1d0e)
 ![Image](https://github.com/user-attachments/assets/461bf40e-34b3-43e2-b3ab-918b9ded2d43)
+
+### Filter
+De feature voor het filteren was een lastige, maar met behulp van perplexity.ai heb ik het werkend gekregen. In het ontwerp ging het filter niet volledig over de pagina dus heb ik in de javascript code de breedte veranderd naar niet de gehele pagina. Ik heb ervoor gekozen een kleine animatie toe te voegen door in de CSS een transition te plaatsen waardoor de sidetab iets "smooter" verschijnt. Ik heb ook de checkboxes in onze stijl gedaan (oranje kleur gegeven) Ik heb er bewust voor gekozen om niet helemaal zelf een checkbox te maken om tijd te besparen.
+
+**Gemaakte keuzes**
+* Checkbox standaard houden (behalve kleur)
+* Filter button onder zoekbalk (in plaats van naast)
+* Transition toegevoegd voor esthetische doeleinden
+
+### Sorteren
+Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in de ejs. en deze te stijlen tot een dropdownmenu. Ik heb met behulp van perplexity.ai javascript toegevoegd waardoor je als je pas op het dropdownmenu klikt je de opties te zien krijgt. Wanneer je op de optie klikt die al geselecteerd is ga je weer terug naar de normale pagina. In de css heb ik gebruik gemaakt van position: relative -en absolute om het menu in -en uitgeklapt op dezelfde plek te houden.
+
+**Gemaakte keuzes**
+* Position: relative en absolute gebruikt
+* Sorteren staat samen met filteren onder de zoekbalkfunctie
