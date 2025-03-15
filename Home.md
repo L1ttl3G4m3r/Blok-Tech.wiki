@@ -173,7 +173,7 @@ Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. 
 | :-- | :-- | :-- |
 | **ListJS** | Sorteer en filter systeem | Gebruik in frontend voor interactieve lijsten |
 | **Unsplash API** | Data voor afbeeldingen, waaronder tattoo's | Gebruik `unsplash.node.api` voor toegang tot Pinterest data |
-| **Artisan Tattoo Assistant API** | Lijst van artiesten en shops | Gebruik de API van GitHub voor artiesten en shops |
+| **OpenStreetMap** | Lijst van tattoo shops | Gebruik de Overpass API van GitHub voor tattoo shops |
 | **Augmented Reality (AR) API** | Preview van tattoo op lichaam | Gebruik een AR-bibliotheek zoals AR.js of A-Frame |
 
 
