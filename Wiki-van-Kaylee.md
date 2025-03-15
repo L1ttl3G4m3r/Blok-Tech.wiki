@@ -195,7 +195,7 @@ Voor week 6 heb ik de registratiepagina voltooid en gekoppeld aan `server.js`, z
 
 <img src="https://github.com/user-attachments/assets/61b8faf8-04c4-4073-8a79-8de16d0cf7f5" height="200">
 
-## Week 6: GitHub Fixes, Code Opschonen & Prioriteiten
+## Week 6: GitHub Fixes, Code Opschonen & Prioriteiten, API Integratie en Onderzoek
 
 **Doel:** Stabiliseren van de codebase en herdefiniëren van projectprioriteiten.
 
@@ -217,15 +217,50 @@ Voor week 6 heb ik de registratiepagina voltooid en gekoppeld aan `server.js`, z
 
 Deze wijzigingen en afspraken zijn vastgelegd in de gezamenlijke wiki.
 
+
+### Unsplash API Implementatie
+
+* **Uitdaging:** Implementatie in index.ejs zonder sessies bleek onmogelijk.
+* **Actie:** Implementatie uitgesteld tot sessies zijn geïmplementeerd.
+* **Volgende stap:** Prioriteit geven aan het implementeren van sessies om Unsplash API-integratie mogelijk te maken.
+
+
+### Heroverweging Artisan Tattoo Assistant API
+
+* **Besluit:** API verwijderd uit de algemene wiki.
+* **Reden:**
+    - Overbodig voor onze behoeften.
+    - Lokale opslag van volledige database niet efficiënt of milieuvriendelijk.
+
+
+### Alternatief Onderzoek voor Tattoo Studio Data
+
+**Onderzochte opties:**
+
+1. Vincenzo/tattoo-studio-frontend (afgewezen vanwege overlap met ons concept)
+2. TattooFinders (geen expliciete API)
+3. KVK Bedrijventeller (mogelijk beperkte toegang)
+4. OpenStreetMap met Overpass API
+5. GGD/RIVM database (beperkte toegankelijkheid)
+
+**Gekozen oplossing:** OpenStreetMap met Overpass API
+
+* **Voordelen:**
+    - Ethisch verantwoord
+    - Gemakkelijk te implementeren
+    - Open data
+* **Implementatie plan:**
+
+1. Onderzoek Overpass API documentatie
+2. Test API-calls voor tattoo shop data (tag: shop=tattoo)
+3. Integreer data-ophaling in onze backend
+4. Ontwikkel frontend componenten voor weergave van studio informatie
+
+**Volgende stappen:**
+
+1. Implementeer sessies voor Unsplash API-integratie
+2. Start integratie van OpenStreetMap Overpass API voor tattoo studio data
+3. Update projectdocumentatie met nieuwe API-keuzes en implementatieplannen
+4. Kijk naar de volgende API's voor andere verbeteringen
+
 <!--De volgende code is niet gecheckt.-->
-Ik heb geprobeerd de unsplash API in de index.ejs te zetten, maar zonder sessions geimplementeerd kon ik helemaal niks. Dus hier moest ik op wachten.
-
-Ook ben ik wat dieper gaan kijken in Artisan Tattoo Assistant API, maar eigenlijk denk ik niet eens dat we deze API nodig zullen hebben. Het enige wat we eventueel hiervoor zouden kunnen gebruiken is de studio's aanmaken, maar dan moet ik de hele database lokaal gaan opslaan en dat zal met alle andere dingen die in de database staan teveel worden en dat maakt het ook minder milieuvriendelijk vanwege de hoeveelheid rekenkracht. Bij deze haal ik dan ook de API uit de lijst op de algemene wiki. Wel ben ik even gaan kijken naar andere API's die wellicht wel alleen tattoo studio's kunnen ophalen voor ons. Vincenzo/tattoo-studio-frontend was een optie, maar omdat dit eigenlijk een beetje hetzelfde concept is als wat wij maken wil ik dit niet implementeren. TattooFinders: Deze website biedt een overzicht van alle tattoo shops in Nederland. Hoewel er niet expliciet een API wordt genoemd, zou je mogelijk contact kunnen opnemen om te vragen naar mogelijkheden voor gegevenstoegang.
-
-KVK (Kamer van Koophandel): De KVK Bedrijventeller biedt informatie over het aantal tattooshops in Nederland. Mogelijk biedt de KVK een API voor meer gedetailleerde gegevens over individuele shops.
-
-OpenStreetMap: OSM heeft een tag voor tattoo shops (shop=tattoo). Je zou de Overpass API kunnen gebruiken om deze gegevens op te halen, maar houd er rekening mee dat de volledigheid en actualiteit van de data kan variëren.
-
-GGD database: Er wordt melding gemaakt van een openbare database van het RIVM met alle locaties die een vergunning hebben voor het zetten van tatoeages. Dit zou een betrouwbare bron kunnen zijn voor officieel geregistreerde tattoo studios.
-
-Uit deze lijst heb ik OpenStreetMap gekozen omdat deze een overpass API heeft die makkelijk en etisch is verantwoord. GGD mag ik niet zomaar overnemen namelijk en bij de KVK precies hetzelfde. En de eerste optie van tattoofinder is er geen api die je makkelijk zou kunnen koppelen. Vandaar de keuze.
