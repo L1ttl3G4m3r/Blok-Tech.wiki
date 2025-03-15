@@ -218,3 +218,4 @@ Voor week 6 heb ik de registratiepagina voltooid en gekoppeld aan `server.js`, z
 Deze wijzigingen en afspraken zijn vastgelegd in de gezamenlijke wiki.
 
 <!--De volgende code is niet gecheckt.-->
+Ik heb geprobeerd de unsplash API in de index.ejs te zetten, maar zonder sessions geimplementeerd kon ik helemaal niks. Dus hier moest ik op wachten.
