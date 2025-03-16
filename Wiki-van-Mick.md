@@ -57,11 +57,26 @@
 
 ## Fase 3 _Prototypen_
 
-### Homepage
-* Ik ben bezig geweest met het maken van de homepage. Zo ben ik begonnen met het maken van de navigatiebar die op bijna elke pagina zichtbaar is. Hier heb ik een partial voor gemaakt om het makkelijk te implementeren in de andere pagina's. Ik heb ook een carousel ingebouwd voor de homepage, dit moet door de API van Unsplash unieke ideeën van tattoo's inladen. Ik ben begonnen met het maken van de navigatie omdat dit het snelst af is. Ik heb via het lesmateriaal een carousel van swiper toegevoegd.
+### Navigatie
+* Als eerst ben ik bezig geweest met de navigatie maken. Met als reden dat dit op zo'n beetje elke pagina terugkomt. Hier heb ik een partial voor gemaakt om het makkelijk te implementeren in de andere pagina's. Omdat onze navigatie onderaan staat moet deze in de footer worden geplaatst.
+
+![Image](https://github.com/user-attachments/assets/461bf40e-34b3-43e2-b3ab-918b9ded2d43)
+
+**Gemaakte keuzes**
+* Icons en tekst houden voor duidelijkheid
+* Position: sticky om de navigatie op z'n plek te houden
+* Hover effect bij het hoveren van icons en tekst (selected laten zitten ivm tijd)
+
+### Carousel 
+* Ik heb een carousel ingebouwd voor de homepage, dit moet door de API van Unsplash unieke ideeën van tattoo's inladen. Ik heb via het lesmateriaal een carousel van swiper toegevoegd die ik kon implementeren met een module. 
+
+
+**Gemaakte keuzes**
+* Makkelijk implementeerbaar en werkt goed op mobiel
+* Gebruiksvriendelijkheid door navigatie (bolletjes)
 
 ![Image](https://github.com/user-attachments/assets/ac7ad0c1-a977-4b65-a444-529f5a5d1d0e)
-![Image](https://github.com/user-attachments/assets/461bf40e-34b3-43e2-b3ab-918b9ded2d43)
+
 
 ### Filter
 De feature voor het filteren was een lastige, maar met behulp van perplexity.ai heb ik het werkend gekregen. In het ontwerp ging het filter niet volledig over de pagina dus heb ik in de javascript code de breedte veranderd naar niet de gehele pagina. Ik heb ervoor gekozen een kleine animatie toe te voegen door in de CSS een transition te plaatsen waardoor de sidetab iets "smooter" verschijnt. Ik heb ook de checkboxes in onze stijl gedaan (oranje kleur gegeven) Ik heb er bewust voor gekozen om niet helemaal zelf een checkbox te maken om tijd te besparen.
