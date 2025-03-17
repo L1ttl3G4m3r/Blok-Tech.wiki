@@ -161,5 +161,7 @@ Op basis van het onderzoek en goedkeuring van de testpersonen is het onderstaand
 ## Vragenlijst scherm
 ...
 
-
+## Feedback 
+* Oefening maken voor het templating met API voor het detail-informatie scherm. 
+* Goed ontwerpproces dat ik de feedback meeneem van week 4 en daarop verder ben gegaan. 
 
