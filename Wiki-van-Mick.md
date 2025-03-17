@@ -102,4 +102,8 @@ Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in 
 
 ![Image](https://github.com/user-attachments/assets/1408ae3b-63c6-4003-9512-972892fc79d2)
 
+### Planning voor komende week
+* Registreer en login pagina stylen
+* Registreren artiesten 
+* Profiel  
 
