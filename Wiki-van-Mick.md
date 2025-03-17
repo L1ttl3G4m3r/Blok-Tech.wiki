@@ -115,7 +115,10 @@ Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href
 **Gemaakte keuzes** 
 * Button vervangen door enkel <a href>
 
-file:///Users/mickvanderlinden/Desktop/Scherm%C2%ADafbeelding%202025-03-17%20om%2014.45.06.png
-![](file:///Users/mickvanderlinden/Desktop/Scherm%C2%ADafbeelding%202025-03-17%20om%2014.45.06.png)
-file:///Users/mickvanderlinden/Desktop/Scherm%C2%ADafbeelding%202025-03-17%20om%2018.22.14.png
-file:///Users/mickvanderlinden/Desktop/Scherm%C2%ADafbeelding%202025-03-17%20om%2018.22.21.png
+
+![image](https://github.com/user-attachments/assets/28ae0b3a-ced2-4bd6-8c0f-8554a5de5db0)
+![image](https://github.com/user-attachments/assets/26142bc0-f94c-49da-a845-1de30fd62777)
+![image](https://github.com/user-attachments/assets/d7da661c-c0a5-46cf-8d0c-8476d48baefe)
+
+
+
