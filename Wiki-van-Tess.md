@@ -84,6 +84,7 @@ In week 4 ben ik aan de slag geweest met het maken van de schermen en de flow va
 
 
 # Week 5 - verbeelden en conceptualiseren & prototypen en uitwerken
+In week 5 heb ik de feedback meegenomen van week 4. Zo heb ik opnieuw gekeken naar de Figma schermen en deze verbeterd. Daarnaast ben ik deels aan de slag geweest met het detail-informatie scherm en het vragenlijst scherm.
 
 ## Onderzoek nieuwe vragenlijst
 Bij de feedback-sessie van week 4 heb ik de feedback gekregen om te onderbouwen waarom dit de beste keuze is voor onze site en hoe ik erop ben gekomen. Ik had dit dus niet gedaan, ik ging vanuit mijn oogpunt het beste uit en heb schermen gemaakt zonder dit goed te onderzoeken en te valideren.
@@ -153,6 +154,12 @@ In plaats van tekstuele vragen, kan de gebruiker kiezen uit plaatjes of concepte
 ### Uiteindelijke vragenlijst
 Op basis van het onderzoek en goedkeuring van de testpersonen is het onderstaande nieuwe vragenlijst goedgekeurd!
 <img width="908" alt="Schermafbeelding 2025-03-10 om 15 11 04" src="https://github.com/user-attachments/assets/2e8b4882-0bca-45d7-ad2c-146972910d47" />
+
+## Detail-informatie scherm
+...
+
+## Vragenlijst scherm
+...
 
 
 
