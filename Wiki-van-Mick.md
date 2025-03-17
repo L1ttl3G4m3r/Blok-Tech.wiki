@@ -107,3 +107,15 @@ Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in 
 * Registreren artiesten 
 * Profiel  
 
+## Week 6
+
+### Beginpagina
+Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href erg klein was om het in te drukken. Dit heb ik met padding groter gemaakt zodat de :focus ook even groot is als de button om te zorgen dat de gebruiker de knop makkelijker kan gebruiken. Uiteindelijk heb ik ervoor gekozen geen <button> te gebruiken omdat dit alleen maar een onnodig is en een ahref beter voor een focus state werkt.
+
+**Gemaakte keuzes** 
+* Button vervangen door enkel <a href>
+
+file:///Users/mickvanderlinden/Desktop/Scherm%C2%ADafbeelding%202025-03-17%20om%2014.45.06.png
+![](file:///Users/mickvanderlinden/Desktop/Scherm%C2%ADafbeelding%202025-03-17%20om%2014.45.06.png)
+file:///Users/mickvanderlinden/Desktop/Scherm%C2%ADafbeelding%202025-03-17%20om%2018.22.14.png
+file:///Users/mickvanderlinden/Desktop/Scherm%C2%ADafbeelding%202025-03-17%20om%2018.22.21.png
