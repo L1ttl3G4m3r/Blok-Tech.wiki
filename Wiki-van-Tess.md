@@ -159,7 +159,17 @@ Op basis van het onderzoek en goedkeuring van de testpersonen is het onderstaand
 ...
 
 ## Vragenlijst scherm
-...
+### Stap 1. HTML maken 
+Ik wil niet per vraag een .ejs bestand maken maar in één bestand onderverdeeld in sections. Zie afbeeldingen hieronder hoe ik dat heb opgedeeld.
+
+<img width="769" alt="Schermafbeelding 2025-03-17 om 16 08 21" src="https://github.com/user-attachments/assets/637c6768-3bae-4597-a8d8-c2135a4b698d" />
+<img width="668" alt="Schermafbeelding 2025-03-17 om 16 08 54" src="https://github.com/user-attachments/assets/f5d2f9b2-16fe-4e86-8892-744978430b1d" />
+<img width="689" alt="Schermafbeelding 2025-03-17 om 16 09 19" src="https://github.com/user-attachments/assets/ab46ec29-5756-4c64-a932-b3546a4232b4" />
+<img width="684" alt="Schermafbeelding 2025-03-17 om 16 09 45" src="https://github.com/user-attachments/assets/27a972dc-52f1-439a-a401-eac8ef2f54e4" />
+<img width="895" alt="Schermafbeelding 2025-03-17 om 16 10 35" src="https://github.com/user-attachments/assets/32f0a4b6-76b3-47b4-becd-6dfc6c1dfe68" />
+
+### Stap 2. CSS toevoegen
+
 
 ## Feedback 
 * Oefening maken voor het templating met API voor het detail-informatie scherm. 
