@@ -271,6 +271,6 @@ Maandag kwamen we erachter dat de Unsplash API niet meer werkte dus dit heb ik i
 
 Dinsdag ben ik aan de slag gegaan met het integreren van de OpenStreetMap. Bij het coderen kwam ik er al achter dat het vrij moeilijk te implementeren was vanwege dat zij niet werkte met een API key. Daarom heb ik gezocht naar alternatieven. Nou was Google Maps een betaalde API waar ik duidelijk mijn geld niet in wil investeren. Zo kwam ik uiteindelijk op MapBox. Deze API regelaar heeft een aantal public API playgrounds die je kan gebruiken voor individuele projecten. Deze had wel een API integratie en vond ik in de uitleg ook heel makkelijk te volgen en toe te voegen aan onze code. Na het maken van deze interactie heb ik het meerdere malen getest en kwam er het volgende uit:
 
-<img src="https://github.com/user-attachments/assets/bf142489-d2b5-4a5c-9f7c-b71a434fd55b" height"200">
+<img src="https://github.com/user-attachments/assets/bf142489-d2b5-4a5c-9f7c-b71a434fd55b" height="200">
 
 Daarna dezelfde dag ben ik aan de slag gegaan met het uitvogelen van de preview API die we het liefst erin willen hebben zitten voor extra functonaliteit.
