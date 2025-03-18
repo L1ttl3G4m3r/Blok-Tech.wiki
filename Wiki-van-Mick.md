@@ -123,3 +123,14 @@ Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href
 ![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
 ![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
 
+### Variabele titles
+Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Dit heb ik met dynamische titels gedaan in de head.ejs en door in de res.render een page title te zetten is het gelukt. Uiteindelijk ben ik iets verder gegaan door een config bestand te maken en een middelware toe te voegen die de naam van de url pakt. Uiteindelijk ben ik voor de eerdere optie gegaan.
+
+**Gemaakte keuzes**
+* Layout bestand gebruiken:
+Dit zorgt voor consistentie in de structuur van je pagina's en vermindert code-duplicatie.
+
+* Dynamische titels in routes:
+Dit geeft je directe controle over de titels en maakt ze gemakkelijk aan te passen per route.
+![Image](https://github.com/user-attachments/assets/29874b10-f879-4888-b2e9-fae784b48e39)
+![Image](https://github.com/user-attachments/assets/89eeeb52-8f60-4b06-8ff7-6a0babf956a1)
