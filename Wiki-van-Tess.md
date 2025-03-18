@@ -236,9 +236,23 @@ Wat deze code doet:
 3. Knoppen in- of uitschakelen:
 * De knoppen worden automatisch uitgeschakeld als je bij de eerste of laatste sectie bent.
 
-Ik snap nog niet helemaal hoe de code werkt dus ben ik dat gaan uitzoeken en zelf de code proberen te gaan schrijven. 
+Ik snap nog niet helemaal hoe de code werkt.
 
 ## Feedback 
 * Oefening maken voor het templating met API voor het detail-informatie scherm. 
 * Goed ontwerpproces dat ik de feedback meeneem van week 4 en daarop verder ben gegaan. 
+
+## Week 6 
+..
+
+## Vragenlijst 
+Ik wou nog een eigen poging wagen om Javascript code te schrijven voor het laten werken van de vragen en kwam op dit:
+
+<img width="465" alt="Schermafbeelding 2025-03-18 om 15 43 05" src="https://github.com/user-attachments/assets/e7ec4d77-0417-473a-981b-09dd26e4112d" />
+
+Maar wederom werkte het helaas niet. Ik vroeg aan Perplexity waar de fouten zaten en kreeg dit antwoord:
+1. maxSection is te laag ingesteld (5 moet 4).
+2. Je gebruikt querySelector in plaats van querySelectorAll voor de knoppen.
+3. De veranderVraag functie behandelt alleen de overgang van vraag 1 naar 2.
+4. Er is geen logica voor het teruggaan naar vorige vragen.
 
