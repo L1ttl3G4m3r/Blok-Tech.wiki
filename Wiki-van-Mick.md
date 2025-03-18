@@ -109,16 +109,17 @@ Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in 
 
 ## Week 6
 
-### Beginpagina
-Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href erg klein was om het in te drukken. Dit heb ik met padding groter gemaakt zodat de :focus ook even groot is als de button om te zorgen dat de gebruiker de knop makkelijker kan gebruiken. Uiteindelijk heb ik ervoor gekozen geen <button> te gebruiken omdat dit alleen maar een onnodig is en een ahref beter voor een focus state werkt.
+### forms begin, login en registreer pagina
+Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href erg klein was om het in te drukken. Dit heb ik met padding groter gemaakt zodat de :focus ook even groot is als de button om te zorgen dat de gebruiker de knop makkelijker kan gebruiken. Uiteindelijk heb ik ervoor gekozen geen <button> te gebruiken omdat dit alleen maar een onnodig is en een ahref beter voor een focus state werkt. Ik heb uiteindelijk ook de forms wat semantischer neergezet zoals een heading, main en footer neerzetten.
 
 **Gemaakte keuzes** 
 * Button vervangen door enkel <a href>
-
+* Semantisch toevoegen van de heading en main
+* Div's toegevoegd om de de form en buttons onder elkaar te kunnen krijgen
 
 ![image](https://github.com/user-attachments/assets/28ae0b3a-ced2-4bd6-8c0f-8554a5de5db0)
 ![image](https://github.com/user-attachments/assets/26142bc0-f94c-49da-a845-1de30fd62777)
 ![image](https://github.com/user-attachments/assets/d7da661c-c0a5-46cf-8d0c-8476d48baefe)
-
-
+![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
+![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
 
