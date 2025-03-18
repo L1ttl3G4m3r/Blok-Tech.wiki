@@ -162,6 +162,7 @@ Op basis van het onderzoek en goedkeuring van de testpersonen is het onderstaand
 ### Stap 1. HTML maken 
 Ik wil niet per vraag een .ejs bestand maken maar in één bestand onderverdeeld in sections. Zie afbeeldingen hieronder hoe ik dat heb opgedeeld.
 
+
 <img width="769" alt="Schermafbeelding 2025-03-17 om 16 08 21" src="https://github.com/user-attachments/assets/637c6768-3bae-4597-a8d8-c2135a4b698d" />
 <img width="668" alt="Schermafbeelding 2025-03-17 om 16 08 54" src="https://github.com/user-attachments/assets/f5d2f9b2-16fe-4e86-8892-744978430b1d" />
 <img width="689" alt="Schermafbeelding 2025-03-17 om 16 09 19" src="https://github.com/user-attachments/assets/ab46ec29-5756-4c64-a932-b3546a4232b4" />
@@ -169,7 +170,73 @@ Ik wil niet per vraag een .ejs bestand maken maar in één bestand onderverdeeld
 <img width="895" alt="Schermafbeelding 2025-03-17 om 16 10 35" src="https://github.com/user-attachments/assets/32f0a4b6-76b3-47b4-becd-6dfc6c1dfe68" />
 
 ### Stap 2. CSS toevoegen
+Daarna heb ik CSS toegevoegd.
 
+### Stap 3. Javascript 
+Ik wou met Javascript dat alle sections behalve de vraag dat op het moment gesteld wordt te zien is en met de knoppen volgende en terug je heen en weer kan gaan. 
+In de afbeelding hieronder zie je welke Javscript code ik eerst geschreven had, maar niet werkt.
+
+<img width="463" alt="Schermafbeelding 2025-03-18 om 13 26 18" src="https://github.com/user-attachments/assets/a3541fea-a8a3-4cd5-a271-a66a2fc5f5ef" />
+
+Ik snapte maar niet waarom het niet werkte bij het testen van de eerste vraag en ChatGPT kon de fout ook niet vinden. Later had ik aan Perplexity gevraagd welke Javascript code er geschreven moet worden om het wel bruikbaar te maken, de onderstaande code kreeg ik. 
+
+document.addEventListener('DOMContentLoaded', function() {
+    const sections = document.querySelectorAll('section');
+    const nextButtons = document.querySelectorAll('.next');
+    const prevButtons = document.querySelectorAll('.prev');
+    let currentSection = 0;
+
+    function showSection(index) {
+        sections.forEach((section, i) => {
+            section.style.display = i === index ? 'block' : 'none';
+        });
+
+        // Enable/disable buttons based on current section
+        prevButtons.forEach(btn => btn.disabled = index === 0);
+        nextButtons.forEach(btn => btn.disabled = index === sections.length - 1);
+    }
+
+    function nextSection() {
+        if (currentSection < sections.length - 1) {
+            currentSection++;
+            showSection(currentSection);
+        }
+    }
+
+    function prevSection() {
+        if (currentSection > 0) {
+            currentSection--;
+            showSection(currentSection);
+        }
+    }
+
+    nextButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.preventDefault();
+            nextSection();
+        });
+    });
+
+    prevButtons.forEach(button => {
+        button.addEventListener('click', function(e) {
+            e.preventDefault();
+            prevSection();
+        });
+    });
+
+    // Show the first section initially
+    showSection(currentSection);
+});
+
+Wat deze code doet:
+1. Dynamisch display: none toepassen:
+* In de showSection functie wordt style.display ingesteld op 'block' voor de actieve sectie en 'none' voor alle andere secties.
+2. Navigatie tussen secties:
+* Bij klikken op .next of .prev wordt de huidige sectie verborgen en de volgende of vorige sectie zichtbaar gemaakt.
+3. Knoppen in- of uitschakelen:
+* De knoppen worden automatisch uitgeschakeld als je bij de eerste of laatste sectie bent.
+
+Ik snap nog niet helemaal hoe de code werkt dus ben ik dat gaan uitzoeken en zelf de code proberen te gaan schrijven. 
 
 ## Feedback 
 * Oefening maken voor het templating met API voor het detail-informatie scherm. 
