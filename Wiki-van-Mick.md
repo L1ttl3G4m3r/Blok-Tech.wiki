@@ -91,16 +91,17 @@ De feature voor het filteren was een lastige, maar met behulp van perplexity.ai 
 ![Image](https://github.com/user-attachments/assets/1372d5f1-459c-434d-a60d-a3d009333338)
 
 ### Sorteren
-Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in de ejs. en deze te stijlen tot een dropdownmenu. Eerst heb ik op MDN gekeken en daar kreeg ik de optie om een select tag in de html te doen, alleen dit kwam niet lekker uit op een mobiel formaat (het dropdown menu werd erg klein) dus heb ik dit maar niet gedaan. Ik heb met behulp van perplexity.ai javascript toegevoegd waardoor je als je pas op het dropdownmenu klikt je de opties te zien krijgt. Wanneer je op de optie klikt die al geselecteerd is ga je weer terug naar de normale pagina. In de css heb ik gebruik gemaakt van position: relative -en absolute om het menu in -en uitgeklapt op dezelfde plek te houden.
+Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in de ejs. en deze te stijlen tot een dropdownmenu. Eerst heb ik op MDN gekeken en daar kreeg ik de optie om een select tag in de html te doen, alleen dit kwam niet lekker uit op een mobiel formaat (het dropdown menu werd erg klein) dus heb ik dit maar niet gedaan. Ik heb met behulp van perplexity.ai javascript toegevoegd waardoor je als je pas op het dropdownmenu klikt je de opties te zien krijgt. Wanneer je op de optie klikt die al geselecteerd is ga je weer terug naar de normale pagina. In de css heb ik gebruik gemaakt van position: relative -en absolute om het menu in -en uitgeklapt op dezelfde plek te houden. Uiteindelijk heb ik toch gekozen voor select omdat dit de meest semantische manier is en zo kan javascript dit beter begrijpen.
 
 **Gemaakte keuzes**
-* Position: relative en absolute gebruikt
 * Sorteren staat samen met filteren onder de zoekbalkfunctie
-* Geen select maar div's gebruikt
+* Select gebruikt voor semantische html
 
 ![Image](https://github.com/user-attachments/assets/2acaa32c-40b4-4457-a367-b52468d1f8a2)
 
 ![Image](https://github.com/user-attachments/assets/1408ae3b-63c6-4003-9512-972892fc79d2)
+
+![Image](https://github.com/user-attachments/assets/9ea82b10-2ea9-4fc1-b45d-6a306f3f98f1)
 
 ### Planning voor komende week
 * Registreer en login pagina stylen
