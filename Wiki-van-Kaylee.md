@@ -273,4 +273,4 @@ Dinsdag ben ik aan de slag gegaan met het integreren van de OpenStreetMap. Bij h
 
 <img src="https://github.com/user-attachments/assets/bf142489-d2b5-4a5c-9f7c-b71a434fd55b" height="200">
 
-Daarna dezelfde dag ben ik aan de slag gegaan met het uitvogelen van de preview API die we het liefst erin willen hebben zitten voor extra functonaliteit.
+Daarna dezelfde dag ben ik aan de slag gegaan met het uitvogelen van de preview API die we het liefst erin willen hebben zitten voor extra functonaliteit. Zo zijn er natuurlijk een aantal API die dit voor mij zouden kunnen doen, maar de betaalde varianten zoals Zappar vallen voor mij weg. Dus blijft over: WebAR met AR.js, MindAR en echoAR. Nou geziene de reviews en het gebruik van andere leek het mij de makkelijkste en snelste oplossing om voor AR.js te gaan. Hier heb ik een beginnetje in gemaakt, maar kon niet verder omdat de Unsplash API nog niet helemaal verwerkt zit in de sessies van elke gebruiker.
