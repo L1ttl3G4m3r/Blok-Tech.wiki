@@ -256,3 +256,11 @@ Maar wederom werkte het helaas niet. Ik vroeg aan Perplexity waar de fouten zate
 3. De veranderVraag functie behandelt alleen de overgang van vraag 1 naar 2.
 4. Er is geen logica voor het teruggaan naar vorige vragen.
 
+Toen bedacht ik me dat dit ook met een carrousel kan, dus ben ik die les opdracht gaan maken en deze code naar mijn form toegepast. Het werkte, totdat ik de CSS grid aan de images ging toevoegen. Ik heb aan Perplexity gevraagd waar het aan kan liggen en het gaf mij deze antwoorden:
+_Het probleem dat je beschrijft, waarbij de Swiper-navigatie slechts één keer werkt en daarna niet meer reageert, lijkt te wijzen op een bekend probleem met Swiper. Dit probleem wordt veroorzaakt door dubbele event bindings op de navigatieknoppen. Hier zijn de mogelijke oorzaken en oplossingen:_
+1. Dubbele initialisatie van de Navigation module:
+De Navigation module wordt mogelijk twee keer geïnitialiseerd, wat leidt tot dubbele event listeners. Dit kan gebeuren als de Navigation module zowel in de standaard Swiper configuratie als in de modules array wordt opgegeven.
+2. Breakpoint-gerelateerde problemen:
+Als je breakpoints gebruikt in je Swiper configuratie, kan dit leiden tot meerdere initialisaties van de Navigation module.
+
+
