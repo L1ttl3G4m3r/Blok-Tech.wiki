@@ -136,8 +136,9 @@ Dit geeft je directe controle over de titels en maakt ze gemakkelijk aan te pass
 
 ### Artiestenlijst
 Ik heb voor het maken van een lijst met artiesten een ul en li gebruikt, dit is semantisch de beste keuze omdat het letterlijk een lijst met gebruikers is. Artiesten kunnen ook een foto toevoegen, er wordt dus de naam en een foto van de tattoo artiest gegeven.
-![Image](https://github.com/user-attachments/assets/b87631ae-4600-4a9e-8312-0549af37ad59)
 
 **Gemaakte keuzes**
 * ul en li gebruikt voor logische lijst met artiesten
 * Image bij profiel kunnen toevoegen
+
+![Image](https://github.com/user-attachments/assets/b87631ae-4600-4a9e-8312-0549af37ad59)
