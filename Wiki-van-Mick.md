@@ -124,14 +124,20 @@ Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href
 ![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
 ![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
 
-### Variabele titles
-Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Dit heb ik met dynamische titels gedaan in de head.ejs en door in de res.render een page title te zetten is het gelukt. Uiteindelijk ben ik iets verder gegaan door een config bestand te maken en een middelware toe te voegen die de naam van de url pakt. Uiteindelijk ben ik voor de eerdere optie gegaan.
+### Variabele titels
+Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Dit heb ik met dynamische titels gedaan in de head.ejs en door in de res.render een page title te zetten is het gelukt. Uiteindelijk ben ik iets verder gegaan door een config bestand te maken en een middelware toe te voegen die de naam van de url pakt. Zo heb ik in een config.js bestand de namen van de url gezet. Dit werkt nog niet helemaal.
 
 **Gemaakte keuzes**
 * Layout bestand gebruiken:
 Dit zorgt voor consistentie in de structuur van je pagina's en vermindert code-duplicatie.
-
 * Dynamische titels in routes:
 Dit geeft je directe controle over de titels en maakt ze gemakkelijk aan te passen per route.
-![Image](https://github.com/user-attachments/assets/29874b10-f879-4888-b2e9-fae784b48e39)
-![Image](https://github.com/user-attachments/assets/89eeeb52-8f60-4b06-8ff7-6a0babf956a1)
+<img width="413" alt="Image" src="https://github.com/user-attachments/assets/5a3447a1-2f18-423c-992d-3663cf5655a1" />
+
+### Artiestenlijst
+Ik heb voor het maken van een lijst met artiesten een ul en li gebruikt, dit is semantisch de beste keuze omdat het letterlijk een lijst met gebruikers is. Artiesten kunnen ook een foto toevoegen, er wordt dus de naam en een foto van de tattoo artiest gegeven.
+![Image](https://github.com/user-attachments/assets/b87631ae-4600-4a9e-8312-0549af37ad59)
+
+**Gemaakte keuzes**
+* ul en li gebruikt voor logische lijst met artiesten
+* Image bij profiel kunnen toevoegen
