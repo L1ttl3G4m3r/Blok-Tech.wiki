@@ -139,8 +139,10 @@ Ik heb voor het maken van een lijst met artiesten een ul en li gebruikt, dit is 
 **Gemaakte keuzes**
 * ul en li gebruikt voor logische lijst met artiesten
 * Image bij profiel kunnen toevoegen
+* Horizontaal scrollen
 
 ![Image](https://github.com/user-attachments/assets/b87631ae-4600-4a9e-8312-0549af37ad59)
+![Image](https://github.com/user-attachments/assets/af431d79-8cab-4458-b057-cc2bfc2fbf05)
 
 ### Navigatie geselecteerd
 Ik heb een animatie in de navigatie toegevoegd om te laten zien welke plek de gebruiker is in de app, zo wordt het icon een andere kleur waar je bent in de app. Dit wilde ik eerst met een filter doen maar uiteindelijk met een display none en block andere icons getoond
