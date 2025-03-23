@@ -125,14 +125,13 @@ Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href
 ![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
 
 ### Variabele titels
-Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Dit heb ik met dynamische titels gedaan in de head.ejs en door in de res.render een page title te zetten is het gelukt. Uiteindelijk ben ik iets verder gegaan door een config bestand te maken en een middelware toe te voegen die de naam van de url pakt. Zo heb ik in een config.js bestand de namen van de url gezet. Dit werkt nog niet helemaal.
+Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Dit heb ik met dynamische titels gedaan in de head.ejs en door in de res.render een page title te zetten is het gelukt. Uiteindelijk ben ik iets verder gegaan door een config bestand te maken en een middelware toe te voegen die de naam van de url pakt. Zo heb ik in een config.js bestand de namen van de url gezet. Dit werkte alleen niet, dus ben ik uiteindelijk voor de manier gegaan om het los in de res.render te zetten
 
 **Gemaakte keuzes**
-* Layout bestand gebruiken:
-Dit zorgt voor consistentie in de structuur van je pagina's en vermindert code-duplicatie.
-* Dynamische titels in routes:
-Dit geeft je directe controle over de titels en maakt ze gemakkelijk aan te passen per route.
-<img width="413" alt="Image" src="https://github.com/user-attachments/assets/5a3447a1-2f18-423c-992d-3663cf5655a1" />
+* Config bestand laten zitten en per pagina routing een pageTitle toegevoegd
+
+![Image](https://github.com/user-attachments/assets/dbf24595-b6aa-49e6-a8b5-66c6564d22f6)
+![Image](https://github.com/user-attachments/assets/e6ab518d-8d90-40f0-9a06-8e89423f1e20)
 
 ### Artiestenlijst
 Ik heb voor het maken van een lijst met artiesten een ul en li gebruikt, dit is semantisch de beste keuze omdat het letterlijk een lijst met gebruikers is. Artiesten kunnen ook een foto toevoegen, er wordt dus de naam en een foto van de tattoo artiest gegeven.
@@ -142,3 +141,16 @@ Ik heb voor het maken van een lijst met artiesten een ul en li gebruikt, dit is 
 * Image bij profiel kunnen toevoegen
 
 ![Image](https://github.com/user-attachments/assets/b87631ae-4600-4a9e-8312-0549af37ad59)
+
+### Navigatie geselecteerd
+Ik heb een animatie in de navigatie toegevoegd om te laten zien welke plek de gebruiker is in de app, zo wordt het icon een andere kleur waar je bent in de app. Dit wilde ik eerst met een filter doen maar uiteindelijk met een display none en block andere icons getoond
+
+**Gemaakte keuzes**
+* css filter was een andere kleur
+* Gebruik gemaakt van 2 icons met display none en block
+
+![Image](https://github.com/user-attachments/assets/8cc06a83-ffdd-48da-b18d-25646bd1e133)
+![Image](https://github.com/user-attachments/assets/97904e95-68bc-4802-a89d-73d48bcf6fb6)
+![Image](https://github.com/user-attachments/assets/3563aa45-1059-45b5-8021-8bc8a5f2ce75)
+![Image](https://github.com/user-attachments/assets/541c2036-db16-4454-b447-ac1d9957ffa9)
+
