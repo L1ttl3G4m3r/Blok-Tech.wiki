@@ -259,6 +259,12 @@ Maar wederom werkte het helaas niet. Ik vroeg aan Perplexity waar de fouten zate
 Toen bedacht ik me dat dit ook met een carrousel kan, dus ben ik die les opdracht gaan maken en deze code naar mijn form toegepast. Het werkte, totdat ik de CSS grid aan de images ging toevoegen. Ik heb aan Perplexity gevraagd waar het aan kan liggen, maar het gaf mij niet een goede oplossing dus heb ik het aan ChatGPT gevraagd en het lag hieraan: "Je hebt een fout in je loop-instelling: je hebt 'true' als string gebruikt in plaats van de booleaanse waarde true. Dat kan ervoor zorgen dat de next-knop niet correct blijft werken. Daarnaast gebruik je cssMode: true, wat soms kan conflicteren met de navigatieknoppen. Probeer dit op false te zetten." Ik had het gecorrigeerd en het werkte.
 Als laatst had ik nog geprobeerd om de CSS naar onze stijl aan te passen, alleen is de navigatie nog niet helemaal gelukt. 
 
+<img width="1440" alt="Schermafbeelding 2025-03-24 om 12 22 39" src="https://github.com/user-attachments/assets/e4a4af04-13fa-4709-9fcd-e2ebb0463c57" />
+<img width="1440" alt="Schermafbeelding 2025-03-24 om 12 22 47" src="https://github.com/user-attachments/assets/b16acfcb-bcc4-45b1-9a51-d3578bc974d1" />
+<img width="1440" alt="Schermafbeelding 2025-03-24 om 12 22 55" src="https://github.com/user-attachments/assets/707b108e-0993-4753-aa6b-9bb3b95bf273" />
+
+
+
 ## Detail-informatie scherm
 ..
 
