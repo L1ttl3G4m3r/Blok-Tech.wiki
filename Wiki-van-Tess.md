@@ -256,6 +256,10 @@ Maar wederom werkte het helaas niet. Ik vroeg aan Perplexity waar de fouten zate
 3. De veranderVraag functie behandelt alleen de overgang van vraag 1 naar 2.
 4. Er is geen logica voor het teruggaan naar vorige vragen.
 
-Toen bedacht ik me dat dit ook met een carrousel kan, dus ben ik die les opdracht gaan maken en deze code naar mijn form toegepast. Het werkte, totdat ik de CSS grid aan de images ging toevoegen. Ik heb aan Perplexity gevraagd waar het aan kan liggen, maar het gaf mij niet een goede oplossing dus heb ik het aan ChatGPT gevraagd en het lag hieraan: "Je hebt een fout in je loop-instelling: je hebt 'true' als string gebruikt in plaats van de booleaanse waarde true. Dat kan ervoor zorgen dat de next-knop niet correct blijft werken.Daarnaast gebruik je cssMode: true, wat soms kan conflicteren met de navigatieknoppen. Probeer dit op false te zetten." Ik had het gecorrigeerd en het werkte. 
+Toen bedacht ik me dat dit ook met een carrousel kan, dus ben ik die les opdracht gaan maken en deze code naar mijn form toegepast. Het werkte, totdat ik de CSS grid aan de images ging toevoegen. Ik heb aan Perplexity gevraagd waar het aan kan liggen, maar het gaf mij niet een goede oplossing dus heb ik het aan ChatGPT gevraagd en het lag hieraan: "Je hebt een fout in je loop-instelling: je hebt 'true' als string gebruikt in plaats van de booleaanse waarde true. Dat kan ervoor zorgen dat de next-knop niet correct blijft werken. Daarnaast gebruik je cssMode: true, wat soms kan conflicteren met de navigatieknoppen. Probeer dit op false te zetten." Ik had het gecorrigeerd en het werkte.
+Als laatst had ik nog geprobeerd om de CSS naar onze stijl aan te passen, alleen is de navigatie nog niet helemaal gelukt. 
+
+## Detail-informatie scherm
+..
 
 
