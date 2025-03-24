@@ -24,6 +24,8 @@
 - [ ] Vragenlijst werkende + carousel
 - [ ] detailpagina met juiste knoppen af (Tess)
 - [ ] toevoegen afbeelding + routing (Alleen nog de submit) (Kaylee) (styling Mick)
+- [ ] routing detailpagina, profiel bezoeker, profiel artiest, collectie artiest en collectie bezoeker (Christian)
+- [ ] Backend collectie van artiest en bezoeker (Christian)
 - [ ] profiel van gebruiker + afbeelding kunnen toevoegen
 - [ ] collectie + like toevoegen
 - [ ] AR API
