@@ -16,13 +16,17 @@
 
 ## Project Voortgang
 
-- [ ] (Voor iedereen) Probeer je code na het maken meteen op de development branche te zetten.
-- [ ] html + css homepage (Mick)
 - [ ] Wachtwoord vergeten (Christian)
-- [ ] Routing fixen (Christian)
-- [ ] Sessions aanmaken en implementeren (Christian)
-- [ ] API implementeren (Ik wacht totdat een aantal pagina's zijn aangemaakt voor verdere API's) (Kaylee)
-- [ ] Vragenlijst maken (Tess)
+- [ ] API implementeren (Kaylee)
+
+### Priority
+- [ ] Artiesten pagina + API koppelen (vergeet niet de searchbar) (Mick + Kaylee)
+- [ ] Vragenlijst werkende + carousel
+- [ ] detailpagina met juiste knoppen af (Tess)
+- [ ] toevoegen afbeelding + routing (Kaylee)
+- [ ] profiel van gebruiker + afbeelding kunnen toevoegen
+- [ ] collectie + like toevoegen
+- [ ] AR API
 
 
 
