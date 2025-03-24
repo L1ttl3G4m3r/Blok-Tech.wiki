@@ -23,7 +23,7 @@
 - [ ] Artiesten pagina + API koppelen (vergeet niet de searchbar) (Mick + Kaylee)
 - [ ] Vragenlijst werkende + carousel
 - [ ] detailpagina met juiste knoppen af (Tess)
-- [ ] toevoegen afbeelding + routing (Kaylee)
+- [ ] toevoegen afbeelding + routing (Alleen nog de submit) (Kaylee) (styling Mick)
 - [ ] profiel van gebruiker + afbeelding kunnen toevoegen
 - [ ] collectie + like toevoegen
 - [ ] AR API
