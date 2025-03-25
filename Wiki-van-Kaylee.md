@@ -286,6 +286,16 @@ Als eerste ben ik aan de slag gegaan met het maken van de hele afbeelding posten
 
 Daarna ben ik bezig gegaan met de tags. Dit was vrij makkelijk te maken aangezien je aparte tags maakt en deze in een array door te sturen naar de collectie in de database. Hier ben ik dan ook niet lang mee bezig geweest.
 
-Het volgende grote probleem had te maken met de submit knop. Deze moet niet aangesproken worden door op enter te drukken en daarnaast moet je daarna een popup krijgen dat het is gelukt en zo weer terug komen bij de index.ejs. Nou wilde het steeds niet werken om het terugsturen te koppelen aan de submit knop dus deze heb ik gekoppeld aan de knop van de de popup.
+Het volgende grote probleem had te maken met de submit knop. Deze moet niet aangesproken worden door op enter te drukken en daarnaast moet je daarna een popup krijgen dat het is gelukt en zo weer terug komen bij de index.ejs. Nou wilde het steeds niet werken om het terugsturen te koppelen aan de submit knop dus deze heb ik gekoppeld aan de knop van de de popup. Hier ga ik later mee verder.
 
-![image](https://github.com/user-attachments/assets/85ce2341-779c-46b7-b5d2-dc7b9a78eb48)
+<img src="https://github.com/user-attachments/assets/36c553a5-fee6-421f-baae-ff2d11f725bc" height="200">
+<img src="https://github.com/user-attachments/assets/85ce2341-779c-46b7-b5d2-dc7b9a78eb48" height="200">
+
+Hierop aansluitend kregen we feedback op ons werk. Dit zijn de volgende punten: Kijk of je loading:lazy kan gebruiken i.p.v. interval bij de begin background. Ook kan je op de postToevoegen extra kijken of je alsnog de routing vanaf de submit kan toevoegen aan het eind i.p.v. via de melding.
+
+De volgende dag ben ik eerst verder gegaan met onze prioriteit lijstje. Zo heb ik de routing + het maken van de artiesten zoekbalk. Ik wist de code al voor het maken van een searchbar, maar nu alleen voor de artiesten uit de mongodb. Dit was daarom ook een stuk makkelijker te implementeren.
+
+<img src="https://github.com/user-attachments/assets/11b92b19-c2cc-4855-8454-c86a5b66aed7" height="200">
+<img src="https://github.com/user-attachments/assets/0f06941e-4895-4d3c-8c0a-a230dcaf57cc" height="200">
+
+
