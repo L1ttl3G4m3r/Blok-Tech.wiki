@@ -263,39 +263,84 @@ Deze wijzigingen en afspraken zijn vastgelegd in de gezamenlijke wiki.
 3. Update projectdocumentatie met nieuwe API-keuzes en implementatieplannen
 4. Kijk naar de volgende API's voor andere verbeteringen
 
+
+## Week 7: API Integratie en Team Problemen
+
+**Doel:** Unsplash API herstellen, MapBox API integreren, en team blokkades oplossen.
+
+### Unsplash API Herstel
+
+*   **Probleem:** Unsplash API werkte niet meer door verwijderde code.
+*   **Actie:** Code hersteld en API werkend gemaakt.
+
+### MapBox API Integratie
+
+*   **Alternatieven Onderzocht:**
+    *   OpenStreetMap (moeilijke implementatie zonder API key)
+    *   Google Maps (betaald)
+    *   MapBox (public API playgrounds beschikbaar)
+*   **Keuze:** MapBox API
+*   **Resultaat:** MapBox API succesvol geïntegreerd en getest.
+
+    <img src="https://github.com/user-attachments/assets/bf142489-d2b5-4a5c-9f7c-b71a434fd55b" height="200">
+
+### Preview API Onderzoek (AR.js)
+
+*   **Doel:** Preview API voor extra functionaliteit.
+*   **Alternatieven Onderzocht:** Zappar (betaald), WebAR met AR.js, MindAR, echoAR
+*   **Keuze:** AR.js (makkelijkste en snelste oplossing)
+*   **Status:** Begin gemaakt, maar afhankelijk van werkende Unsplash API met sessies.
+
+### Team Problemen en Oplossingen
+
+*   **Probleem:** Niet-werkende sessies blokkeerden Mick en mij op vrijdag.
+*   **Oorzaak:** Dubbele code en verkeerde routes (o.a. `currentSort` op begin.ejs i.p.v. index.ejs)
+*   **Actie:** Code opgeschoond en problemen opgelost, zodat iedereen verder kan.
+
+### Sorteren en Filteren
+
+*   **Taak:** Sorteren en filteren implementeren met Unsplash API.
+*   **Probleem:** Unsplash API heeft geen sorteeroptie.
+*   **Oplossing:** Overgestapt op Unsplash Search API (relevance en newest sortering)
+*   **Filteren:** Gebruik gemaakt van zoekopdrachten i.p.v. listJS (bewuste keuze voor gebruiksgemak)
+*   **Searchbar:** Gekoppeld aan API door code in server.js aan te passen en te linken aan searchbar.ejs.
+
+## Week 8: Prioriteiten en Post Toevoegen
+
+**Doel:** Prioriteitenlijst opstellen, afbeelding posten pagina maken en artiesten zoekbalk implementeren.
+
+### Prioriteiten
+
+*   Prioriteitenlijst opgesteld in gezamenlijke wiki vanwege tijdsdruk.
+
+### Afbeelding Posten Pagina
+
+*   **Structuur:**
+    *   Afbeelding toevoegen
+    *   Beschrijving
+    *   Tags
+    *   Studio + adres
+    *   Submit knop
+*   Backend gecodeerd, inclusief studioZoeken.js.
+*   Extra js code in postToevoegen.js i.p.v. ejs.
+*   CSS kort gehouden voor overdracht naar frontend.
+*   Tags worden als array doorgestuurd naar database.
+*   **Probleem:** Submit knop routing werkt nog niet correct (popup i.p.v. directe routing)
+
+    <img src="https://github.com/user-attachments/assets/36c553a5-fee6-421f-baae-ff2d11f725bc" height="200">
+    <img src="https://github.com/user-attachments/assets/85ce2341-779c-46b7-b5d2-dc7b9a78eb48" height="200">
+
+### Feedback Punten
+
+1.  `loading:lazy` gebruiken i.p.v. interval voor background op begin.ejs.
+2.  Routing via submit knop in postToevoegen herstellen.
+
+### Artiesten Zoekbalk
+
+*   Code voor searchbar bekend, nu implementatie voor artiesten uit MongoDB.
+
+    <img src="https://github.com/user-attachments/assets/11b92b19-c2cc-4855-8454-c86a5b66aed7" height="200">
+    <img src="https://github.com/user-attachments/assets/0f06941e-4895-4d3c-8c0a-a230dcaf57cc" height="200">
+
+
 <!--De volgende code is niet gecheckt.-->
-## Week 7
-Ik was maandag niet aanwezig vanwege een theoriecursus + theorieexamen dus heb ik binnen het groepje afgesproken dat ik mijn onderdelen binnen het team (in overleg) thuis zal gaan maken tot de volgende les.
-
-Maandag kwamen we erachter dat de Unsplash API niet meer werkte dus dit heb ik in de avond gefixt. Ik was ik best wel even mee bezig want er waren code verwijderd uit het bestand.
-
-Dinsdag ben ik aan de slag gegaan met het integreren van de OpenStreetMap. Bij het coderen kwam ik er al achter dat het vrij moeilijk te implementeren was vanwege dat zij niet werkte met een API key. Daarom heb ik gezocht naar alternatieven. Nou was Google Maps een betaalde API waar ik duidelijk mijn geld niet in wil investeren. Zo kwam ik uiteindelijk op MapBox. Deze API regelaar heeft een aantal public API playgrounds die je kan gebruiken voor individuele projecten. Deze had wel een API integratie en vond ik in de uitleg ook heel makkelijk te volgen en toe te voegen aan onze code. Na het maken van deze interactie heb ik het meerdere malen getest en kwam er het volgende uit:
-
-<img src="https://github.com/user-attachments/assets/bf142489-d2b5-4a5c-9f7c-b71a434fd55b" height="200">
-
-Daarna dezelfde dag ben ik aan de slag gegaan met het uitvogelen van de preview API die we het liefst erin willen hebben zitten voor extra functonaliteit. Zo zijn er natuurlijk een aantal API die dit voor mij zouden kunnen doen, maar de betaalde varianten zoals Zappar vallen voor mij weg. Dus blijft over: WebAR met AR.js, MindAR en echoAR. Nou geziene de reviews en het gebruik van andere leek het mij de makkelijkste en snelste oplossing om voor AR.js te gaan. Hier heb ik een beginnetje in gemaakt, maar kon niet verder omdat de Unsplash API nog niet helemaal verwerkt zit in de sessies van elke gebruiker.
-
-Na de les van donderdag zijn we als team op vrijdag in call gegaan om te kijken wat we allemaal gaan doen in het weekend en/of waar we tegenaan lopen. Nou was al vrij snel duidelijk dat Mick en ik niet veel verder konden werken aangezien de sessies het niet meer deden. Dit heeft ervoor gezorgd dat ik de hele vrijdag nergens aan kon werken. Nu kwam Christian zaterdag met dat het hem na 1,5 uur nogsteeds niet lukte om de code werkende te krijgen. Toen ben ik ernaar gaan kijken en kwam ik er al snel achter dat er dubbele code instond, waardoor de server uberhaupt niet aan ging en ook zat er verkeerde routes in. Zo wilde hij namelijk de currentSort al ophalen bij de begin.ejs terwijl dat pas moest vanaf de index.ejs. Dit was wil mijn fout en had ik beter in de code moeten schrijven. Wel heb ik het nu opgelost en kan zo iedereen weer verder.
-
-Ik had mijzelf de taak aangenomen om het sorteren en filteren op mij te nemen omdat dit te maken heeft met het samen werken binnen de unsplash api en daar koppelingen in maken. Hier ben ik op mijn gemak gewoon door in coderen totdat het werkte zoals ik dat wilde. Nu ik daarmee aan de slag ben gegaan kwam ik erachter dat de Unsplash API zelf geen sorteer optie had. Wel had Unsplash Search API dit. Dit heb ik dan ook veranderd in de code en de enige twee opties qua sorteren die in deze API kunnen is relevantie en Nieuwste. Daarna ben ik doorgegaan met het filteren wat wat moeilijker was. Ik heb eerst de code van de css een beetje aangepast omdat ik anders de filter optie niet kon testen. Daarna ben ik aan de slag gegaan met het koppelen aan de API wat eigenlijk vrij makkelijk ging omdat ik gebruik heb gemaakt van zoekopdrachten i.p.v. listJS. Dit vind ik momenteel makkelijker te gebruiken met onze API en heb daarvoor dan ook bewust gekozen. Als laatste moest de searchbar nog gekoppeld worden maar dit was een simpele kwestie van de code aanspreken in mijn server.js en dit gelijkwaardig met de code in de searchbar.ejs.
-
-## Week 8
-Tijdens de eerste les ging er iets fout met het mergen met Mick. Hier heb ik bij geholpen en de conflict recht gezet. Daarna zijn we meteen bezig geweest met ee priority list. Ik wist al dat het heel weinig tijd nog is voor de deadline en dat een structuur nu even belangrijk is. Zo staat er een lijst in onze gezamenlijke wiki van grote prioriteit naar lage prioriteit. Hier zijn we vervolgens mee verder gegaan.
-
-Als eerste ben ik aan de slag gegaan met het maken van de hele afbeelding posten pagina + de backend die hier bij komt kijken. Ik heb daarom eerst de html structuur gemaakt met alle onderdelen: Het toevoegen van de afbeelding, beschrijving toevoegen, tags toe kunnen voegen, studio + adress koppelen aan de post en een submit knop. Met deze structuur ben ik alles gaan coderen in de backend. Ik dacht dat het handig was om zo te beginnen met de backend van de studio's aangezien deze met een API en een apart js bestand (studioZoeken.js) te maken heeft. Zo had ik eerst alle extra js code in de ejs bestand gestopt om vervolgens de code in een apart postToevoegen.js bestand te doen om het zo te koppelen aan de ejs. Ik heb er ook voor gekozen om de css kort te houden om dit over te dragen aan de frontend.
-
-Daarna ben ik bezig gegaan met de tags. Dit was vrij makkelijk te maken aangezien je aparte tags maakt en deze in een array door te sturen naar de collectie in de database. Hier ben ik dan ook niet lang mee bezig geweest.
-
-Het volgende grote probleem had te maken met de submit knop. Deze moet niet aangesproken worden door op enter te drukken en daarnaast moet je daarna een popup krijgen dat het is gelukt en zo weer terug komen bij de index.ejs. Nou wilde het steeds niet werken om het terugsturen te koppelen aan de submit knop dus deze heb ik gekoppeld aan de knop van de de popup. Hier ga ik later mee verder.
-
-<img src="https://github.com/user-attachments/assets/36c553a5-fee6-421f-baae-ff2d11f725bc" height="200">
-<img src="https://github.com/user-attachments/assets/85ce2341-779c-46b7-b5d2-dc7b9a78eb48" height="200">
-
-Hierop aansluitend kregen we feedback op ons werk. Dit zijn de volgende punten: Kijk of je loading:lazy kan gebruiken i.p.v. interval bij de begin background. Ook kan je op de postToevoegen extra kijken of je alsnog de routing vanaf de submit kan toevoegen aan het eind i.p.v. via de melding.
-
-De volgende dag ben ik eerst verder gegaan met onze prioriteit lijstje. Zo heb ik de routing + het maken van de artiesten zoekbalk. Ik wist de code al voor het maken van een searchbar, maar nu alleen voor de artiesten uit de mongodb. Dit was daarom ook een stuk makkelijker te implementeren.
-
-<img src="https://github.com/user-attachments/assets/11b92b19-c2cc-4855-8454-c86a5b66aed7" height="200">
-<img src="https://github.com/user-attachments/assets/0f06941e-4895-4d3c-8c0a-a230dcaf57cc" height="200">
-
-
