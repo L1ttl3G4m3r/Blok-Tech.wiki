@@ -156,3 +156,33 @@ Ik heb een animatie in de navigatie toegevoegd om te laten zien welke plek de ge
 ![Image](https://github.com/user-attachments/assets/3563aa45-1059-45b5-8021-8bc8a5f2ce75)
 ![Image](https://github.com/user-attachments/assets/541c2036-db16-4454-b447-ac1d9957ffa9)
 
+## Week 7
+
+### Profielfoto aanpassen (frontend)
+ik heb een aantal divs gebruikt voor het maken van een avatar, waar je uiteindelijk aan de onderkant van het scherm je je camera kunt doen of een plaatje moet kunnen toevoegen. Dit menu wordt opengeklapt als je op de profielfoto klikt met een after state. Dit is voor de gebruiksvriendelijkheid.
+
+**Gemaakte keuzes**
+* Geen extra aanduiding dat je op profielfoto moet klikken om te wijzigen (intuïtief genoeg voor gebruikers).
+* In javascript gebruik gemaakt van een function click
+* Gebruik gemaakt van een :after met de tekst wijzig profielfoto.
+* Kleine animatie met keyframes voor het menu
+
+![Image](https://github.com/user-attachments/assets/26723645-1374-4e5b-97d4-6a1b94ca43b0)
+
+![Image](https://github.com/user-attachments/assets/308bebda-40cc-46f5-927d-7bdc9fd9b15e)
+
+![Image](https://github.com/user-attachments/assets/fa585c85-99aa-4f7f-a383-92a5232c2b46)
+
+![Image](https://github.com/user-attachments/assets/97d2b8c4-1c90-40c5-9c39-63b0ba717e16)
+
+### Gebruikersgegevens (frontend)
+Ik heb een opzet gemaakt om de opgeslagen gegevens van de gebruiker te kunnen wijzigen. Zo heb ik met de knop "wijzig gegevens" gezorgd dat de invoervelden en de opslaan knop weer enabled zijn waardoor je de gegevens kunt wijzigen.
+
+**Gemaakte keuzes**
+* Gegevens en knop in zero state nog disabled
+* Disabled button toegevoegd
+
+![Image](https://github.com/user-attachments/assets/72e490a9-f93d-45ac-844d-dbb0d47f7b7a)
+![Image](https://github.com/user-attachments/assets/5d6465e2-7b24-4ce6-b920-c52a6e12d400)
+![Image](https://github.com/user-attachments/assets/71fe4966-7725-4f9e-b56c-46dbc83864ea)
+![Image](https://github.com/user-attachments/assets/c0e36778-82e1-4a0c-a158-0f39cc69d32b)
