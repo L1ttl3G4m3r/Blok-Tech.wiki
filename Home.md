@@ -17,10 +17,12 @@
 ## Project Voortgang
 
 ### Priority
-- [ ] Artiesten pagina + API koppelen (vergeet niet de searchbar) (Mick styling)
+- [x] Artiesten pagina + API koppelen (vergeet niet de searchbar) (Mick styling)
 - [ ] Vragenlijst werkende + carousel (na Tess gaat Kaylee koppelen)
 - [ ] detailpagina met juiste knoppen af (Tess)
 - [ ] toevoegen afbeelding + routing (styling Mick)
+- [ ] Filter functie uitgeklapt stylen (Mick)
+- [ ] Profiel voor artiest (Mick)
 - [ ] routing detailpagina, profiel bezoeker, profiel artiest, collectie artiest en collectie bezoeker (Christian)
 - [ ] Backend collectie van artiest en bezoeker (Christian)
 - [ ] profiel van gebruiker + afbeelding kunnen toevoegen (Kaylee koppelen)
