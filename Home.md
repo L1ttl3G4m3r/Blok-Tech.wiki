@@ -193,5 +193,35 @@ Tijdens het eerste feedback moment hebben wij voornamelijk veel van ons concept 
 Vragen:
 * .
 
+### **Feedback Thinking Aloud:**
+Wij wilde een evaluatie ronde doen in de klas om zo makkelijk de laatste aanpassingen te maken en daardoor onze uiteindelijke prototype te kunnen verbeteren voor de deadline. Wij gebruiken de **Thinking Aloud** methode van CMDMethodes. De volgende vragen hebben we gesteld bij deze methode:
+
+#### Vooraf Vragen:
+1. Als je bij de eerste pagina komt, waar denk je dat de website voor bedoeld is?
+2. Wat vind je van de achtergrond van het scherm?
+
+#### Globale Vragen:
+1. Waar kun je filteren en sorteren? 
+2. Waar denk je dat je een detailpagina van een plaatje kunt vinden?
+3. Waar moet je heen om plaatjes te laten zien voor jouw voorkeuren?
+4. Hoe kun je je eigen posten?
+5. Waar kun je de gebruikersgegevens van je profiel aanpassen?
+6. Is de knop hiervan duidelijk genoeg?
+7. Waar kun je je profielfoto wijzigen denk je?
+
+
+#### Vragen na de test:
+1. Wat vind je van de positie van de zoekbalk, filter en sorteren?
+2. Wat vind je van de grootte van de zoekbalk?
+3. Wil je meer visuele feedback over waar de detailpagina is?
+4. Is de plek waar  wijzigen van je profielfoto duidelijk genoeg?
+
+
+De eerste stap is orienteren van de app. Daarbij laten we de testpersoon zelf ondervinden wat er te doen is op de app. In dit stadia is het ook van belang om zoveel mogelijk errors te vinden zodat wij weten wat we nog moeten verbeteren aan de technische kant.
+
+Vervolgens vragen wij een aantal globale vragen om er zo achter te komen of onze flow duidelijk is en of mensen hun weg binnen de app kunnen vinden.
+
+Na de test hebben we de vervolg vragen om extra te kijken of de gebruiker qua design ook mee eens is of eventuele tips hiervoor heeft.
+
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
