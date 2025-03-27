@@ -223,5 +223,17 @@ Vervolgens vragen wij een aantal globale vragen om er zo achter te komen of onze
 
 Na de test hebben we de vervolg vragen om extra te kijken of de gebruiker qua design ook mee eens is of eventuele tips hiervoor heeft.
 
+### resultaten:
+**Testpersoon 1 (Team 4, Verah):**
+vooraf: Iets met tattoo's. Voor het zoeken van een tattoo artiest. Zelf kan kiezen wat voor design je wilt. Achtergrond is leuk, maar het contrast van de knoppen mag wat duidelijker of de achtergrond wat donkerder.
+
+Tijdens: Ze heeft in kunnen loggen via registreren. Sorteren en filteren is duidelijk. Als ze een detailpagina van een afbeelding wilt zien is dit ook meteen duidelijk dat je op de afbeelding kan klikken. Jouw voorkeur kan je vinden door de vragenlijst inderdaad in te vullen. De button krijgt bij haar de aandacht en de tekst die erboven staat is daarmee meer weggevallen. Zie alle is te veel van het goeie (is vaag wat het doet). Is niet duidelijk of de vragenlijst los is van de rest of juist bij elkaar hoort. Scheidt daarom ook meer de lijst met afbeelding van de vragenlijst + carousel. Toevoegen van post is duidelijk en weinig op aan te merken. Profiel knop is duidelijk en meteen goeie navigatie. De wijzig knop is duidelijk en wordt ook meteen gebruikt. Iets groter of duidelijker mag wel, maar in eerste optiek kwam ze er al achter. Onderlijning weghalen omdat dit onduidelijkheid heeft en eventueel rechtsboven aangeven zodat dit meer gebruikersvriendelijk zal worden. De knop wordt pas oranje als je dingen gaat aanpassen. Profielfoto wijzigen is duidelijk, maar de hover moet anders aangegeven worden. Maak het consistent.
+
+Achteraf: Filteroptie naast de zoekbalk en misschien de belangrijkste filteroptie bovenaan zetten. Goeie plaatsing van de filteroptie. Filter zoekbalk naast elkaar en eventueel sorteren er wel onder plaatsen. Een beetje als Pinterest er doorheen gaan vind ze leuk en spreekt haar aan.
+
+
+**Testpersoon 2 ():**
+
+
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
