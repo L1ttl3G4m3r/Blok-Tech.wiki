@@ -234,8 +234,12 @@ Tijdens: Ze heeft in kunnen loggen via registreren. Sorteren en filteren is duid
 Achteraf: Filteroptie naast de zoekbalk en misschien de belangrijkste filteroptie bovenaan zetten. Goeie plaatsing van de filteroptie. Filter zoekbalk naast elkaar en eventueel sorteren er wel onder plaatsen. Een beetje als Pinterest er doorheen gaan vind ze leuk en spreekt haar aan.
 
 
-**Testpersoon 2 ():**
+**Testpersoon 2 (team 5):**
+vooraf: De website is bedoeld voor tattoo en inkt (logo) lijkt mij daaraan denken. Mooie achtergrond, maar de knoppen zijn qua contrast niet helemaal verantwoordt. Alle fouten binnen de registreren zijn voor gekomen en hebben de gebruiker geholpen met het aanmelden.
 
+Tijdens: De filteroptie werkt naar toebehoren en is duidelijk. De vragenlijst is duidelijk en heeft meteen de aandacht van de gebruiker. De toevoeg optie is duidelijk en wordt meteen aangeklikt. Profiel wijzigen is duidelijk. De knop is daar ook makkelijk te lezen. De profielfoto wijzigen gaat ook naar toebehoren. Dit is ook hoe wij het in gedachte hadden.
+
+Achteraf: De searchbar en de filter en sorteer optie is goed met de margin gegaan, maar het omwisselen van de search en de vragenlijst is wel fijn voor de duidelijkheid. Een tip is om de searchbar fast te maken aan de bovenkant als je verder naar beneden komt. De knoppen zijn makkelijk te vinden binnen de app. Is voor haar niet storend. Een aantal tips over de hover state om afbeeldingen visueel klik baar te laten lijken met bij hover de afbeelding iets groter te maken of iets in de kleur te veranderen, maar voor mobiel vindt ze het ook moeilijk. Zoals het proiel staat ziet het er goed uit en zijn er geen extra toevoegingen.
 
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
