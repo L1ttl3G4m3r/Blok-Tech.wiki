@@ -18,6 +18,7 @@
 
 ### Priority
 - [x] Artiesten pagina + API koppelen (vergeet niet de searchbar) (Mick styling)
+- [ ] Routing artiesten login (Kaylee)
 - [ ] Vragenlijst werkende + carousel (na Tess gaat Kaylee koppelen)
 - [ ] detailpagina met juiste knoppen af (Tess)
 - [ ] toevoegen afbeelding + routing (styling Mick)
@@ -240,6 +241,25 @@ vooraf: De website is bedoeld voor tattoo en inkt (logo) lijkt mij daaraan denke
 Tijdens: De filteroptie werkt naar toebehoren en is duidelijk. De vragenlijst is duidelijk en heeft meteen de aandacht van de gebruiker. De toevoeg optie is duidelijk en wordt meteen aangeklikt. Profiel wijzigen is duidelijk. De knop is daar ook makkelijk te lezen. De profielfoto wijzigen gaat ook naar toebehoren. Dit is ook hoe wij het in gedachte hadden.
 
 Achteraf: De searchbar en de filter en sorteer optie is goed met de margin gegaan, maar het omwisselen van de search en de vragenlijst is wel fijn voor de duidelijkheid. Een tip is om de searchbar fast te maken aan de bovenkant als je verder naar beneden komt. De knoppen zijn makkelijk te vinden binnen de app. Is voor haar niet storend. Een aantal tips over de hover state om afbeeldingen visueel klik baar te laten lijken met bij hover de afbeelding iets groter te maken of iets in de kleur te veranderen, maar voor mobiel vindt ze het ook moeilijk. Zoals het proiel staat ziet het er goed uit en zijn er geen extra toevoegingen.
+
+## Algemene resultaten om aan te passen:
+Website uitstraling:
+1. Verbeter het contrast van de knoppen of maak de achtergrond donkerder.
+
+Sorteren, filteren en vragenlijst:
+1. Maak duidelijk dat de vragenlijst geen onderdeel is van de rest en scheid deze visueel van andere elementen zoals afbeeldingen en carousels.
+2. Plaats de belangrijkste filteropties bovenaan en maak ze zichtbaar naast de zoekbalk.
+
+Navigatie en knoppen:
+1. Vergroot of maak belangrijke knoppen zoals "Wijzig" duidelijker.
+2. Verwijder onderlijning bij knoppen om verwarring te voorkomen.
+3. Geef hover states een consistente uitstraling, bijvoorbeeld door kleurveranderingen of vergroting bij afbeeldingen.
+
+Post toevoegen:
+1. Zorg dat deze functie intuïtief blijft, zoals aangegeven door beide testpersonen.
+
+Filter- en zoekfunctionaliteit:
+1. Maak de zoekbalk sticky (vast aan de bovenkant) wanneer gebruikers naar beneden scrollen.
 
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
