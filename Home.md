@@ -23,7 +23,7 @@
 - [ ] detailpagina met juiste knoppen af (Tess)
 - [ ] toevoegen afbeelding + routing (styling Mick)
 - [ ] Filter functie uitgeklapt stylen (Mick)
-- [ ] Profiel voor artiest (Mick)
+- [ ] Profiel voor artiest frontend (Mick)
 - [ ] routing detailpagina, profiel bezoeker, profiel artiest, collectie artiest en collectie bezoeker (Christian)
 - [ ] Backend collectie van artiest en bezoeker (Christian)
 - [ ] profiel van gebruiker + afbeelding kunnen toevoegen (Kaylee koppelen)
