@@ -17,8 +17,8 @@
 ## Project Voortgang
 
 ### Priority
-- [x] Artiesten pagina + API koppelen (vergeet niet de searchbar) (Mick styling)
-- [ ] Routing artiesten login (Kaylee)
+- [x] Artiesten pagina + API koppelen (Mick styling)
+- [x] Routing artiesten login (moet nog ejs bestanden worden aangemaakt voor specifiek artiesten)
 - [ ] Vragenlijst werkende + carousel (na Tess gaat Kaylee koppelen)
 - [ ] detailpagina met juiste knoppen af (Tess)
 - [ ] toevoegen afbeelding + routing (styling Mick)
