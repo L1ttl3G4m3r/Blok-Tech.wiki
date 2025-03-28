@@ -168,7 +168,6 @@ ik heb een aantal divs gebruikt voor het maken van een avatar, waar je uiteindel
 * Kleine animatie met keyframes voor het menu
 
 ![Image](https://github.com/user-attachments/assets/26723645-1374-4e5b-97d4-6a1b94ca43b0)
-
 ![Image](https://github.com/user-attachments/assets/308bebda-40cc-46f5-927d-7bdc9fd9b15e)
 
 ![Image](https://github.com/user-attachments/assets/fa585c85-99aa-4f7f-a383-92a5232c2b46)
@@ -182,7 +181,21 @@ Ik heb een opzet gemaakt om de opgeslagen gegevens van de gebruiker te kunnen wi
 * Gegevens en knop in zero state nog disabled
 * Disabled button toegevoegd
 
-![Image](https://github.com/user-attachments/assets/72e490a9-f93d-45ac-844d-dbb0d47f7b7a)
 ![Image](https://github.com/user-attachments/assets/5d6465e2-7b24-4ce6-b920-c52a6e12d400)
+![Image](https://github.com/user-attachments/assets/72e490a9-f93d-45ac-844d-dbb0d47f7b7a)
 ![Image](https://github.com/user-attachments/assets/71fe4966-7725-4f9e-b56c-46dbc83864ea)
 ![Image](https://github.com/user-attachments/assets/c0e36778-82e1-4a0c-a158-0f39cc69d32b)
+
+### Styling website en UX (op mobiel formaat)
+Ik ben bezig geweest met de opmaak van de postpage door het gebruik van flexbox en gebruik van font-weight. Ik heb ook op mobiel gekeken hoe dingen eruit zien en kwam erachter dat de labels bij de input best wel dik zijn in vergelijking met de tekstvelden. Dit heb ik aangepast. Ik kwam erachter wanneer je op mobiel op een tekstveld klikt hij heel irritant gaat inzoomen. Dit heb ik gefixt met 1 regel code in de head.
+
+**Gemaakte keuzes**
+* Flexbox gebruikt voor postform
+* Font-weight aangepast bij tekstvelden
+* Zoomfunctie uitstaan 
+
+![Image](https://github.com/user-attachments/assets/e390520b-8f0d-43a3-994f-fe4b59cfcbdb)
+
+![Image](https://github.com/user-attachments/assets/ceba7fa8-6c50-465f-9ded-73b0ca025ff3)
+![Image](https://github.com/user-attachments/assets/8acb67f1-5862-4d27-b282-1fe1b341c4f3)
+
