@@ -19,7 +19,7 @@
 ### Priority
 - [x] Artiesten pagina + API koppelen (Mick styling)
 - [x] Routing artiesten login (moet nog ejs bestanden worden aangemaakt voor specifiek artiesten)
-- [ ] Vragenlijst werkende + carousel (na Tess gaat Kaylee koppelen)
+- [ ] Vragenlijst werkende + carousel (Tess styling)
 - [ ] detailpagina met juiste knoppen af (Tess)
 - [ ] toevoegen afbeelding + routing (styling Mick)
 - [ ] Filter functie uitgeklapt stylen (Mick)
