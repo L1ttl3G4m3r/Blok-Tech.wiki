@@ -373,9 +373,14 @@ Toen dit volledig werkte, ben ik verder gegaan met het implementeren van zelfgem
 
 Eerst hadden we ook de optie om in de vragenlijst aan te geven waar je woont voor eventuele extra voorkeuren, maar dit heb ik eruit gehaald om tijd vrij te maken voor belangrijkere functionaliteiten.
 
+<!--De volgende code is niet gecheckt.-->
+Daarna was mijn taak om verder te gaan aan de profielfoto werkende krijgen en toen kwam ik er meteen achter dat de hele navigatie het niet deed. Er was enkele code uit de server.js dus deze heb ik van voorgaande versies terug gehaal zodat alles het weer deed. Daarna dus echt aan de slag gegaan met het koppelen van de foto op kunnen halen uit de database. Ik heb dus een aparte map aangemaakt lokaal waar alle foto's in komen te staan en deze worden aangesproken door mongodb en zo worden ze weergegeven in de browser. Ik heb dus ook express de foto aan de user gekoppeld zodat het bij volgende logins weer te zien is. Elke keer als je deze afbeelding wijzigt wordt de vorige afbeelding overschreven.
+
+<img src="https://github.com/user-attachments/assets/f66acbf9-7646-4828-9a9c-06e401e7a0f6" height="200">
+<img src="https://github.com/user-attachments/assets/36181a9b-a631-44dc-999d-f2bc6af068ad" height="200">
+
 
 ## Week 9
-<!--De volgende code is niet gecheckt.-->
 
 
 
