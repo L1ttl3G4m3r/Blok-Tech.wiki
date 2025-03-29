@@ -342,5 +342,40 @@ Deze wijzigingen en afspraken zijn vastgelegd in de gezamenlijke wiki.
     <img src="https://github.com/user-attachments/assets/11b92b19-c2cc-4855-8454-c86a5b66aed7" height="200">
     <img src="https://github.com/user-attachments/assets/0f06941e-4895-4d3c-8c0a-a230dcaf57cc" height="200">
 
+Na de les ben ik vrijdag meteen aan de slag gegaan met de vragenlijst en het koppelen van de carousel op het juiste moment. In de ochtend kwam ik erachter dat mijn hele code in de `Dev` branch niet goed stond door een foutieve commit. Hierdoor was onze hele `Dev` branch verstoord. Ik heb uiteindelijk een oude commit van Mick teruggepakt, deze in een nieuwe branch gezet en de `Dev` branch overschreven.
 
+<img src="https://github.com/user-attachments/assets/90b7432b-c7b7-4e39-a99c-234802935781" height="200">
+
+Hier ben ik helaas de hele ochtend en middag mee bezig geweest. Na het eten ben ik verder gegaan met de vragenlijst. Ik heb begonnen met het aanmaken van de route om van `index.ejs` naar `questionnaire.ejs` te navigeren en weer terug.
+
+<img src="https://github.com/user-attachments/assets/3465052d-6af3-443c-ae3f-5f39023b9e40" height="200">
+<img src="https://github.com/user-attachments/assets/29b5b261-9e48-4f3a-a404-3c4ca60b6be1" height="200">
+
+Vervolgens heb ik gekeken hoe ik ervoor kan zorgen dat je na het invullen van de vragenlijst niet opnieuw dezelfde vragenlijst krijgt, maar in plaats daarvan de carousel. Dit bleek een uitdaging te zijn omdat de sessies niet goed waren ingesteld. In onze database stonden drie databases met collecties, maar de sessies werden steeds aangemaakt in de testdatabase in plaats van in de `Project-tech` database. Dit probleem heb ik eerst opgelost om vervolgens de sessies correct aan te spreken en de informatie van de vragenlijst aan de gebruiker te koppelen.
+
+<img src="https://github.com/user-attachments/assets/a1571f68-b316-422f-9a45-d1bce9c5ddfb" height="200">
+<img src="https://github.com/user-attachments/assets/3422b870-6e44-4dce-be66-ad8f52ae6c52" height="200">
+
+Na het koppelen moest ik een validator toevoegen om te controleren of de informatie bij de gebruiker stond of niet, zodat ik kon bepalen of de knop voor de vragenlijst of juist die voor de carousel getoond moest worden.
+
+<img src="https://github.com/user-attachments/assets/c9c0e979-a328-4da8-971b-e2d4875f52e1" height="200">
+
+De frontend zag er nog niet goed uit, maar ik ben verder gegaan met het werkend krijgen van de kopjes in de carousel. Het belangrijkste was om ook een titel toe te voegen die gebruikt kan worden voor de categorie op de detailpagina. Daarnaast moest er een apart kopje worden aangesproken via de database in plaats van via Unsplash API, maar daar kom ik later op terug. Ik heb een `carouselDetail.ejs` aangemaakt om naar deze pagina te verwijzen wanneer je op een kopje klikt. Deze koppeling heb ik toegevoegd in `server.js`.
+
+<img src="https://github.com/user-attachments/assets/a2a1083b-899b-4629-8c5e-63b983573831" height="200">
+<img src="https://github.com/user-attachments/assets/965669b2-f72e-4ae1-abf2-f562603ba747" height="200">
+<img src="https://github.com/user-attachments/assets/33289256-e5db-401c-be50-b5b7bf23640a" height="200">
+
+Toen dit volledig werkte, ben ik verder gegaan met het implementeren van zelfgemaakte posts die uit de database komen en dus anders aangesproken moeten worden.
+
+<img src="https://github.com/user-attachments/assets/ef15e9f8-d1d9-4b9d-9824-c135c2d935f1" height="200">
+<img src="https://github.com/user-attachments/assets/b16c03c8-b11f-4595-b97e-5c42094e7b57" height="200">
+
+Eerst hadden we ook de optie om in de vragenlijst aan te geven waar je woont voor eventuele extra voorkeuren, maar dit heb ik eruit gehaald om tijd vrij te maken voor belangrijkere functionaliteiten.
+
+
+## Week 9
 <!--De volgende code is niet gecheckt.-->
+
+
+
