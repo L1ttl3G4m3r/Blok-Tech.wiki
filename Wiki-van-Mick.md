@@ -159,7 +159,7 @@ Ik heb een animatie in de navigatie toegevoegd om te laten zien welke plek de ge
 ## Week 7
 
 ### Profielfoto aanpassen (frontend)
-ik heb een aantal divs gebruikt voor het maken van een avatar, waar je uiteindelijk aan de onderkant van het scherm je je camera kunt doen of een plaatje moet kunnen toevoegen. Dit menu wordt opengeklapt als je op de profielfoto klikt met een after state. Dit is voor de gebruiksvriendelijkheid.
+Ik heb een aantal divs gebruikt voor het maken van een avatar, waar je uiteindelijk aan de onderkant van het scherm je je camera kunt doen of een plaatje moet kunnen toevoegen. Dit menu wordt opengeklapt als je op de profielfoto klikt met een after state. Dit is voor de gebruiksvriendelijkheid.
 
 **Gemaakte keuzes**
 * Geen extra aanduiding dat je op profielfoto moet klikken om te wijzigen (intuïtief genoeg voor gebruikers).
@@ -199,3 +199,18 @@ Ik ben bezig geweest met de opmaak van de postpage door het gebruik van flexbox 
 ![Image](https://github.com/user-attachments/assets/ceba7fa8-6c50-465f-9ded-73b0ca025ff3)
 ![Image](https://github.com/user-attachments/assets/8acb67f1-5862-4d27-b282-1fe1b341c4f3)
 
+### Feedback verwerken usertest
+Uit de usertests kwam vooral naar voren dat de logica van de indexpagina niet helemaal klopte. De zoekbalk, filter en -sorteerfunctie stonden verkeerd gepositioneerd. De vragenlijst carousel met voorkeuren heb ik uiteindelijk naar boven geschoven om de rest wat bij elkaar hoorde onder elkaar te hebben. Ook vond 1 van de gebruikers dat we de filter -en zoekbalkfunctie naast elkaar moesten zetten. 
+
+Andere feedback was dat de secundaire knoppen in het beginscherm niet goed leesbaar waren dus heb ik ze een fill meegegeven om de tekst beter zichtbaar te hebben, om consistentie te houden heb ik dat ook bij de rest van de secundaire buttons gedaan. Ten slotte was de wijzig gegevens knop iets te klein en leek meer op een link dan een knop. Dit heb ik op een knop laten lijken
+
+**Verwerkte feedback**
+* Hiërarchisch volgorde van foto's en filter, zoekbalk etc.
+* Knoppen beter leesbaar gemaakt
+* Consistentie secundaire knoppen
+* Knop meer op knop laten lijken ipv links
+
+![Image](https://github.com/user-attachments/assets/a80767b5-601d-4896-a5f3-8d42cb77a6c1)
+![Image](https://github.com/user-attachments/assets/5d7166bf-0a58-4caa-9906-4aea4883d70f)
+
+![Image](https://github.com/user-attachments/assets/88c4c8d8-b0ce-4528-bd20-d009d79d7ae2)
