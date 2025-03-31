@@ -17,15 +17,12 @@
 ## Project Voortgang
 
 ### Priority
-- [x] Routing artiesten login (moet nog ejs bestanden worden aangemaakt voor specifiek artiesten)
 - [ ] Vragenlijst werkende + carousel (Tess styling)
 - [ ] detailpagina met juiste knoppen af (Tess)
-- [ ] toevoegen afbeelding + routing (styling Mick)
 - [ ] Filter functie uitgeklapt stylen (Mick)
-- [ ] Profiel voor artiest frontend (Mick)
+- [ ] Profiel voor artiest frontend (margin onder button want anders zie je het niet, Mick)
 - [ ] routing detailpagina, profiel bezoeker, profiel artiest, collectie artiest en collectie bezoeker (Christian)
-- [ ] Backend collectie van artiest en bezoeker (Christian)
-- [ ] collectie + like toevoegen
+- [ ] Backend collectie van artiest en bezoeker + like toevoegen (Christian)
 - [ ] AR API
 
 
