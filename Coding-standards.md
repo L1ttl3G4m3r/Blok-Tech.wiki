@@ -1,29 +1,29 @@
 # Coding standaarden
 
 ## Inhoudsopgave
-- [[Algemeen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#algemeen)]
-  - [[Code taal](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#code-taal)]
-  - [[Rollenverdeling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#rollenverdeling)]
-  - [[Pull requests](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#pull-requests)]
-  - [[Taakverdeling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#taakverdeling)]
-  - [[Ziekte](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#ziekte)]
-  - [[Code fixen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#code-fixen)]
-- [[Frontend](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#frontend)]
-  - [[Bestandsstructuur](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#bestandsstructuur)]
-  - [[Afbeeldingen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#afbeeldingen)]
-  - [[CSS structuur](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#css-structuur)]
-  - [[Semantiek](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#semantiek)]
-  - [[Stylesheets](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#stylesheets)]
-  - [[Consistentie](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#consistentie)]
-  - [[EJS en CSS](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#ejs-en-css)]
-  - [[JavaScript separatie](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#javascript-separatie)]
-- [[Backend](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#backend)](#backend)
-  - [[Server.js logica](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#serverjs-logica)]
-  - [[Commentaar](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#commentaar)]
-  - [[Versiebeheer](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#versiebeheer)]
-  - [[Constanten](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#constanten)]
-  - [[Routing](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#routing)]
-  - [[Error handling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#error-handling)]
+- [Algemeen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#algemeen)
+  - [Code taal](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#code-taal)
+  - [Rollenverdeling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#rollenverdeling)
+  - [Pull requests](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#pull-requests)
+  - [Taakverdeling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#taakverdeling)
+  - [Ziekte](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#ziekte)
+  - [Code fixen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#code-fixen)
+- [Frontend](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#frontend)
+  - [Bestandsstructuur](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#bestandsstructuur)
+  - [Afbeeldingen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#afbeeldingen)
+  - [CSS structuur](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#css-structuur)
+  - [Semantiek](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#semantiek)
+  - [Stylesheets](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#stylesheets)
+  - [Consistentie](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#consistentie)
+  - [EJS en CSS](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#ejs-en-css)
+  - [JavaScript separatie](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#javascript-separatie)
+- [Backend](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#backend)
+  - [Server.js logica](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#serverjs-logica)
+  - [Commentaar](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#commentaar)
+  - [Versiebeheer](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#versiebeheer)
+  - [Constanten](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#constanten)
+  - [Routing](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#routing)
+  - [Error handling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#error-handling)
 
 ## Algemeen
 
