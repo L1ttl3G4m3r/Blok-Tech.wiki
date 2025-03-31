@@ -17,7 +17,6 @@
 ## Project Voortgang
 
 ### Priority
-- [x] Artiesten pagina + API koppelen (Mick styling)
 - [x] Routing artiesten login (moet nog ejs bestanden worden aangemaakt voor specifiek artiesten)
 - [ ] Vragenlijst werkende + carousel (Tess styling)
 - [ ] detailpagina met juiste knoppen af (Tess)
@@ -26,7 +25,6 @@
 - [ ] Profiel voor artiest frontend (Mick)
 - [ ] routing detailpagina, profiel bezoeker, profiel artiest, collectie artiest en collectie bezoeker (Christian)
 - [ ] Backend collectie van artiest en bezoeker (Christian)
-- [ ] profiel van gebruiker + afbeelding kunnen toevoegen (Kaylee koppelen)
 - [ ] collectie + like toevoegen
 - [ ] AR API
 
