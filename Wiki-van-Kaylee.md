@@ -381,6 +381,6 @@ Daarna was mijn taak om verder te gaan aan de profielfoto werkende krijgen en to
 
 
 ## Week 9
-
+In de les was het eerste wat ik ging doen meteen de index.ejs weer werkende maken aangezien de filter optie niet meer werkte door de aanpassingen van de frontender. Gelukkig was dit makkelijk aan te passen door een aantal functies extra te benoemen en de /search route in de /index route te zetten zodat ook de carousel tijdens het zoeken nogsteeds werkt.
 
 
