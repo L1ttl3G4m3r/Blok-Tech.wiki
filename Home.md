@@ -17,13 +17,13 @@
 ## Project Voortgang
 
 ### Priority
-- [ ] Vragenlijst werkende + carousel (Tess styling)
-- [ ] detailpagina met juiste knoppen af (Tess)
+- [ ] detailpagina met juiste knoppen (Tess)
 - [ ] Filter functie uitgeklapt stylen (Mick)
-- [ ] Profiel voor artiest frontend (margin onder button want anders zie je het niet, Mick)
+- [ ] Profiel voor artiest frontend (margin onder button want anders zie je het niet) (Mick)
+- [ ] Styling carousel index (vergeet styling binnen carousel niet) (Mick)
 - [ ] routing detailpagina, profiel bezoeker, profiel artiest, collectie artiest en collectie bezoeker (Christian)
 - [ ] Backend collectie van artiest en bezoeker + like toevoegen (Christian)
-- [ ] AR API
+- [ ] api toevoegen aan database posts (Kaylee)
 
 
 
