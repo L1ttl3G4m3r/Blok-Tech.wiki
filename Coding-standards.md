@@ -1,5 +1,3 @@
-# Coding standaarden
-
 ## Inhoudsopgave
 - [Algemeen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#algemeen)
   - [Code taal](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#code-taal)
