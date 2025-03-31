@@ -390,8 +390,6 @@ Daarna kon ik de api toevoegen aan de detailpagina's. We hebben een detailpagina
 <img src="https://github.com/user-attachments/assets/3b625806-d444-422c-9083-1db7d6823bc8" height="200">
 <img src="https://github.com/user-attachments/assets/098d86cc-e1db-41de-baf9-9bfb8415e1c7" height="200">
 
-![image](https://github.com/user-attachments/assets/ce3a23c3-f702-4ed5-bd5e-9ec72d755806)
-![image](https://github.com/user-attachments/assets/5ab6c948-1f92-45ff-bdb3-cd74f2f56f21)
 <img src="https://github.com/user-attachments/assets/ce3a23c3-f702-4ed5-bd5e-9ec72d755806" height="200">
 <img src="https://github.com/user-attachments/assets/5ab6c948-1f92-45ff-bdb3-cd74f2f56f21" height="200">
 
