@@ -384,3 +384,15 @@ Daarna was mijn taak om verder te gaan aan de profielfoto werkende krijgen en to
 In de les was het eerste wat ik ging doen meteen de index.ejs weer werkende maken aangezien de filter optie niet meer werkte door de aanpassingen van de frontender. Gelukkig was dit makkelijk aan te passen door een aantal functies extra te benoemen en de /search route in de /index route te zetten zodat ook de carousel tijdens het zoeken nogsteeds werkt.
 
 Omdat ik even op Tess moest wachten voor het koppelen van de detailpagina aan de unsplash api ben ik even bezig gegaan aan het verbeteren van de coding standards. Deze was veel te uitgebreid een veel dingen die erin stonden waren niet van toepassing op ons omdat we keken naar hoe anderen dit hadden gedaan. Nu heb ik het aangepast naar wat voor ons relevant is en wat wij nou voor afspraken onderling ook hadden gemaakt.
+
+Daarna kon ik de api toevoegen aan de detailpagina's. We hebben een detailpagina voor het weergeven van de foto en een micro detail pagina voor extra informatie over de afbeelding. Dit heb ik eerst proberen te maken voor alle posts die gelinkt staan aan de database. Zo heb ik eigenlijk op dezelfde manier als bij de post.ejs dit ook aangepakt per onderdeel. En aan het einde heb je code die wel werkt voor de unsplash api, maar niet voor de zelfgemaakte posts.
+
+<img src="https://github.com/user-attachments/assets/3b625806-d444-422c-9083-1db7d6823bc8" height="200">
+<img src="https://github.com/user-attachments/assets/098d86cc-e1db-41de-baf9-9bfb8415e1c7" height="200">
+
+![image](https://github.com/user-attachments/assets/ce3a23c3-f702-4ed5-bd5e-9ec72d755806)
+![image](https://github.com/user-attachments/assets/5ab6c948-1f92-45ff-bdb3-cd74f2f56f21)
+<img src="https://github.com/user-attachments/assets/ce3a23c3-f702-4ed5-bd5e-9ec72d755806" height="200">
+<img src="https://github.com/user-attachments/assets/5ab6c948-1f92-45ff-bdb3-cd74f2f56f21" height="200">
+
+De volgende dag ben ik verder gegaan aan de detailpagina's voor de posts uit de database, aangezien daar meer in staat.
