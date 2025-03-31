@@ -155,9 +155,6 @@ In plaats van tekstuele vragen, kan de gebruiker kiezen uit plaatjes of concepte
 Op basis van het onderzoek en goedkeuring van de testpersonen is het onderstaande nieuwe vragenlijst goedgekeurd!
 <img width="908" alt="Schermafbeelding 2025-03-10 om 15 11 04" src="https://github.com/user-attachments/assets/2e8b4882-0bca-45d7-ad2c-146972910d47" />
 
-## Detail-informatie scherm
-...
-
 ## Vragenlijst scherm
 ### Stap 1. HTML maken 
 Ik wil niet per vraag een .ejs bestand maken maar in één bestand onderverdeeld in sections. Zie afbeeldingen hieronder hoe ik dat heb opgedeeld.
@@ -243,7 +240,7 @@ Ik snap nog niet helemaal hoe de code werkt.
 * Goed ontwerpproces dat ik de feedback meeneem van week 4 en daarop verder ben gegaan. 
 
 ## Week 6 
-..
+In week 6 ben ik aan de slag geweest met de vragenlijst, detail-informatie scherm en de micro informatie scherm. 
 
 ## Vragenlijst 
 Ik wou nog een eigen poging wagen om Javascript code te schrijven voor het laten werken van de vragen en kwam op dit:
@@ -257,15 +254,57 @@ Maar wederom werkte het helaas niet. Ik vroeg aan Perplexity waar de fouten zate
 4. Er is geen logica voor het teruggaan naar vorige vragen.
 
 Toen bedacht ik me dat dit ook met een carrousel kan, dus ben ik die les opdracht gaan maken en deze code naar mijn form toegepast. Het werkte, totdat ik de CSS grid aan de images ging toevoegen. Ik heb aan Perplexity gevraagd waar het aan kan liggen, maar het gaf mij niet een goede oplossing dus heb ik het aan ChatGPT gevraagd en het lag hieraan: "Je hebt een fout in je loop-instelling: je hebt 'true' als string gebruikt in plaats van de booleaanse waarde true. Dat kan ervoor zorgen dat de next-knop niet correct blijft werken. Daarnaast gebruik je cssMode: true, wat soms kan conflicteren met de navigatieknoppen. Probeer dit op false te zetten." Ik had het gecorrigeerd en het werkte.
-Als laatst had ik nog geprobeerd om de CSS naar onze stijl aan te passen, alleen is de navigatie nog niet helemaal gelukt. 
+Vervolgens had ik nog geprobeerd om de CSS naar onze stijl aan te passen, alleen is de navigatie nog niet helemaal gelukt. 
 
 <img width="1440" alt="Schermafbeelding 2025-03-24 om 12 22 39" src="https://github.com/user-attachments/assets/e4a4af04-13fa-4709-9fcd-e2ebb0463c57" />
 <img width="1440" alt="Schermafbeelding 2025-03-24 om 12 22 47" src="https://github.com/user-attachments/assets/b16acfcb-bcc4-45b1-9a51-d3578bc974d1" />
 <img width="1440" alt="Schermafbeelding 2025-03-24 om 12 22 55" src="https://github.com/user-attachments/assets/707b108e-0993-4753-aa6b-9bb3b95bf273" />
 
+Als laatst kwam ik erachter dat ik niet required kan gebruiken om de eerste vraag verplicht te maken, omdat de gebruiker niet alle opties hoeft aan te klikken - eentje van de eerste vraag is genoeg. 
 
+<img width="758" alt="Schermafbeelding 2025-03-31 om 10 19 32" src="https://github.com/user-attachments/assets/205e7614-825c-4a36-b2f8-7eaeba7aa872" />
+
+De functie checkQuestion1 maakt eerst een array van de checkboxes in vraag 1 en daarnaast verteld het of de submitButton disabled of abled moet zijn. In de forEach wordt er gecontroleerd of er een verandering is plaats gevonden met de checkboxes, zo ja dan wordt de functie checkQuestion1 opnieuw uitgevoerd.
 
 ## Detail-informatie scherm
+<img width="410" alt="Schermafbeelding 2025-03-31 om 10 37 18" src="https://github.com/user-attachments/assets/b498ba29-61e7-4799-b874-41f702cb3e1c" />
+
+Ik ben eerst HTML en CSS gaan schrijven voor het detail-informatie scherm. Daarna ben ik aan de slag geweest met buttons, maar dat is nog niet gelukt. 
+
+Ik wil dit:
+
+<img width="249" alt="Schermafbeelding 2025-03-31 om 10 29 30" src="https://github.com/user-attachments/assets/e9a463ab-dac1-4d32-a3da-ac8962000538" />
+
+Ik wil dat de source van de image veranderd naar de gevulde versie van het opslaan icoon. Daarvoor heb ik deze code geschreven:
+
+<img width="490" alt="Schermafbeelding 2025-03-31 om 10 33 44" src="https://github.com/user-attachments/assets/d0b7e443-8027-46d0-986d-ac6661408360" />
+<img width="361" alt="Schermafbeelding 2025-03-31 om 10 34 09" src="https://github.com/user-attachments/assets/13bd3a15-cf2c-4db4-b8b0-025854c7abb4" />
+
+Ik heb een functie aangemaakt dat de source van de img tag zou veranderen naar de andere image. Maar het werkt dus niet. 
+
+<img width="280" alt="Schermafbeelding 2025-03-31 om 10 30 37" src="https://github.com/user-attachments/assets/c69f0c97-81d5-456f-bc27-f63824a8151f" />
+<img width="249" alt="Schermafbeelding 2025-03-31 om 10 29 15" src="https://github.com/user-attachments/assets/38da1833-766a-4126-81fa-5fc549d49ec6" />
+
+Bij deze schermen wil ik hetzelfde effect, namelijk dat ze vanuit onderaan het scherm naar boven komen als er op de knoppen gedrukt worden. Daarvoor heb ik deze code geschreven:
+
+<img width="488" alt="Schermafbeelding 2025-03-31 om 10 39 26" src="https://github.com/user-attachments/assets/becf9dfd-3a2c-4796-8d10-5132e0482b11" />
+
+<img width="536" alt="Schermafbeelding 2025-03-31 om 10 39 02" src="https://github.com/user-attachments/assets/44a3bd89-319f-4f3e-aa2a-c5f9111e28f2" />
+
+<img width="532" alt="Schermafbeelding 2025-03-31 om 10 43 41" src="https://github.com/user-attachments/assets/73bfab0e-ffd1-4c85-a245-f77ca2d444ab" />
+
+<img width="805" alt="Schermafbeelding 2025-03-31 om 10 50 57" src="https://github.com/user-attachments/assets/7bfabea0-f14f-4ef7-b920-32952cb4cad6" />
+
+<img width="335" alt="Schermafbeelding 2025-03-31 om 10 48 17" src="https://github.com/user-attachments/assets/e6b4dd44-27b0-41eb-8c88-a9c1ff3dda93" />
+
+<img width="487" alt="Schermafbeelding 2025-03-31 om 10 40 53" src="https://github.com/user-attachments/assets/b3d0ca28-d574-4f61-815d-02b5d25bb829" />
+
+In de CSS zeg ik dat ze onderaan in het scherm staan uit het beeld - transform: translateY(100%);. In Javascript code heb ik gezegd dat als er op de openingsknoppen worden geklikt dat dan .toonMenu en .toonPreview uitgevoerd moeten worden, dus dat deze regel transform: translateY(0); uitgevoerd wordt. Deze regel zegt dat de Y-as op 0 moet staan dus te zien wordt op het scherm. Maar helaas werkt de code niet. 
+
+## Micro-informatie scherm
+<img width="398" alt="Schermafbeelding 2025-03-31 om 11 07 32" src="https://github.com/user-attachments/assets/88863115-54d6-477c-9296-a70eaaaf6194" />
+
 ..
+
 
 
