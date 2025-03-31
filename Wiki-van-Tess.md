@@ -243,6 +243,8 @@ Ik snap nog niet helemaal hoe de code werkt.
 In week 6 ben ik aan de slag geweest met de vragenlijst, detail-informatie scherm en de micro informatie scherm. 
 
 ## Vragenlijst 
+<img width="395" alt="Schermafbeelding 2025-03-31 om 11 17 36" src="https://github.com/user-attachments/assets/c5ae8bcb-a0cc-40b8-b9f7-8ff99dab3b54" />
+
 Ik wou nog een eigen poging wagen om Javascript code te schrijven voor het laten werken van de vragen en kwam op dit:
 
 <img width="465" alt="Schermafbeelding 2025-03-18 om 15 43 05" src="https://github.com/user-attachments/assets/e7ec4d77-0417-473a-981b-09dd26e4112d" />
