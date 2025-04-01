@@ -141,7 +141,7 @@ Ik ben vervolgens gaan kijken op mijn eigen mobiel en zag dat er inderdaad voor 
 Verder kwam ik erachter dat bij het aantikken van een formulier de pagina volledig inzoomt, elke keer dat je op een invoerveld klikt. Dit heb ik gefixt door code toe te voegen aan de head. Ook heb ik de navigatie items iets naar boven gesschoven zodat je er geen hinder is van de applebar onderaan het scherm.
 
 ![Image](https://github.com/user-attachments/assets/5d4f143b-c080-41b6-a564-384970c20089)
-![Image](https://github.com/user-attachments/assets/d48632b9-fb9f-4e18-8cab-3bc1b3162937)
+![Image](https://github.com/user-attachments/assets/ee039baf-3327-4dd2-8ab8-8eae63272834)
 
 ### Artiestenlijst
 Ik heb voor het maken van een lijst met artiesten een ul en li gebruikt, dit is semantisch de beste keuze omdat het letterlijk een lijst met gebruikers is. Artiesten kunnen ook een foto toevoegen, er wordt dus de naam en een foto van de tattoo artiest gegeven.
