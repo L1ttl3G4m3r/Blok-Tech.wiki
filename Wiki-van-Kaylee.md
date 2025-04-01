@@ -393,4 +393,13 @@ Daarna kon ik de api toevoegen aan de detailpagina's. We hebben een detailpagina
 <img src="https://github.com/user-attachments/assets/ce3a23c3-f702-4ed5-bd5e-9ec72d755806" height="200">
 <img src="https://github.com/user-attachments/assets/5ab6c948-1f92-45ff-bdb3-cd74f2f56f21" height="200">
 
-De volgende dag ben ik verder gegaan aan de detailpagina's voor de posts uit de database, aangezien daar meer in staat.
+De volgende dag ben ik verder gegaan aan de detailpagina's voor de posts uit de database, aangezien daar meer in staat. Eerst hadden anderen mijn code gesloopt waardoor ik een half uur langer bezig ben geweest met alle code correct maken, waardoor ik weer verder kon. Dit zat hem in dat iemand uit ons team heeft bedacht om de script.js op te splitsen en de oude script.js te verwijderen waardoor mijn code niet meer werkte.
+
+Daarna ben ik wel aan de slag gegaan met voornamelijk de carousel werkende maken. Dit was nog vrij lastig omdat de gewone posts uit de unsplash api anders in elkaar steken dan de carousel item waar de posts in staan die mensen zelf toe kunnen voegen. Na veel wijzigingen in plannen zoals ga ik de code steeds apart aanspreken naar de database of stuur ik code mee per pagina ben ik erachter gekomen dat het meesturen met de pagina (url) het beste zou zijn aangezien je dan bij het aanklikken van de afbeelding meteen alle informatie ter beschikking hebt per pagina. Echter kreeg ik het niet voor elkaar om de afbeelding op dezelfde manier toe te spreken omdat dit in gevecht zat met de afbeeldingen die opgehaald worden via de unsplash api dus heb ik ervoor gekozen om de afbeeldingen apart van de informatie mee te geven. Zo blijft het systeem van de afbeeldingen hetzelfde en zal er alleen extra code bijkomen voor het verwerken van de informatie. Hierbij is het ook belangrijk om de juiste error handling toe te voegen, anders wil de pagina ook niet laden als je een unsplash afbeelding in wilt laden.
+
+![image](https://github.com/user-attachments/assets/ef4d35b8-9389-49fa-8811-978fa67a5575)
+![image](https://github.com/user-attachments/assets/e08846e1-e12e-4aeb-83f0-1b93fea6dafc)
+![image](https://github.com/user-attachments/assets/4dbd685a-076f-48f2-899d-1bca68ab5e3d)
+![image](https://github.com/user-attachments/assets/8270c689-669a-46db-875f-c10539616ff1)
+
+
