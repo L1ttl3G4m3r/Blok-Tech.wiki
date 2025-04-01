@@ -133,6 +133,16 @@ Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Di
 ![Image](https://github.com/user-attachments/assets/dbf24595-b6aa-49e6-a8b5-66c6564d22f6)
 ![Image](https://github.com/user-attachments/assets/e6ab518d-8d90-40f0-9a06-8e89423f1e20)
 
+### Feedback op teamrol
+Ik had feedback gevraagd aan de groep op het gebied van de lay-out van de website. Ik kreeg terug dat ik ook wel eens de app kan testen op mijn eigen mobiel in plaats van alleen via element inspecteren. Kaylee had dit bijvoorbeeld al geprobeerd en kwam erachter dat sommige content maar half te zien was door de fixed position van de navigatie. 
+
+Ik ben vervolgens gaan kijken op mijn eigen mobiel en zag dat er inderdaad voor kleinere formaat mobiel sommige content niet zichtbaar was. Ik heb dit opgelost door de main een margin-bottom te geven net zo hoog als de hoogte van de navigatiebar.
+
+Verder kwam ik erachter dat bij het aantikken van een formulier de pagina volledig inzoomt, elke keer dat je op een invoerveld klikt. Dit heb ik gefixt door code toe te voegen aan de head. Ook heb ik de navigatie items iets naar boven gesschoven zodat je er geen hinder is van de applebar onderaan het scherm.
+
+![Image](https://github.com/user-attachments/assets/5d4f143b-c080-41b6-a564-384970c20089)
+![Image](https://github.com/user-attachments/assets/d48632b9-fb9f-4e18-8cab-3bc1b3162937)
+
 ### Artiestenlijst
 Ik heb voor het maken van een lijst met artiesten een ul en li gebruikt, dit is semantisch de beste keuze omdat het letterlijk een lijst met gebruikers is. Artiesten kunnen ook een foto toevoegen, er wordt dus de naam en een foto van de tattoo artiest gegeven.
 
@@ -199,7 +209,7 @@ Ik ben bezig geweest met de opmaak van de postpage door het gebruik van flexbox 
 ![Image](https://github.com/user-attachments/assets/ceba7fa8-6c50-465f-9ded-73b0ca025ff3)
 ![Image](https://github.com/user-attachments/assets/8acb67f1-5862-4d27-b282-1fe1b341c4f3)
 
-### Feedback verwerken usertest
+### Evualueren
 Uit de usertests kwam vooral naar voren dat de logica van de indexpagina niet helemaal klopte. De zoekbalk, filter en -sorteerfunctie stonden verkeerd gepositioneerd. De vragenlijst carousel met voorkeuren heb ik uiteindelijk naar boven geschoven om de rest wat bij elkaar hoorde onder elkaar te hebben. Ook vond 1 van de gebruikers dat we de filter -en zoekbalkfunctie naast elkaar moesten zetten. 
 
 Andere feedback was dat de secundaire knoppen in het beginscherm niet goed leesbaar waren dus heb ik ze een fill meegegeven om de tekst beter zichtbaar te hebben, om consistentie te houden heb ik dat ook bij de rest van de secundaire buttons gedaan. Ten slotte was de wijzig gegevens knop iets te klein en leek meer op een link dan een knop. Dit heb ik op een knop laten lijken
