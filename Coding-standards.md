@@ -1,46 +1,94 @@
 ## Inhoudsopgave
-- [Algemeen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#algemeen)
-  - [Code taal](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#code-taal)
-  - [Rollenverdeling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#rollenverdeling)
-  - [Pull requests](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#pull-requests)
-  - [Taakverdeling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#taakverdeling)
-  - [Ziekte](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#ziekte)
-  - [Code fixen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#code-fixen)
-- [Frontend](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#frontend)
-  - [Bestandsstructuur](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#bestandsstructuur)
-  - [Afbeeldingen](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#afbeeldingen)
-  - [CSS structuur](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#css-structuur)
-  - [Semantiek](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#semantiek)
-  - [Stylesheets](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#stylesheets)
-  - [Consistentie](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#consistentie)
-  - [EJS en CSS](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#ejs-en-css)
-  - [JavaScript separatie](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#javascript-separatie)
-- [Backend](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#backend)
-  - [Server.js logica](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#serverjs-logica)
-  - [Commentaar](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#commentaar)
-  - [Versiebeheer](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#versiebeheer)
-  - [Constanten](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#constanten)
-  - [Routing](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#routing)
-  - [Error handling](https://chatgpt.com/c/67ea9474-ad1c-8004-bec1-fdf552534f58#error-handling)
+- [Algemeen](#algemeen)
+  - [Code Taal](#code-taal)
+  - [Rollenverdeling](#rollenverdeling)
+  - [Commit Berichten](#commit-berichten)
+  - [Code Reviews](#code-reviews)
+  - [Documentatie](#documentatie)
+  - [Pull Requests](#pull-requests)
+  - [Taakverdeling](#taakverdeling)
+  - [Ziekte](#ziekte)
+  - [Code Fixen](#code-fixen)
+- [Frontend](#frontend)
+  - [Bestandsstructuur](#bestandsstructuur)
+  - [Afbeeldingen](#afbeeldingen)
+  - [CSS Structuur](#css-structuur)
+  - [Semantiek](#semantiek)
+  - [Stylesheets](#stylesheets)
+  - [Consistentie](#consistentie)
+  - [EJS en CSS](#ejs-en-css)
+  - [JavaScript Separatie](#javascript-separatie)
+  - [Toegankelijkheid (Accessibility)](#toegankelijkheid-accessibility)
+  - [Responsief Design](#responsief-design)
+  - [Performance Optimalisatie](#performance-optimalisatie)
+- [Backend](#backend)
+  - [Server.js Logica](#serverjs-logica)
+  - [Commentaar](#commentaar)
+  - [Versiebeheer](#versiebeheer)
+  - [Constanten](#constanten)
+  - [Routing](#routing)
+  - [Error Handling](#error-handling)
+  - [Beveiliging](#beveiliging)
+  - [Logging](#logging)
+  - [Testen](#testen)
+  - [Dependency Management](#dependency-management)
+  - [Omgevingsvariabelen](#omgevingsvariabelen)
+
+---
 
 ## Algemeen
 
-### Code taal
+### Code Taal
 Alle code wordt in het Engels geschreven (ook de URL's), maar de inhoud van de website is in het Nederlands.
 
 **Voorbeeld:**
-```javascript
+```
+
 // Goede praktijk
 const getUser = async (req, res) => {
-  const user = await User.findById(req.params.id);
-  res.json(user);
+const user = await User.findById(req.params.id);
+res.json(user);
 };
+
 ```
 
 ### Rollenverdeling
 Backenders komen niet aan de CSS en frontenders komen niet aan de `server.js`.
 
-### Pull requests
+### Commit Berichten
+Zorg ervoor dat commit berichten helder en beschrijvend zijn. Gebruik een uniforme stijl.
+
+**Voorbeeld:**
+```
+
+feat: voeg functionaliteit X toe
+fix: corrigeer bug in module Y
+
+```
+
+### Code Reviews
+Implementeer verplichte code reviews voordat code wordt gemerged.
+
+### Documentatie
+Documenteer complexe code onderdelen en API's. Gebruik tools zoals JSDoc voor JavaScript om documentatie automatisch te genereren.
+
+**Voorbeeld:**
+```
+
+/**
+
+* Haalt een gebruiker op uit de database.
+* @param {Object} req - Request object.
+* @param {Object} res - Response object.
+*/
+const getUser = async (req, res) => {
+const user = await User.findById(req.params.id);
+res.json(user);
+};
+
+```
+
+### Pull Requests
 Pull requests mogen alleen gemerged worden naar de `dev` branch. Niemand werkt direct in `dev`.
 
 ### Taakverdeling
@@ -49,8 +97,10 @@ Iedereen krijgt zijn eigen taak om de voortgang te waarborgen. Dit wordt bijgeho
 ### Ziekte
 Ziek zijn betekent niet dat taken niet af moeten. Indien nodig, wordt een vervanger aangewezen om de impact op het team te minimaliseren.
 
-### Code fixen
+### Code Fixen
 Werkt de code niet? Er wordt iemand aangewezen om dit zo snel mogelijk op te lossen.
+
+---
 
 ## Frontend
 
@@ -59,12 +109,14 @@ Normale pagina's staan in de `views` map, onderdelen van de pagina komen in de `
 
 **Voorbeeld:**
 ```
+
 /views
-  index.ejs
-  about.ejs
-  /partials
-    header.ejs
-    footer.ejs
+index.ejs
+about.ejs
+/partials
+header.ejs
+footer.ejs
+
 ```
 
 ### Afbeeldingen
@@ -72,25 +124,26 @@ Lokale afbeeldingen worden geplaatst in mappen binnen de `static` map met een na
 
 **Voorbeeld:**
 ```
+
 /static
-  /images
-    logo.png
-    background.jpg
-  /icons
-    search.svg
-    menu.svg
+/images
+logo.png
+background.jpg
+
 ```
 
-### CSS structuur
+### CSS Structuur
 In de CSS worden comments gebruikt voor betere overdraagbaarheid en structuur.
 
 **Voorbeeld:**
-```css
+```
+
 /* Header styling */
 .header {
-  background-color: #333;
-  color: white;
+background-color: \#333;
+color: white;
 }
+
 ```
 
 ### Semantiek
@@ -99,88 +152,252 @@ Gebruik zoveel mogelijk classes en ID's om de code semantisch correct te houden.
 ### Stylesheets
 Alle stijlen moeten zoveel mogelijk in `style.css` staan. Alleen in overleg mag een extra CSS-bestand worden aangemaakt.
 
+**Voorbeeld:**
+```
+
+<link rel="stylesheet" href="/css/style.css">
+
+```
+
 ### Consistentie
 Voor consistente en leesbare code wordt een npm-package gebruikt.
 
 **Voorbeeld:**
-```json
+```
+
 {
-  "devDependencies": {
-    "prettier": "^2.7.1"
-  }
+"devDependencies": {
+"prettier": "^2.7.1"
 }
+}
+
 ```
 
 ### EJS en CSS
 Schrijf geen CSS in de EJS-bestanden.
 
 **Slechte praktijk:**
-```html
+```
+
 <style>
-  .header { background-color: blue; }
+.header { background-color: blue; }
 </style>
+
 ```
 
 **Goede praktijk:**
-```html
-<link rel="stylesheet" href="/css/style.css">
 ```
 
-### JavaScript separatie
+<link rel="stylesheet" href="/css/style.css">
+
+```
+
+### JavaScript Separatie
 JavaScript staat apart van de EJS-bestanden, tenzij dit niet anders kan.
 
 **Voorbeeld:**
-```html
-<!-- Goede praktijk -->
-<script src="/js/main.js"></script>
 ```
+
+<script src="/js/main.js"></script>
+
+```
+
+---
 
 ## Backend
 
-### Server.js logica
+### Server.js Logica
 In `server.js` staat alles op volgorde van logica binnen de website.
 
-### Commentaar
+**Voorbeeld:**
+```
+
+app.use(express.json());
+app.get('/users', getUsers);
+app.post('/users', createUser);
+
+```
+
+### Commentaar toevoegen aan code:
 Code wordt voorzien van comments voor betere overdraagbaarheid.
 
-**Voorbeeld:**
-```javascript
+**Voorbeeld:** 
+```
+
 // Haalt alle gebruikers op
-the app.get('/users', async (req, res) => {
-  const users = await User.find();
-  res.json(users);
-});
+app.get("/users", async(req,res)=>{...})
+
 ```
 
 ### Versiebeheer
-Gebruik altijd de nieuwste codeversie en spreek elkaar hierop aan als dit niet gebeurt.
+Houd een strikt versiebeheer aan met behulp van semantische versiebeheer (SemVer). Gebruik de indeling `MAJOR.MINOR.PATCH`:
+- **MAJOR**: Verhoog bij incompatibele wijzigingen.
+- **MINOR**: Verhoog bij toevoegingen die achterwaarts compatibel zijn.
+- **PATCH**: Verhoog bij achterwaarts compatibele bugfixes.
+
+**Voorbeeld:**
+```
+
+
+# Nieuwe feature toevoegen
+
+git checkout -b feature/new-feature
+git commit -m "feat: implement new feature"
+git push origin feature/new-feature
+
+```
+
+---
 
 ### Constanten
-Gebruik constanten voor het aanroepen van onderdelen in de code.
+Gebruik constanten om herbruikbare waarden centraal te definiëren. Dit verhoogt de leesbaarheid en voorkomt fouten door hardcoded waarden.
 
 **Voorbeeld:**
-```javascript
-const PORT = 3000;
-app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 ```
+
+const PORT = process.env.PORT || 3000;
+const API_BASE_URL = '/api/v1';
+
+app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
+
+```
+
+---
 
 ### Routing
-De routing is in het Engels en heeft een duidelijke eigen route. Is dit niet het geval? Dan moet de code worden samengevoegd onder een bestaande route.
+Gebruik Express Router voor modulariteit en onderhoudbaarheid van routes.
 
 **Voorbeeld:**
-```javascript
-app.get('/users', getUsers);
-app.get('/users/:id', getUserById);
 ```
 
-### Error handling
-Gebruik altijd error handling (`try/catch`) om fouten op te vangen en correct af te handelen.
+const express = require('express');
+const router = express.Router();
+
+router.get('/users', (req, res) => {
+res.send('List of users');
+});
+
+router.post('/users', (req, res) => {
+res.send('Create a user');
+});
+
+app.use('/api', router);
+
+```
+
+---
+
+### Error Handling
+Implementeer foutafhandeling met `try/catch` en gebruik middleware voor centrale foutafhandeling.
 
 **Voorbeeld:**
-```javascript
-try {
-  const data = await fetchData();
-} catch (error) {
-  console.error('Error fetching data', error);
+```
+
+app.use((err, req, res, next) => {
+console.error(err.stack);
+res.status(err.status || 500).json({ error: err.message });
+});
+
+// Custom error class
+class ApiError extends Error {
+constructor(statusCode, message) {
+super(message);
+this.statusCode = statusCode;
 }
+}
+
+```
+
+---
+
+### Beveiliging
+Gebruik beveiligingsmaatregelen zoals Helmet en invoervalidatie om kwetsbaarheden te voorkomen.
+
+**Voorbeeld:**
+```
+
+const helmet = require('helmet');
+app.use(helmet());
+
+```
+
+---
+
+### Logging
+Gebruik een logging library zoals Winston voor consistente foutregistratie.
+
+**Voorbeeld:**
+```
+
+const winston = require('winston');
+
+const logger = winston.createLogger({
+level: 'info',
+format: winston.format.json(),
+transports: [
+new winston.transports.Console(),
+new winston.transports.File({ filename: 'error.log', level: 'error' })
+]
+});
+
+logger.info('Application started');
+
+```
+
+---
+
+### Testen
+Schrijf tests met een framework zoals Jest om functionaliteit te valideren.
+
+**Voorbeeld (Jest):**
+```
+
+test('should add two numbers', () => {
+expect(1 + 2).toBe(3);
+});
+
+```
+
+---
+
+### Dependency Management
+Gebruik een package manager zoals npm of Yarn om dependencies te beheren en versies vast te leggen.
+
+**Voorbeeld (package.json):**
+```
+
+{
+"dependencies": {
+"express": "^4.17.1"
+},
+"devDependencies": {
+"jest": "^27.0.0"
+}
+}
+
+```
+
+---
+
+### Omgevingsvariabelen
+Gebruik een `.env` bestand voor configuratieparameters die variëren tussen omgevingen.
+
+**Voorbeeld (.env):**
+```
+
+PORT=3000
+DB_HOST=localhost
+DB_USER=root
+DB_PASS=password123
+
+```
+
+**In code gebruiken:**
+```
+
+require('dotenv').config();
+
+const PORT = process.env.PORT;
+console.log(`Server running on port ${PORT}`);
+
 ```
