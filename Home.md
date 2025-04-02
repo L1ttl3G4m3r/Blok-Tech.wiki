@@ -19,7 +19,7 @@
 ### Algemeen
 
 *   [x] Regelmatige code reviews inplannen (feedback lessen(soms online))
-*   [x] Documentatie bijwerken in de GitHub repository (README, etc.)
+*   [x] Documentatie bijwerken in de GitHub repository (README, etc.) (Kaylee)
 *   [x] Overlegmomenten plannen tussen frontend en backend developers (Elke vrijdag)
 
 ### Week 3
