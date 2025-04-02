@@ -16,14 +16,133 @@
 
 ## Project Voortgang
 
-### Priority
-- [ ] detailpagina met juiste knoppen (Tess)
-- [ ] Filter functie uitgeklapt stylen (Mick)
-- [ ] Profiel voor artiest frontend (margin onder button want anders zie je het niet) (Mick)
-- [ ] Styling carousel index (vergeet styling binnen carousel niet) (Mick)
-- [ ] routing detailpagina, profiel bezoeker, profiel artiest, collectie artiest en collectie bezoeker (Christian)
-- [ ] Backend collectie van artiest en bezoeker + like toevoegen (Christian)
+### Algemeen
 
+*   [x] Regelmatige code reviews inplannen (feedback lessen(soms online))
+*   [x] Documentatie bijwerken in de GitHub repository (README, etc.)
+*   [x] Overlegmomenten plannen tussen frontend en backend developers (Elke vrijdag)
+
+### Week 3
+
+#### Frontend (Tess & Mick)
+
+*   [x] Oriënteren op bestaande matching websites en functionaliteiten (Mick)
+*   [x] Gebruikersbelangen onderzoeken (wat verwachten gebruikers van een tattoo matching website?) (Tess)
+*   [x] Lo-fi wireframes maken voor de belangrijkste pagina's (homepage, zoekresultaten, profiel, etc.) (Tess uitwerken)
+*   [x] Style guide onderzoek (Mick)
+*   [x] Doelgroep specificeren (leeftijd, interesses, etc.) (Mick)
+
+#### Backend (Kaylee & Christian)
+
+*   [x] Technische analyse van de benodigde functionaliteiten (API's, database structuur, etc.)
+*   [x] Keuze maken voor de database (MongoDB) en framework (NodeJS)
+*   [x] Opzetten van de basisstructuur van de backend applicatie
+
+#### Algemeen (Frontend & Backend)
+
+*   [x] Job stories opstellen (als \[gebruiker], wil ik \[doel] zodat \[reden])
+*   [x] Begin Lo-fi wireframes maken
+
+### Week 4
+
+#### Frontend (Tess & Mick)
+
+*   [x] Visualisatie stijlblad verder uitwerken (kleuren, typografie, componenten) (Mick)
+*   [x] Componenten inventarisatie (welke herbruikbare componenten zijn er nodig?) (Mick)
+*   [x] Beginnen met het opzetten van de basisstructuur van de frontend (HTML, CSS, JavaScript) (Mick)
+
+#### Backend (Kaylee & Christian)
+
+*   [x] Samenwerking bepalen (welke componenten worden gedeeld, wie is verantwoordelijk voor wat?) (Kaylee)
+*   [x] Bestanden aanmaken in GitHub (project structuur, .gitignore, etc.) (Kaylee)
+*   [x] API onderzoek (Unsplash, Camera API - indien nodig, andere relevante API's) (Kaylee)
+*   [x] Database schema ontwerpen (Christian)
+
+#### Algemeen (Frontend & Backend)
+
+*   [x] Coding standards opstellen (ESLint, Prettier) (Tess & Kaylee)
+
+### Week 5
+
+#### Frontend (Tess & Mick)
+
+*   [x] Wireframes verder verbeelden (meer detail, interactie prototypen) (Mick)
+*   [x] Vragenlijst opstellen voor gebruikersfeedback over de wireframes (Tess)
+*   [x] Login en registratie pagina ontwikkelen (HTML, CSS, JavaScript) (Mick)
+*   [x] Implementatie van basis componenten starten (Mick)
+
+#### Backend (Kaylee & Christian)
+
+*   [x] Camera API integratie verder uitwerken (functionaliteit voor het uploaden van afbeeldingen) (Kaylee)
+*   [x] Login en registratie endpoints maken (Christian)
+*   [x] Authenticatie middleware implementeren (Kaylee)
+*   [x] Database connectie opzetten
+
+### Week 6
+
+#### Frontend (Tess & Mick)
+
+*   [x] Visualisatie op website verder toevoegen d.m.v. CSS en JavaScript
+*   [x] Beginnen met het integreren van de API endpoints voor login en registratie (Mick)
+
+#### Backend (Kaylee & Christian)
+
+*   [x] Prioriteiten op een rij zetten voor de verdere ontwikkeling (Kaylee)
+*   [x] Templating engine kiezen en integreren (bijv. Handlebars, EJS) (Christian)
+*   [x] Routes aanmaken voor de belangrijkste pagina's (homepage, zoekresultaten, profiel, etc.) (Christian)
+*   [x] Code opschonen en refactoren (Kaylee)
+
+#### Algemeen (Frontend & Backend)
+
+*   [x] Componenten testen en optimaliseren
+
+### Week 7
+
+#### Frontend (Tess & Mick)
+
+*   [x] Verder aan visualisatie werken (CSS, JavaScript)
+*   [x] Implementatie van de profielpagina (Mick)
+
+#### Backend (Kaylee & Christian)
+
+*   [x] MapBox API integreren (voor het tonen van tattoo shops in de buurt, indien relevant) (Kaylee)
+*   [x] Index pagina laten werken (resultaten tonen op basis van zoekopdracht) (Kaylee)
+*   [x] Functionaliteit ontwikkelen om posts (tattoo ontwerpen) aan te maken (Kaylee)
+*   [x] Profiel pagina endpoints maken (Christian)
+*   [x] User profile model definiëren (Chistian)
+
+### Week 8
+
+#### Frontend (Tess & Mick)
+
+*   [x] Frontend CSS toevoegen aan nieuwe componenten
+*   [x] Testen van de applicatie op verschillende browsers en devices (tess)
+*   [ ] Optimaliseren van de performance (Mick)
+
+#### Backend (Kaylee & Christian)
+
+*   [x] Vragenlijst en carousel data koppelen in de backend (Kaylee)
+*   [ ] Collectie (tattoo ontwerpen) werkende maken in de backend (CRUD functionaliteiten) (Christian)
+*   [x] API documentatie bijwerken (Swagger, Postman) (Kaylee)
+
+### Week 9
+
+#### Frontend (Tess & Mick)
+
+*   [x] Detailpagina's maken en uitwerken (met informatie over de tattoo, shop, etc.) (Tess)
+*   [x] Gebruikers feedback verwerken en design aanpassingen maken (Mick)
+
+#### Backend (Kaylee & Christian)
+
+*   [x] Profielfoto upload functionaliteit laten werken (Kaylee)
+*   [x] Code herstellen en optimaliseren (Kaylee)
+
+#### Algemeen (Frontend & Backend)
+
+*   [ ] Puntjes op de i zetten (bug fixes, usability improvements)
+*   [ ] Video van werkende code maken voor presentatie
+*   [ ] Design rationale schrijven (waarom bepaalde keuzes zijn gemaakt)
+*   [ ] Deployen van de applicatie
 
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
