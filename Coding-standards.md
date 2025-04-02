@@ -202,6 +202,66 @@ JavaScript staat apart van de EJS-bestanden, tenzij dit niet anders kan.
 
 ```
 
+### Toegankelijkheid (Accessibility)
+Houd rekening met de WCAG-richtlijnen (Web Content Accessibility Guidelines) om een toegankelijke website te maken. Zorg ervoor dat je website **waarneembaar**, **bedienbaar**, **begrijpelijk** en **robuust** is.
+
+**Best practices:**
+- Gebruik alternatieve tekst (alt-text) voor afbeeldingen zodat schermlezers de inhoud kunnen begrijpen.
+- Zorg dat alle functies toegankelijk zijn via toetsenbordnavigatie.
+- Gebruik een goed contrast tussen tekst en achtergrond voor leesbaarheid.
+- Voeg ondertiteling of transcripties toe aan media zoals video's en podcasts.
+
+**Voorbeeld:**
+```
+
+<img>
+<button aria-label="Open menu">Menu</button>
+
+```
+
+### Responsief Design
+Implementeer responsief design om de website optimaal te laten functioneren op verschillende apparaten en schermformaten.
+
+**Best practices:**
+- Gebruik CSS-media queries om stijlen aan te passen aan verschillende schermgroottes.
+- Pas flexibele grids en lay-outs toe met percentages in plaats van vaste pixels.
+- Gebruik moderne technieken zoals Flexbox en CSS Grid.
+
+**Voorbeeld:**
+```
+
+/* Mobile-first aanpak */
+@media (min-width: 768px) {
+.container {
+display: grid;
+grid-template-columns: 1fr 1fr;
+}
+}
+
+```
+
+### Performance Optimalisatie
+Optimaliseer de laadsnelheid van je website door gebruik te maken van Web Performance Optimization (WPO).
+
+**Best practices:**
+- Minimaliseer HTTP-verzoeken door bestanden samen te voegen.
+- Gebruik lazy loading voor afbeeldingen en niet-essentiële content.
+- Optimaliseer afbeeldingen door compressie en gebruik moderne formaten zoals WebP.
+
+**Voorbeeld:**
+```
+
+<img>
+```
+
+**Voorbeeld van een geoptimaliseerde serverconfiguratie:**
+```
+
+const compression = require('compression');
+app.use(compression()); // Zorgt voor kleinere bestanden bij verzending naar de browser
+
+```
+
 ---
 
 ## Backend
@@ -247,8 +307,6 @@ git push origin feature/new-feature
 
 ```
 
----
-
 ### Constanten
 Gebruik constanten om herbruikbare waarden centraal te definiëren. Dit verhoogt de leesbaarheid en voorkomt fouten door hardcoded waarden.
 
@@ -261,8 +319,6 @@ const API_BASE_URL = '/api/v1';
 app.listen(PORT, () => console.log(`Server running on port ${PORT}`));
 
 ```
-
----
 
 ### Routing
 Gebruik Express Router voor modulariteit en onderhoudbaarheid van routes.
@@ -285,8 +341,6 @@ app.use('/api', router);
 
 ```
 
----
-
 ### Error Handling
 Implementeer foutafhandeling met `try/catch` en gebruik middleware voor centrale foutafhandeling.
 
@@ -308,8 +362,6 @@ this.statusCode = statusCode;
 
 ```
 
----
-
 ### Beveiliging
 Gebruik beveiligingsmaatregelen zoals Helmet en invoervalidatie om kwetsbaarheden te voorkomen.
 
@@ -320,8 +372,6 @@ const helmet = require('helmet');
 app.use(helmet());
 
 ```
-
----
 
 ### Logging
 Gebruik een logging library zoals Winston voor consistente foutregistratie.
@@ -344,8 +394,6 @@ logger.info('Application started');
 
 ```
 
----
-
 ### Testen
 Schrijf tests met een framework zoals Jest om functionaliteit te valideren.
 
@@ -357,8 +405,6 @@ expect(1 + 2).toBe(3);
 });
 
 ```
-
----
 
 ### Dependency Management
 Gebruik een package manager zoals npm of Yarn om dependencies te beheren en versies vast te leggen.
@@ -376,8 +422,6 @@ Gebruik een package manager zoals npm of Yarn om dependencies te beheren en vers
 }
 
 ```
-
----
 
 ### Omgevingsvariabelen
 Gebruik een `.env` bestand voor configuratieparameters die variëren tussen omgevingen.
