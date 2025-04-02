@@ -22,29 +22,104 @@ Om deze concepten te oefenen, heb ik opdrachten uitgewerkt in Scrimba. Hier is d
 
 Daarnaast heb ik onderzoek gedaan naar RESTful API's en JSON-data. Dit is belangrijk omdat we API's gaan gebruiken voor data-uitwisseling in ons project.
 
+### Onderzoek naar RESTful API's
+
+Tijdens deze week heb ik onderzoek gedaan naar de basisprincipes van RESTful API's. Hierbij heb ik geleerd over endpoints, HTTP-methoden (GET, POST, PUT, DELETE) en hoe API's worden gebruikt om data te verzenden en ontvangen.
+
+#### Acties:
+1. **Theoretische kennis:** Ik heb artikelen gelezen over de geschiedenis en architectuur van RESTful API's.
+2. **Praktische toepassing:** Ik heb voorbeelden van API's onderzocht die in onze applicatie kunnen worden gebruikt, zoals Unsplash voor afbeeldingen.
+
+#### Resultaat:
+Ik heb een beter begrip van hoe API's werken en hoe ze kunnen worden geïntegreerd in onze applicatie.
+
+### Scrimba Oefeningen
+
+Ik heb verschillende oefeningen gedaan op Scrimba om mijn JavaScript-vaardigheden te verbeteren. Deze oefeningen waren gericht op DOM-manipulatie en event listeners.
+
+#### Acties:
+1. **DOM-manipulatie:** Ik heb geleerd hoe je HTML-elementen dynamisch kunt toevoegen, verwijderen en aanpassen.
+2. **Event listeners:** Ik heb geleerd hoe je interacties zoals klikken en typen kunt detecteren en verwerken.
+
+#### Resultaat:
+Mijn vaardigheden in JavaScript zijn verbeterd, wat essentieel is voor de verdere ontwikkeling van onze applicatie.
+
+### Resultaat Week 1
+
+Week 1 heeft mij geholpen om een solide basis te leggen in JavaScript en API's. Dit vormt een cruciale stap voor het ontwikkelen van onze applicatie in de komende weken.
+
 ---
 
 ## Week 2: Webserver Opzet en Backend Oriëntatie
 
 **Doel:** Een werkende webserver opzetten als basis voor het project.
 
-Ik ben begonnen met het opzetten van een webserver met Express.js, inclusief een gestandaardiseerde HTML-structuur, CSS-reset en basis JavaScript-functies voor DOM-manipulatie. Dit template zorgt voor consistentie binnen ons team.
+In week 2 ben ik begonnen met het opzetten van een webserver met Express.js. Dit omvatte het creëren van een gestandaardiseerde HTML-structuur, CSS-reset en basis JavaScript-functies voor DOM-manipulatie. Dit template zorgt voor consistentie binnen ons team.
 
 Daarnaast heb ik besloten om me te richten op backend-ontwikkeling vanwege mijn interesse in server-side logica en databases. Dit sluit ook aan bij mijn leerdoelen.
 
+### Webserver Opzet
+
+#### Acties:
+1. **Express.js Installatie:** Ik heb Express.js geïnstalleerd via npm om een webserver op te zetten.
+2. **HTML-structuur:** Een basis HTML-structuur is gemaakt met een header, main content area en footer.
+3. **CSS-reset:** Een CSS-reset is toegevoegd om standaard browserstijlen te verwijderen en consistentie te garanderen.
+4. **JavaScript-functies:** Basis JavaScript-functies zijn toegevoegd voor DOM-manipulatie en event listeners.
+
+#### Resultaat:
+Een werkende webserver is opgezet met een gestandaardiseerde structuur die gemakkelijk door het team kan worden uitgebreid.
+
+### Backend Oriëntatie
+
+#### Acties:
+1. **Backend Keuze:** Ik heb gekozen voor backend-ontwikkeling vanwege mijn interesse in server-side logica en databases.
+2. **Database Onderzoek:** Onderzoek naar geschikte databases voor ons project, zoals MongoDB.
+
+#### Resultaat:
+Een duidelijke richting is bepaald voor de backend van onze applicatie, wat essentieel is voor het opslaan en beheren van gebruikersdata.
+
+### Resultaat Week 2
+
+Week 2 heeft mij geholpen om een solide basis te leggen voor onze webserver en backend. Dit vormt een cruciale stap voor verdere ontwikkeling in de komende weken.
+
 ---
 
-## Week 3: Groepsvorming, Ideegeneratie en Job Stories
+## Week 3: Groepsvorming, Ideegeneratie en Job stories
 
-**Doel:** Gebruikersbehoeften identificeren en projectdoelen bepalen.
+**Doel:** Gebruikersbehoeften identificeren, projectdoelen bepalen en geschikte API's onderzoeken.
 
-In week 3 hebben we groepen gevormd en ideeën gegenereerd. De resultaten zijn vastgelegd in onze `README.md`. Vervolgens heb ik vijf job stories geschreven om de gebruikersbehoeften te specificeren:
+### Groepsvorming en Ideegeneratie
 
-1. **Levens inspiratie:** Suggesties gebaseerd op levensfase.
-2. **Onconventionele tattoo-plaatsing:** Unieke lichaamsplekken.
-3. **Geschikte artiest vinden:** Artiesten gespecialiseerd in bepaalde stijlen.
-4. **Betekenisvolle tattoo ontwerpen:** Persoonlijke verhalen vertalen naar ontwerpen.
-5. **Twijfels wegnemen:** Stijlen vergelijken om spijt te voorkomen.
+Tijdens week 3 zijn we gestart met het vormen van groepen en het genereren van ideeën voor ons project. De resultaten van deze sessie zijn gedocumenteerd in onze `README.md` file op GitHub. 
+
+#### Acties:
+1. **Groepsvorming:** Het team is samengesteld op basis van individuele vaardigheden en interesses.
+2. **Ideegeneratie:** Brainstormsessies waarbij we verschillende concepten hebben bedacht die aansluiten bij de behoeften van gebruikers.
+
+#### Resultaat:
+We hebben een duidelijk projectconcept vastgesteld dat zich richt op het bieden van tattoo-ideeën, het vinden van geschikte artiesten en het personaliseren van ontwerpen.
+
+### Job Stories
+
+Om de gebruikersbehoeften verder te specificeren, heb ik vijf job stories geschreven. Deze job stories helpen ons om de belangrijkste functionaliteiten van de applicatie te definiëren:
+
+1. **Levens inspiratie:** Wanneer ik een tattoo overweeg, wil ik op basis van mijn levensfase suggesties krijgen, zodat mijn tattoo niet alleen bij mijn smaak, maar ook bij mijn persoonlijke groei past.
+2. **Onconventionele tattoo-plaatsing:** Wanneer ik een unieke tattoo wil, wil ik suggesties krijgen voor minder gebruikelijke lichaamsplekken en hoe die het ontwerp beïnvloeden, zodat ik een opvallende en persoonlijke keuze kan maken.
+3. **Geschikte artiest vinden:** Wanneer ik een tattoo ontwerp heb dat ik mooi vind, wil ik kunnen zien welke tattoo-artiesten gespecialiseerd zijn in deze stijl, zodat ik de juiste persoon kan kiezen om mijn idee tot leven te brengen.
+4. **Betekenisvolle tattoo ontwerpen:** Wanneer ik een tattoo wil laten zetten met een persoonlijke betekenis, wil ik geholpen worden met het vertalen van mijn verhaal naar een passend ontwerp, zodat mijn tattoo echt iets voor mij betekent.
+5. **Twijfels wegnemen:** Wanneer ik moeite heb met het kiezen van een tattoo, wil ik verschillende stijlen en ideeën kunnen vergelijken, zodat ik zeker weet dat mijn keuze bij mij past en ik hier geen spijt van krijg.
+
+### Lo-fi Wireframes
+
+Om onze ideeën visueel te maken en te testen, heb ik drie lo-fi wireframes gemaakt in Figma:
+
+1. Homepage
+2. Zoekresultaten pagina
+3. Profielpagina
+
+Deze wireframes zijn besproken tijdens onze teammeeting op vrijdag.
+
+<img src="https://github.com/user-attachments/assets/456627d7-907b-4c14-9b0b-7e4813d4fe52" height="200">
 
 ---
 
@@ -132,8 +207,8 @@ Tijdens deze week ben ik begonnen met het onderzoeken van de mogelijkheden om ca
    - De benodigde code voor cameratoegang is toegevoegd aan de applicatie.
    - Ik heb getest of de camera-functionaliteit correct werkte op zowel desktop als mobiele apparaten.
 
-<img src="https://github.com/user-attachments/assets/1fd7d40a-8773-40de-8911-8b3150ae42c9" height="200">
-<img src="https://github.com/user-attachments/assets/0b2b9348-0865-4c1d-913c-5bffa21b162d" height="200">
+<img src="https://github.com/user-attachments/assets/1fd7d40a-8773-40de-8911-8b3150ae42c9" height="100">
+<img src="https://github.com/user-attachments/assets/0b2b9348-0865-4c1d-913c-5bffa21b162d" height="100">
 <img src="https://github.com/user-attachments/assets/2058899e-b7f9-4193-bd80-2d53d2dd93d5" height="200">
 
 #### Resultaat:
