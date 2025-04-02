@@ -1,7 +1,7 @@
 Welkom bij de Wiki pagina van Kaylee. Hierin beschrijf ik mijn vooruitgangen en iteraties voor het tattoo project. Bij vragen of onduidelijkheden, neem gerust contact op.
 
 Veel annotaties zijn gemaakt in Goodnotes. Hier de link: [Goodnotes](https://share.goodnotes.com/s/v0IIwUKun51bNXIygKV1sJ).
-Mocht de link niet werken, dan vind je aan het eind van dit document een link naar het complete pdf-bestand.
+Mocht de link niet werken, dan vind je hier de link naar het complete pdf-bestand: [Tech.pdf](https://github.com/user-attachments/files/19566778/Tech.pdf)
 
 ## Week 1: JavaScript Herhaling en API Introductie
 
