@@ -1,4 +1,4 @@
-# Oriënteren en conceptualiseren
+# 2 Oriënteren en conceptualiseren
 
 ## Fase 2 _Jobstories_
 
@@ -25,8 +25,12 @@
 * Ik heb de oefening voor het filteren van zoekfuncties gedaan, dit is een erg handige en makkelijke manier om zoekresultaten te filteren. We kunnen dit gebruiken voor het taggen van verschillende artiesten en het toevoegen van tags bij tatoos op een post.
 <img width="1680" alt="Image" src="https://github.com/user-attachments/assets/74d3af92-6f20-41c8-986d-9769960aca24"/>
 
-## Fase 2 _Visualisatie_
+### Oplossingen product 
+* Filteren en sorteren op stijl om iemand naar zijn/haar favoriete stijlen te laten zoeken
+* Opslaan in favorieten zodat je tattoo inspiratie kunt bewaren
+* 
 
+## Fase 2 _Visualisatie_
 
 ### Moodboard
 
@@ -55,7 +59,7 @@
 * Is het visuele onderzoek voldoende of moet er extra onderbouwing komen?
 * Hoe koppel je partials aan elkaar? index.ejs?
 
-## Fase 3 _Prototypen_
+# 3. prototypen
 
 ### Navigatie
 * Als eerst ben ik bezig geweest met de navigatie maken. Met als reden dat dit op zo'n beetje elke pagina terugkomt. Hier heb ik een partial voor gemaakt om het makkelijk te implementeren in de andere pagina's. Omdat onze navigatie onderaan staat moet deze in de footer worden geplaatst.
@@ -108,8 +112,6 @@ Vervolgens heb ik de sorteer feature gemaakt met simpele div's en een button in 
 * Registreren artiesten 
 * Profiel  
 
-## Week 6
-
 ### forms begin, login en registreer pagina
 Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href erg klein was om het in te drukken. Dit heb ik met padding groter gemaakt zodat de :focus ook even groot is als de button om te zorgen dat de gebruiker de knop makkelijker kan gebruiken. Uiteindelijk heb ik ervoor gekozen geen <button> te gebruiken omdat dit alleen maar een onnodig is en een ahref beter voor een focus state werkt. Ik heb uiteindelijk ook de forms wat semantischer neergezet zoals een heading, main en footer neerzetten.
 
@@ -123,15 +125,6 @@ Ik heb de beginpagina gestyled maar ik kwam hierbij tegen het punt dat de a href
 ![image](https://github.com/user-attachments/assets/d7da661c-c0a5-46cf-8d0c-8476d48baefe)
 ![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
 ![Image](https://github.com/user-attachments/assets/34db1bc1-342c-4887-aae2-d3efbe65711b)
-
-### Variabele titels
-Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Dit heb ik met dynamische titels gedaan in de head.ejs en door in de res.render een page title te zetten is het gelukt. Uiteindelijk ben ik iets verder gegaan door een config bestand te maken en een middelware toe te voegen die de naam van de url pakt. Zo heb ik in een config.js bestand de namen van de url gezet. Dit werkte alleen niet, dus ben ik uiteindelijk voor de manier gegaan om het los in de res.render te zetten
-
-**Gemaakte keuzes**
-* Config bestand laten zitten en per pagina routing een pageTitle toegevoegd
-
-![Image](https://github.com/user-attachments/assets/dbf24595-b6aa-49e6-a8b5-66c6564d22f6)
-![Image](https://github.com/user-attachments/assets/e6ab518d-8d90-40f0-9a06-8e89423f1e20)
 
 
 ### Artiestenlijst
@@ -156,19 +149,6 @@ Ik heb een animatie in de navigatie toegevoegd om te laten zien welke plek de ge
 ![Image](https://github.com/user-attachments/assets/97904e95-68bc-4802-a89d-73d48bcf6fb6)
 ![Image](https://github.com/user-attachments/assets/3563aa45-1059-45b5-8021-8bc8a5f2ce75)
 ![Image](https://github.com/user-attachments/assets/541c2036-db16-4454-b447-ac1d9957ffa9)
-
-## Week 7
-
-### Feedback op teamrol
-Ik had feedback gevraagd aan de groep op het gebied van de lay-out van de website. Ik kreeg terug dat ik ook wel eens de app kan testen op mijn eigen mobiel in plaats van alleen via element inspecteren. Kaylee had dit bijvoorbeeld al geprobeerd en kwam erachter dat sommige content maar half te zien was door de fixed position van de navigatie. 
-
-Ik ben vervolgens gaan kijken op mijn eigen mobiel en zag dat er inderdaad voor kleinere formaat mobiel sommige content niet zichtbaar was. Ik heb dit opgelost door de main een margin-bottom te geven net zo hoog als de hoogte van de navigatiebar.
-
-Verder kwam ik erachter dat bij het aantikken van een formulier de pagina volledig inzoomt, elke keer dat je op een invoerveld klikt. Dit heb ik gefixt door code toe te voegen aan de head. Ook heb ik de navigatie items iets naar boven gesschoven zodat je er geen hinder is van de applebar onderaan het scherm.
-
-![Image](https://github.com/user-attachments/assets/5d4f143b-c080-41b6-a564-384970c20089)
-![Image](https://github.com/user-attachments/assets/ee039baf-3327-4dd2-8ab8-8eae63272834)
-
 
 ### Profielfoto aanpassen (frontend)
 Ik heb een aantal divs gebruikt voor het maken van een avatar, waar je uiteindelijk aan de onderkant van het scherm je je camera kunt doen of een plaatje moet kunnen toevoegen. Dit menu wordt opengeklapt als je op de profielfoto klikt met een after state. Dit is voor de gebruiksvriendelijkheid.
@@ -211,7 +191,20 @@ Ik ben bezig geweest met de opmaak van de postpage door het gebruik van flexbox 
 ![Image](https://github.com/user-attachments/assets/ceba7fa8-6c50-465f-9ded-73b0ca025ff3)
 ![Image](https://github.com/user-attachments/assets/8acb67f1-5862-4d27-b282-1fe1b341c4f3)
 
-### Evualueren
+### Collection en -posttab 
+Je kunt foto's opslaan in je collectie, en je moet je eigen posts kunnen terugzien. Hier is de keuze gevallen om 2 tabs te gebruiken binnen de pagina. Zo kun je makkelijk switchen tussen je collectie en posts. 
+
+**Gemaakte keuzes**
+* Navigatie bovenin (zo wordt hoofdnavigatie niet gehinderd)
+* Rest van de pagina is de content
+* Selected state voor consistentie van app
+
+![Image](https://github.com/user-attachments/assets/5b80e6cd-3767-4a0d-907f-ea0a96559d06)
+![Image](https://github.com/user-attachments/assets/92bab2a6-3d5e-45f9-941c-3b9b0cfa9a98)
+
+# 4. Evalueren
+
+### Usertest met klasgenoten
 Uit de usertests kwam vooral naar voren dat de logica van de indexpagina niet helemaal klopte. De zoekbalk, filter en -sorteerfunctie stonden verkeerd gepositioneerd. De vragenlijst carousel met voorkeuren heb ik uiteindelijk naar boven geschoven om de rest wat bij elkaar hoorde onder elkaar te hebben. Ook vond 1 van de gebruikers dat we de filter -en zoekbalkfunctie naast elkaar moesten zetten. 
 
 Andere feedback was dat de secundaire knoppen in het beginscherm niet goed leesbaar waren dus heb ik ze een fill meegegeven om de tekst beter zichtbaar te hebben, om consistentie te houden heb ik dat ook bij de rest van de secundaire buttons gedaan. Ten slotte was de wijzig gegevens knop iets te klein en leek meer op een link dan een knop. Dit heb ik op een knop laten lijken
@@ -227,13 +220,24 @@ Andere feedback was dat de secundaire knoppen in het beginscherm niet goed leesb
 
 ![Image](https://github.com/user-attachments/assets/88c4c8d8-b0ce-4528-bd20-d009d79d7ae2)
 
-### Collection en -posttab 
-Je kunt foto's opslaan in je collectie, en je moet je eigen posts kunnen terugzien. Hier is de keuze gevallen om 2 tabs te gebruiken binnen de pagina. Zo kun je makkelijk switchen tussen je collectie en posts. 
+# 5 Samen ontwerpen
+
+### Feedback op teamrol
+Ik had feedback gevraagd aan de groep op het gebied van de lay-out van de website. Ik kreeg terug dat ik ook wel eens de app kan testen op mijn eigen mobiel in plaats van alleen via element inspecteren. Kaylee had dit bijvoorbeeld al geprobeerd en kwam erachter dat sommige content maar half te zien was door de fixed position van de navigatie. 
+
+Ik ben vervolgens gaan kijken op mijn eigen mobiel en zag dat er inderdaad voor kleinere formaat mobiel sommige content niet zichtbaar was. Ik heb dit opgelost door de main een margin-bottom te geven net zo hoog als de hoogte van de navigatiebar.
+
+Verder kwam ik erachter dat bij het aantikken van een formulier de pagina volledig inzoomt, elke keer dat je op een invoerveld klikt. Dit heb ik gefixt door code toe te voegen aan de head. Ook heb ik de navigatie items iets naar boven gesschoven zodat je er geen hinder is van de applebar onderaan het scherm.
+
+![Image](https://github.com/user-attachments/assets/5d4f143b-c080-41b6-a564-384970c20089)
+![Image](https://github.com/user-attachments/assets/ee039baf-3327-4dd2-8ab8-8eae63272834)
+
+### Variabele titels (hulp vragen)
+Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Dit heb ik met dynamische titels gedaan in de head.ejs en door in de res.render een page title te zetten is het gelukt. Uiteindelijk ben ik iets verder gegaan door een config bestand te maken en een middelware toe te voegen die de naam van de url pakt. Zo heb ik in een config.js bestand de namen van de url gezet. Dit werkte alleen niet, dus ben ik uiteindelijk voor de manier gegaan om het los in de res.render te zetten. Ik heb hierbij hulp gevraagd aan de docent, en ook aan teamgenoten die zeiden hoe het werkte.
 
 **Gemaakte keuzes**
-* Navigatie bovenin (zo wordt hoofdnavigatie niet gehinderd)
-* Rest van de pagina is de content
-* Selected state voor consistentie van app
+* Config bestand laten zitten en per pagina routing een pageTitle toegevoegd
 
-![Image](https://github.com/user-attachments/assets/5b80e6cd-3767-4a0d-907f-ea0a96559d06)
-![Image](https://github.com/user-attachments/assets/92bab2a6-3d5e-45f9-941c-3b9b0cfa9a98)
+![Image](https://github.com/user-attachments/assets/dbf24595-b6aa-49e6-a8b5-66c6564d22f6)
+![Image](https://github.com/user-attachments/assets/e6ab518d-8d90-40f0-9a06-8e89423f1e20)
+
