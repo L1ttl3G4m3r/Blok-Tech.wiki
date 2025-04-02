@@ -6,6 +6,7 @@
 5. [List of Requirements](#list-of-requirements)
 6. [Overzicht schema API's](#overzicht-schema-api's)
 7. [Feedback](#feedback)
+8. [Toekomstige Functionaliteiten](#toekomstige-functionaliteiten)
 
 
 ## Documentatie
@@ -305,10 +306,6 @@ Na het bepalen van het concept zijn wij aan de slag gegaan met **job stories**. 
 ### **Feedback moment 1:**
 Tijdens het eerste feedback moment hebben wij voornamelijk veel van ons concept en progressie uitgelegd. We hadden geen vragen die wij niet al beantwoord hebben gekregen in de les.
 
-### **Feedback moment 2:**
-Vragen:
-* .
-
 ### **Feedback Thinking Aloud:**
 Wij wilde een evaluatie ronde doen in de klas om zo makkelijk de laatste aanpassingen te maken en daardoor onze uiteindelijke prototype te kunnen verbeteren voor de deadline. Wij gebruiken de **Thinking Aloud** methode van CMDMethodes. De volgende vragen hebben we gesteld bij deze methode:
 
@@ -376,3 +373,63 @@ Filter- en zoekfunctionaliteit:
 
 
 <p align="right"><a href="#inhoudsopgave">Terug naar boven ⬆️</a></p>
+
+
+## Toekomstige Functionaliteiten
+
+In dit kopje beschrijven we de functionaliteiten die we graag aan de website hadden willen toevoegen als we meer tijd hadden gehad. Deze ideeën zijn gericht op het verbeteren van de gebruikerservaring, het uitbreiden van de mogelijkheden en het verhogen van de innovatie binnen het project.
+
+### AR API Integratie
+- **Doel**: Het mogelijk maken voor gebruikers om tattoos in real-time op hun huid te visualiseren met behulp van Augmented Reality (AR).
+- **Beschrijving**:
+  - Gebruikers kunnen een tattoo-ontwerp kiezen of uploaden en dit via hun camera op hun lichaam projecteren.
+  - Dit biedt een interactieve en meeslepende ervaring, vergelijkbaar met apps zoals InkHunter.
+- **Technologieën**:
+  - Frameworks zoals A-Frame, ARCore (voor Android), of ARKit (voor iOS) kunnen worden gebruikt voor implementatie.
+  - WebXR kan worden ingezet om AR direct in de browser te ondersteunen.
+- **Voordelen**:
+  - Gebruikers kunnen beter beslissen over hun tattoo-keuze.
+  - Het verhoogt de betrokkenheid en innovatie van de website.
+
+### Volledig Responsive Ontwerp
+- **Doel**: De website volledig optimaliseren voor alle apparaten, inclusief desktops, tablets en smartphones.
+- **Beschrijving**:
+  - Gebruik maken van CSS-frameworks zoals Bootstrap of Tailwind CSS om een responsief ontwerp te garanderen.
+  - Testen op verschillende schermformaten en resoluties om consistentie te waarborgen.
+- **Voordelen**:
+  - Een naadloze ervaring voor gebruikers op elk apparaat.
+  - Toegankelijkheid vergroten voor een breder publiek.
+
+### Geavanceerde Zoekfunctionaliteit
+- **Doel**: Het zoeken naar tattoos en artiesten verbeteren door geavanceerde filters toe te voegen.
+- **Beschrijving**:
+  - Filters voor stijlen, kleuren, grootte, locatie en artiesten.
+  - Een zoekbalk met real-time suggesties gebaseerd op ingevoerde trefwoorden.
+- **Voordelen**:
+  - Snellere en meer gepersonaliseerde zoekresultaten voor gebruikers.
+
+### Gebruikersprofielen met Aanbevelingen
+- **Doel**: Gebruikers een gepersonaliseerde ervaring bieden door voorkeuren en interesses op te slaan.
+- **Beschrijving**:
+  - Profielen waarin gebruikers hun favoriete ontwerpen kunnen opslaan.
+  - Aanbevelingen genereren op basis van eerdere interacties en voorkeuren.
+- **Voordelen**:
+  - Verhoogde personalisatie en betrokkenheid.
+
+### Social Sharing Functionaliteit
+- **Doel**: Gebruikers in staat stellen om ontwerpen of AR-previews te delen met vrienden via sociale media.
+- **Beschrijving**:
+  - Integratie van deelknoppen voor platforms zoals Instagram, Facebook en Twitter.
+  - Mogelijkheid om AR-previews als afbeeldingen of video's te exporteren.
+- **Voordelen**:
+  - Meer zichtbaarheid voor de website via sociale netwerken.
+
+### Beveiliging en Privacy Verbeteringen
+- **Doel**: De veiligheid van gebruikersgegevens waarborgen.
+- **Beschrijving**:
+  - Twee-factor-authenticatie (2FA) toevoegen aan het inlogproces.
+  - Encryptie toepassen op gevoelige gegevens zoals wachtwoorden en voorkeuren.
+- **Voordelen**:
+  - Gebruikersvertrouwen vergroten door verbeterde beveiliging.
+
+<p align="right"><a href="#home">Terug naar boven ⬆️</a></p>
