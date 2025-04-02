@@ -373,33 +373,64 @@ Toen dit volledig werkte, ben ik verder gegaan met het implementeren van zelfgem
 
 Eerst hadden we ook de optie om in de vragenlijst aan te geven waar je woont voor eventuele extra voorkeuren, maar dit heb ik eruit gehaald om tijd vrij te maken voor belangrijkere functionaliteiten.
 
-<!--De volgende code is niet gecheckt.-->
-Daarna was mijn taak om verder te gaan aan de profielfoto werkende krijgen en toen kwam ik er meteen achter dat de hele navigatie het niet deed. Er was enkele code uit de server.js dus deze heb ik van voorgaande versies terug gehaal zodat alles het weer deed. Daarna dus echt aan de slag gegaan met het koppelen van de foto op kunnen halen uit de database. Ik heb dus een aparte map aangemaakt lokaal waar alle foto's in komen te staan en deze worden aangesproken door mongodb en zo worden ze weergegeven in de browser. Ik heb dus ook express de foto aan de user gekoppeld zodat het bij volgende logins weer te zien is. Elke keer als je deze afbeelding wijzigt wordt de vorige afbeelding overschreven.
+## Week 9: Profielfoto Functionaliteit en Detailpagina's
+
+### Profielfoto Functionaliteit
+
+Na de les ben ik vrijdag begonnen met het werkend maken van de profielfoto-functionaliteit. Tijdens het implementeren kwam ik erachter dat de navigatie niet meer werkte. Dit bleek te komen doordat er code uit `server.js` was verwijderd. Ik heb een eerdere versie van `server.js` teruggehaald en de ontbrekende code hersteld, waardoor alles weer functioneerde.
 
 <img src="https://github.com/user-attachments/assets/f66acbf9-7646-4828-9a9c-06e401e7a0f6" height="200">
 <img src="https://github.com/user-attachments/assets/36181a9b-a631-44dc-999d-f2bc6af068ad" height="200">
 
+Daarna ben ik verder gegaan met het koppelen van profielfoto's aan gebruikers. Ik heb een lokale map aangemaakt waarin alle geüploade foto's worden opgeslagen. Deze foto's worden vervolgens aangesproken via MongoDB en weergegeven in de browser. Ik heb ervoor gezorgd dat elke profielfoto aan een specifieke gebruiker wordt gekoppeld, zodat deze zichtbaar blijft bij toekomstige logins. Bij het wijzigen van een profielfoto wordt de oude afbeelding overschreven.
 
-## Week 9
-In de les was het eerste wat ik ging doen meteen de index.ejs weer werkende maken aangezien de filter optie niet meer werkte door de aanpassingen van de frontender. Gelukkig was dit makkelijk aan te passen door een aantal functies extra te benoemen en de /search route in de /index route te zetten zodat ook de carousel tijdens het zoeken nogsteeds werkt.
+---
 
-Omdat ik even op Tess moest wachten voor het koppelen van de detailpagina aan de unsplash api ben ik even bezig gegaan aan het verbeteren van de coding standards. Deze was veel te uitgebreid een veel dingen die erin stonden waren niet van toepassing op ons omdat we keken naar hoe anderen dit hadden gedaan. Nu heb ik het aangepast naar wat voor ons relevant is en wat wij nou voor afspraken onderling ook hadden gemaakt.
+### Index.ejs Herstellen
 
-Daarna kon ik de api toevoegen aan de detailpagina's. We hebben een detailpagina voor het weergeven van de foto en een micro detail pagina voor extra informatie over de afbeelding. Dit heb ik eerst proberen te maken voor alle posts die gelinkt staan aan de database. Zo heb ik eigenlijk op dezelfde manier als bij de post.ejs dit ook aangepakt per onderdeel. En aan het einde heb je code die wel werkt voor de unsplash api, maar niet voor de zelfgemaakte posts.
+In de les ontdekte ik dat de filteroptie op `index.ejs` niet meer werkte door wijzigingen van de frontender. Ik heb dit opgelost door extra functies toe te voegen en de `/search` route in de `/index` route te integreren, zodat de carousel tijdens het zoeken blijft werken.
+
+---
+
+### Coding Standards Aanpassen
+
+Omdat ik even moest wachten op Tess voor het koppelen van de detailpagina aan de Unsplash API, heb ik gewerkt aan het verbeteren van onze coding standards. De originele versie was te uitgebreid en bevatte irrelevante onderdelen die we hadden overgenomen van andere projecten. Ik heb dit aangepast naar een kortere versie die specifiek gericht is op onze afspraken en werkwijze.
+
+---
+
+### Detailpagina's Implementeren
+
+Na het aanpassen van de coding standards kon ik verder met het toevoegen van de Unsplash API aan de detailpagina's. Er zijn twee soorten detailpagina's:
+1. **Foto Detailpagina:** Voor het weergeven van een afbeelding.
+2. **Micro Detailpagina:** Voor extra informatie over een afbeelding.
+
+Ik heb eerst gewerkt aan detailpagina's voor posts die gelinkt zijn aan de database. Dit heb ik op dezelfde manier aangepakt als bij `post.ejs`. De code werkt nu voor Unsplash API-posts, maar nog niet voor zelfgemaakte posts.
 
 <img src="https://github.com/user-attachments/assets/3b625806-d444-422c-9083-1db7d6823bc8" height="200">
 <img src="https://github.com/user-attachments/assets/098d86cc-e1db-41de-baf9-9bfb8415e1c7" height="200">
-
 <img src="https://github.com/user-attachments/assets/ce3a23c3-f702-4ed5-bd5e-9ec72d755806" height="200">
 <img src="https://github.com/user-attachments/assets/5ab6c948-1f92-45ff-bdb3-cd74f2f56f21" height="200">
 
-De volgende dag ben ik verder gegaan aan de detailpagina's voor de posts uit de database, aangezien daar meer in staat. Eerst hadden anderen mijn code gesloopt waardoor ik een half uur langer bezig ben geweest met alle code correct maken, waardoor ik weer verder kon. Dit zat hem in dat iemand uit ons team heeft bedacht om de script.js op te splitsen en de oude script.js te verwijderen waardoor mijn code niet meer werkte.
+De volgende dag ben ik verder gegaan met detailpagina's voor posts uit de database, omdat deze meer informatie bevatten. Helaas had iemand uit het team mijn code aangepast door `script.js` op te splitsen en de originele file te verwijderen, waardoor mijn code niet meer werkte. Dit heeft me een half uur extra gekost om alles te herstellen.
 
-Daarna ben ik wel aan de slag gegaan met voornamelijk de carousel werkende maken. Dit was nog vrij lastig omdat de gewone posts uit de unsplash api anders in elkaar steken dan de carousel item waar de posts in staan die mensen zelf toe kunnen voegen. Na veel wijzigingen in plannen zoals ga ik de code steeds apart aanspreken naar de database of stuur ik code mee per pagina ben ik erachter gekomen dat het meesturen met de pagina (url) het beste zou zijn aangezien je dan bij het aanklikken van de afbeelding meteen alle informatie ter beschikking hebt per pagina. Echter kreeg ik het niet voor elkaar om de afbeelding op dezelfde manier toe te spreken omdat dit in gevecht zat met de afbeeldingen die opgehaald worden via de unsplash api dus heb ik ervoor gekozen om de afbeeldingen apart van de informatie mee te geven. Zo blijft het systeem van de afbeeldingen hetzelfde en zal er alleen extra code bijkomen voor het verwerken van de informatie. Hierbij is het ook belangrijk om de juiste error handling toe te voegen, anders wil de pagina ook niet laden als je een unsplash afbeelding in wilt laden.
+---
 
-![image](https://github.com/user-attachments/assets/ef4d35b8-9389-49fa-8811-978fa67a5575)
-![image](https://github.com/user-attachments/assets/e08846e1-e12e-4aeb-83f0-1b93fea6dafc)
-![image](https://github.com/user-attachments/assets/4dbd685a-076f-48f2-899d-1bca68ab5e3d)
-![image](https://github.com/user-attachments/assets/8270c689-669a-46db-875f-c10539616ff1)
+### Carousel Functioneren voor Zelfgemaakte Posts
 
+Ik ben verder gegaan met het werkend maken van de carousel voor zelfgemaakte posts. Dit was lastig omdat posts uit de Unsplash API anders gestructureerd zijn dan zelfgemaakte posts in onze database. Na verschillende plannen te hebben overwogen (zoals aparte database-aanroepen per pagina), heb ik ervoor gekozen om gegevens mee te sturen via de URL bij het klikken op een afbeelding. Hierdoor is alle benodigde informatie direct beschikbaar per pagina.
 
+Omdat afbeeldingen uit Unsplash API conflicteerden met zelfgemaakte afbeeldingen, heb ik ervoor gekozen om afbeeldingen apart mee te geven van andere informatie. Dit voorkomt conflicten en houdt het systeem consistent. Extra error handling is toegevoegd om te voorkomen dat pagina's niet laden wanneer er problemen zijn met Unsplash-afbeeldingen.
+
+<img src="https://github.com/user-attachments/assets/ef4d35b8-9389-49fa-8811-978fa67a5575" height="200">
+<img src="https://github.com/user-attachments/assets/e08846e1-e12e-4aeb-83f0-1b93fea6dafc" height="200">
+<img src="https://github.com/user-attachments/assets/4dbd685a-076f-48f2-899d-1bca68ab5e3d" height="200">
+<img src="https://github.com/user-attachments/assets/8270c689-669a-46db-875f-c10539616ff1" height="200">
+
+---
+
+### Branches Pushen naar Dev
+
+Samen met het team hebben we branches gepusht naar `Dev`. We hebben afgesproken dat:
+1. Op donderdag iemand alle code controleert, comments verwijdert en coding standards toepast.
+2. Andere taken zoals video-opnames voor de eindoplevering en het controleren van wiki's en ReadMe worden uitgevoerd.
+3. Teamleden eventuele laatste verbeteringen aan hun design rationale afronden.
