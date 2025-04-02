@@ -36,7 +36,7 @@
 
 *   [x] Technische analyse van de benodigde functionaliteiten (API's, database structuur, etc.)
 *   [x] Keuze maken voor de database (MongoDB) en framework (NodeJS)
-*   [x] Opzetten van de basisstructuur van de backend applicatie
+*   [x] Opzetten van de basisstructuur van de backend applicatie (Christian)
 
 #### Algemeen (Frontend & Backend)
 
@@ -76,7 +76,7 @@
 *   [x] Camera API integratie verder uitwerken (functionaliteit voor het uploaden van afbeeldingen) (Kaylee)
 *   [x] Login en registratie endpoints maken (Christian)
 *   [x] Authenticatie middleware implementeren (Kaylee)
-*   [x] Database connectie opzetten
+*   [x] Database connectie opzetten (Christian)
 
 ### Week 6
 
