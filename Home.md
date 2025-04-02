@@ -135,7 +135,7 @@
 #### Backend (Kaylee & Christian)
 
 *   [x] Profielfoto upload functionaliteit laten werken (Kaylee)
-*   [x] Code herstellen en optimaliseren (Kaylee)
+*   [ ] Code herstellen en optimaliseren
 
 #### Algemeen (Frontend & Backend)
 
