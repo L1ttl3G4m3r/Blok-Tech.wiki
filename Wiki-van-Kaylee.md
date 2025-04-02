@@ -308,3 +308,18 @@ Samen met het team hebben we branches gepusht naar `Dev`. We hebben afgesproken 
 1. Op donderdag iemand alle code controleert, comments verwijdert en coding standards toepast.
 2. Andere taken zoals video-opnames voor eindoplevering en controle van wiki's en ReadMe worden uitgevoerd.
 3. Teamleden eventuele laatste verbeteringen aan hun design rationale afronden.
+
+---
+
+## Wat Had Ik Nog Meer Kunnen Doen?
+
+Als ik meer tijd had gehad, zou ik de volgende onderdelen hebben toegevoegd of verbeterd:
+
+1. **AR API Implementeren:**
+   - Het integreren van een Augmented Reality (AR) API zoals AR.js of WebXR om gebruikers een interactieve ervaring te bieden door virtuele objecten in hun echte omgeving te plaatsen.
+
+2. **Locatie Kopje Toevoegen aan Carousel:**
+   - Het toevoegen van een locatie-specifiek kopje in de carousel, gekoppeld aan locatiegegevens uit de vragenlijst, zodat gebruikers resultaten kunnen filteren op basis van hun regio.
+
+3. **Meer Informatie voor Micro Detailpagina's:**
+   - Het ophalen en weergeven van extra informatie zoals gebruikersnamen, uploaddata of andere relevante metadata op de micro detailpagina's voor een completere gebruikerservaring.
