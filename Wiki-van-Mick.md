@@ -133,15 +133,6 @@ Om een head.ejs compleet te maken moest ik variabele titels kunnen toevoegen. Di
 ![Image](https://github.com/user-attachments/assets/dbf24595-b6aa-49e6-a8b5-66c6564d22f6)
 ![Image](https://github.com/user-attachments/assets/e6ab518d-8d90-40f0-9a06-8e89423f1e20)
 
-### Feedback op teamrol
-Ik had feedback gevraagd aan de groep op het gebied van de lay-out van de website. Ik kreeg terug dat ik ook wel eens de app kan testen op mijn eigen mobiel in plaats van alleen via element inspecteren. Kaylee had dit bijvoorbeeld al geprobeerd en kwam erachter dat sommige content maar half te zien was door de fixed position van de navigatie. 
-
-Ik ben vervolgens gaan kijken op mijn eigen mobiel en zag dat er inderdaad voor kleinere formaat mobiel sommige content niet zichtbaar was. Ik heb dit opgelost door de main een margin-bottom te geven net zo hoog als de hoogte van de navigatiebar.
-
-Verder kwam ik erachter dat bij het aantikken van een formulier de pagina volledig inzoomt, elke keer dat je op een invoerveld klikt. Dit heb ik gefixt door code toe te voegen aan de head. Ook heb ik de navigatie items iets naar boven gesschoven zodat je er geen hinder is van de applebar onderaan het scherm.
-
-![Image](https://github.com/user-attachments/assets/5d4f143b-c080-41b6-a564-384970c20089)
-![Image](https://github.com/user-attachments/assets/ee039baf-3327-4dd2-8ab8-8eae63272834)
 
 ### Artiestenlijst
 Ik heb voor het maken van een lijst met artiesten een ul en li gebruikt, dit is semantisch de beste keuze omdat het letterlijk een lijst met gebruikers is. Artiesten kunnen ook een foto toevoegen, er wordt dus de naam en een foto van de tattoo artiest gegeven.
@@ -167,6 +158,17 @@ Ik heb een animatie in de navigatie toegevoegd om te laten zien welke plek de ge
 ![Image](https://github.com/user-attachments/assets/541c2036-db16-4454-b447-ac1d9957ffa9)
 
 ## Week 7
+
+### Feedback op teamrol
+Ik had feedback gevraagd aan de groep op het gebied van de lay-out van de website. Ik kreeg terug dat ik ook wel eens de app kan testen op mijn eigen mobiel in plaats van alleen via element inspecteren. Kaylee had dit bijvoorbeeld al geprobeerd en kwam erachter dat sommige content maar half te zien was door de fixed position van de navigatie. 
+
+Ik ben vervolgens gaan kijken op mijn eigen mobiel en zag dat er inderdaad voor kleinere formaat mobiel sommige content niet zichtbaar was. Ik heb dit opgelost door de main een margin-bottom te geven net zo hoog als de hoogte van de navigatiebar.
+
+Verder kwam ik erachter dat bij het aantikken van een formulier de pagina volledig inzoomt, elke keer dat je op een invoerveld klikt. Dit heb ik gefixt door code toe te voegen aan de head. Ook heb ik de navigatie items iets naar boven gesschoven zodat je er geen hinder is van de applebar onderaan het scherm.
+
+![Image](https://github.com/user-attachments/assets/5d4f143b-c080-41b6-a564-384970c20089)
+![Image](https://github.com/user-attachments/assets/ee039baf-3327-4dd2-8ab8-8eae63272834)
+
 
 ### Profielfoto aanpassen (frontend)
 Ik heb een aantal divs gebruikt voor het maken van een avatar, waar je uiteindelijk aan de onderkant van het scherm je je camera kunt doen of een plaatje moet kunnen toevoegen. Dit menu wordt opengeklapt als je op de profielfoto klikt met een after state. Dit is voor de gebruiksvriendelijkheid.
@@ -224,3 +226,14 @@ Andere feedback was dat de secundaire knoppen in het beginscherm niet goed leesb
 ![Image](https://github.com/user-attachments/assets/5d7166bf-0a58-4caa-9906-4aea4883d70f)
 
 ![Image](https://github.com/user-attachments/assets/88c4c8d8-b0ce-4528-bd20-d009d79d7ae2)
+
+### Collection en -posttab 
+Je kunt foto's opslaan in je collectie, en je moet je eigen posts kunnen terugzien. Hier is de keuze gevallen om 2 tabs te gebruiken binnen de pagina. Zo kun je makkelijk switchen tussen je collectie en posts. 
+
+**Gemaakte keuzes**
+* Navigatie bovenin (zo wordt hoofdnavigatie niet gehinderd)
+* Rest van de pagina is de content
+* Selected state voor consistentie van app
+
+![Image](https://github.com/user-attachments/assets/5b80e6cd-3767-4a0d-907f-ea0a96559d06)
+![Image](https://github.com/user-attachments/assets/92bab2a6-3d5e-45f9-941c-3b9b0cfa9a98)
