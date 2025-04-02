@@ -23,7 +23,6 @@
 - [ ] Styling carousel index (vergeet styling binnen carousel niet) (Mick)
 - [ ] routing detailpagina, profiel bezoeker, profiel artiest, collectie artiest en collectie bezoeker (Christian)
 - [ ] Backend collectie van artiest en bezoeker + like toevoegen (Christian)
-- [ ] api toevoegen aan database posts (Kaylee)
 
 
 
