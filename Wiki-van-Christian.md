@@ -1,5 +1,6 @@
 # wiki Christian
 
+Week 3
 ## Job stories Christian
 1. Wanneer ik een tattoo selecteer wil ik deze kunnen sturen naar anderen, zodat ik het kan delen met vrienden. 
 2. Wanneer ik bij mijn profiel kijk wil ik al mijn opgeslagen tattoos zien, zodat ik in 1 oogopslag alles zie wat ik heb geliked. 
@@ -22,7 +23,7 @@ mongodb toegevoegd
 
 
 
-## Week 2
+## Week 4
 log in pagina gemaakt
 ![image](https://github.com/user-attachments/assets/290d2ce3-8819-4b64-85d4-83df61f00726)
 
@@ -58,10 +59,6 @@ Wat vind de doelgroep?
 
 ik heb een aantal mensen gevraagd of ze apple sign in gebruiken en of ze het fijn vinden. De meeste antwoorden dat ze het zeker gebruiken omdat het heel makkelijk is en omdat het veilig is met de verificatie. Het overige deel zegt dat ze het niet gebruiken omdat het niet werkt met hun email.
 
-## week 3
-
- Opzetten van de basisstructuur van de backend applicatie (Christian)
-
 
 ## week 4
 Database schema ontwerpen (Christian)
@@ -71,8 +68,6 @@ Database schema ontwerpen (Christian)
 
 ## week 5
 Login en registratie endpoints maken (Christian)
-![image](https://github.com/user-attachments/assets/0432cbff-5d78-408c-a2a5-fc279b951743)
-![image](https://github.com/user-attachments/assets/4ba792e0-80c4-483d-b1c7-c803381bad36)
 
 
 Database connectie opzetten (Christian)
