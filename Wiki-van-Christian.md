@@ -1,6 +1,9 @@
 # wiki Christian
 
 Week 3
+deze week ben ik bezig geweest met het maken van job stories voor ons idee. omdat ik zelf tattoos heb denk ik dat mijn inbreng zeker van belang kan zijn omdat ik binnen onze doelgroep val. bij het bedenken van de job stories dacht ik vooral aan hoe ik het zelf zou willen. 
+
+
 ## Job stories Christian
 1. Wanneer ik een tattoo selecteer wil ik deze kunnen sturen naar anderen, zodat ik het kan delen met vrienden. 
 2. Wanneer ik bij mijn profiel kijk wil ik al mijn opgeslagen tattoos zien, zodat ik in 1 oogopslag alles zie wat ik heb geliked. 
@@ -11,7 +14,8 @@ Week 3
 ![image](https://github.com/user-attachments/assets/a8a0dac6-5a2e-410d-853f-d2c9024b8c46)
 
 
-
+ik heb deze week een mongodb database aangemaakt voor ons project en iedereen hieraan toegevoed. zodat we allemaal bij de verzamelde data kunnen. 
+ik heb de database toegevoegd in de serer.js en getest. ik heb de belangrijk gegevens als de URI in een .env bestand gezet.
 
 mongodb toegevoegd
 
