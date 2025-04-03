@@ -24,7 +24,7 @@ mongodb toegevoegd
 
 
 ## Week 4
-log in pagina gemaakt
+ik heb een log in paigna gemaakt met een form en deze geconnect met de database. de gebruiker krijgt alleen het volgende scherm als het emailadres en  encrypte wachtwoord overeen komt met het wachtwoord wat opgeslagen is in de database. als het klopt komt de gebruiker op klaar.ejs.
 ![image](https://github.com/user-attachments/assets/290d2ce3-8819-4b64-85d4-83df61f00726)
 
 code om inloggen mogelijk te maken
@@ -62,39 +62,33 @@ ik heb een aantal mensen gevraagd of ze apple sign in gebruiken en of ze het fij
 
 ## week 4
 Database schema ontwerpen (Christian)
+ik heb de database in mongodb ingericht in verschillende gebruikers. zo kunnen we onderscheid maken tussen users er artiesten om dat deze beide verschillende behoeftes hebben op onze app. de users kunnen plaatjes bekijken en in hun collectie stoppen en bij artiesten in hun collectie kijken. artiesten kunnen hun collectie vullen met tattoos die zij kunnen maken om zo in contact te komen met gebruikers die die tattoos willen laten zetten. 
 ![image](https://github.com/user-attachments/assets/fe4f8a51-a126-4d7e-9425-67c160fa3297)
 ![image](https://github.com/user-attachments/assets/ec100a58-f7fb-49b4-8815-398c3b43d12d)
 
 
 ## week 5
-Login en registratie endpoints maken (Christian)
-
-
-Database connectie opzetten (Christian)
+Database connectie opzetten en werkend maken. ik heb ervoor gezorgd dat de database de data van de form opslaat en dat deze ook weer opgehaald kan worden. 
 ![image](https://github.com/user-attachments/assets/71bbbb1e-32fc-4094-bbd1-ed1065880fac)
 ![image](https://github.com/user-attachments/assets/a2434619-c2e8-49c4-b00f-54a2dc4d44c5)
 
 
 ## week 6
-Routes aanmaken voor de belangrijkste pagina's (homepage, zoekresultaten, profiel, etc.) (Christian)
+Routes aanmaken voor de belangrijkste pagina's (homepage, zoekresultaten, profiel, etc.) Ik heb routes gemaakt voor pagina's die de Front-enders dachten nodig te hebben zodat zij deze alvast kunnen stylen en inrichten. 
 ![image](https://github.com/user-attachments/assets/a4f69a2a-9157-4024-b9dc-d0c16f57ef62)
 ![image](https://github.com/user-attachments/assets/937013e9-890a-4e11-950a-0bf5f677ff93)
 
-sessions
+sessions toevoegen. Ik heb sessions toegevoed om ingelogd te blijven in de website wat belangrijk is voor een aantal functionaliteiten. nu kan ik voor de users en artiesten persoonlijke collecties aanmaken die alleen voor hen zichtbaar zijn. 
 ![image](https://github.com/user-attachments/assets/0523f64f-bcf2-4655-b4e5-4ead496fbb67)
 ![image](https://github.com/user-attachments/assets/fd3bc730-2a70-4fd2-bc89-82cd684ca627)
 
 
 
 ## week 7
-Profiel pagina endpoints maken (Christian)
- User profile model definiëren (Chistian)
-
-
-## week 8
-collectie bezoekers
+collectie bezoekers. users kunnen nu foto's opslaan in hun collectie om ze later terug te zien. de users drukken op de knop en de imageurl wordt opgeslagen in mongodb onder userImages in de user collectie. daarna word op de collectie pagina de array van opgeslagen images van de users getoont.
 ![image](https://github.com/user-attachments/assets/27be03f5-64c9-475a-9b4a-0f617c82eb97)
 ![image](https://github.com/user-attachments/assets/5bf4e1a9-2e2d-48e7-bafa-709b80d72795)
+![image](https://github.com/user-attachments/assets/6b4776e2-d31a-4a8e-bfba-dbe1519bb08c)
 
 collectie artiest
 ![image](https://github.com/user-attachments/assets/007240d0-680a-44b1-9ee1-ee4c23452c82)
@@ -104,25 +98,26 @@ collectie knop js
 ![image](https://github.com/user-attachments/assets/e9c388a4-548e-4248-838a-069e59cda4db)
 
 
-detail id pagina
+## week 8
+detail id pagina. individuele pagina voor de tattoo foto's. 
 ![image](https://github.com/user-attachments/assets/9375534c-a527-4c89-ba66-b6828d2d5622)
 
-artist id pagina
+artist id pagina. op de pagina word de collectie van foto's van de artiest laten zien in een array. 
 ![image](https://github.com/user-attachments/assets/3153a7e3-da3c-4bbe-8887-68e457d00db8)
 ![image](https://github.com/user-attachments/assets/acdb8c8f-c760-4476-8c9b-753f5f5d0127)
+![image](https://github.com/user-attachments/assets/7437070e-2722-48de-8435-b694508b4f5c)
 
 
-
-
- Collectie (tattoo ontwerpen) werkende maken in de backend (CRUD functionaliteiten) (Christian)
 
 
 ## week 9
 code fixen
 
-eigen posts in jouw collectie
+eigen posts in jouw collectie. bekijk de posts die jij gemaakt heb in een in je collectie onder de tab "posts".
 ![image](https://github.com/user-attachments/assets/47f0cb0f-6524-48e1-becc-23b694a27d9b)
 ![image](https://github.com/user-attachments/assets/4e1ba7fe-e46a-4218-bfe1-42797a9b2cd6)
+![image](https://github.com/user-attachments/assets/5ef15109-7256-47f5-982c-7eab26075975)
+
 
 
 
