@@ -175,6 +175,9 @@ Als laatst kwam ik erachter dat ik niet required kan gebruiken om de eerste vraa
 
 <img width="758" alt="Schermafbeelding 2025-03-31 om 10 19 32" src="https://github.com/user-attachments/assets/205e7614-825c-4a36-b2f8-7eaeba7aa872" />
 
+### Eindresultaat
+<img width="352" alt="Schermafbeelding 2025-04-03 om 18 01 44" src="https://github.com/user-attachments/assets/5202fff7-23f4-4846-889d-d7b5ab6d1e35" />
+
 ## Detail-informatie scherm
 Voor de detailpagina ben ik eerst HTML gaan schrijven en heb met CSS dit gepositioneerd.
 Als tweede ben ik Javascript gaan schrijven voor het opslaan. Eerst had ik dit:
@@ -189,14 +192,27 @@ Als derde ben ik code gaan schrijven voor de deel-functie.
 
 <img width="347" alt="Schermafbeelding 2025-04-03 om 17 24 22" src="https://github.com/user-attachments/assets/17e1d1e5-8290-470e-b862-5259ddb8cde5" />
 
-In de CSS zeg ik dat de pop-up onderaan in het scherm staat - transform: translateY(100%);. Met translateY:(0); staat de pop-up uit het scherm.
- 
-In Javascript code heb ik gezegd dat als er op de openingsknop en sluitknop wordt geklikt dat dan .toonMenu wordt toegevoegd en verwijderd - classList.add en classList.remove.  uitgevoerd moeten worden, dus 
+In de CSS zeg ik dat de pop-up onderaan in het scherm staat - transform: translateY(100%);. Met translateY:(0); staat de pop-up uit het scherm. Hiermee heb ik deze Javascript geschreven zodat als er op de openingsknop en sluitknop wordt geklikt dat dan .toonMenu wordt toegevoegd en verwijderd - classList.add en classList.remove.
+
+<img width="444" alt="Schermafbeelding 2025-04-03 om 17 23 24" src="https://github.com/user-attachments/assets/3291da75-6429-41da-a89d-be12458903e2" />
+
+### Eindresultaat
+<img width="355" alt="Schermafbeelding 2025-04-03 om 17 59 54" src="https://github.com/user-attachments/assets/e0ea9ccc-699a-4bca-ae9a-8ff1b5bf8940" />
+<img width="357" alt="Schermafbeelding 2025-04-03 om 18 00 08" src="https://github.com/user-attachments/assets/fa684a62-f72b-4561-998d-674abafac87a" />
+<img width="350" alt="Schermafbeelding 2025-04-03 om 18 00 27" src="https://github.com/user-attachments/assets/026c4600-4ee5-43f9-9610-724a51572427" />
 
 ## Micro-informatie scherm
-<img width="398" alt="Schermafbeelding 2025-03-31 om 11 07 32" src="https://github.com/user-attachments/assets/88863115-54d6-477c-9296-a70eaaaf6194" />
+In het micro-informatie scherm hebben wij een aantal aanpassingen gemaakt. Zo hebben wij ervoor gekozen om de titel en maker te verwijderen en daarnaast nog de layout.
 
-..
+### Eindresultaat
+<img width="352" alt="Schermafbeelding 2025-04-03 om 18 00 42" src="https://github.com/user-attachments/assets/2a9e8c07-8ed8-4b7e-b52a-b308b9c77147" />
+
+
+# Week 7 
+In week 7 heb ik kleine veranderingen aan de code aangebracht - de layout verbeteren en classes in het engels schrijven.
+
+Op de Index pagina heb ik de carrousel aangepast, zodat het gebruikersvriendelijker is door te kunnen swipen en meer lijkt op de carrousel van de artiesten pagina.
+<img width="353" alt="Schermafbeelding 2025-04-03 om 18 06 48" src="https://github.com/user-attachments/assets/b029e1f3-961f-45dd-b859-30b20423c510" />
 
 
 
