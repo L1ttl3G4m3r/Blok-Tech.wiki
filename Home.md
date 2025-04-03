@@ -424,12 +424,9 @@ In dit kopje beschrijven we de functionaliteiten die we graag aan de website had
 - **Voordelen**:
   - Meer zichtbaarheid voor de website via sociale netwerken.
 
-### Beveiliging en Privacy Verbeteringen
-- **Doel**: De veiligheid van gebruikersgegevens waarborgen.
-- **Beschrijving**:
-  - Twee-factor-authenticatie (2FA) toevoegen aan het inlogproces.
-  - Encryptie toepassen op gevoelige gegevens zoals wachtwoorden en voorkeuren.
+### Profiel gegevens bewerken (backend)
+- **Doel**: Gegevens van je account kunnen bewerken
 - **Voordelen**:
-  - Gebruikersvertrouwen vergroten door verbeterde beveiliging.
+  - Gebruikers heeft de optie om gebruikersnaam, wachtwoord en e-mail aan te passen
 
 <p align="right"><a href="#home">Terug naar boven ⬆️</a></p>
