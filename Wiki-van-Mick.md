@@ -202,6 +202,11 @@ Je kunt foto's opslaan in je collectie, en je moet je eigen posts kunnen terugzi
 ![Image](https://github.com/user-attachments/assets/5b80e6cd-3767-4a0d-907f-ea0a96559d06)
 ![Image](https://github.com/user-attachments/assets/92bab2a6-3d5e-45f9-941c-3b9b0cfa9a98)
 
+** Reflectie ** 
+Doordat bijvoorbeeld de navigatie wel tekst onder het icoon heeft heb ik besloten om uiteindelijk dit ook toe te passen om consistentie te creëren binnen de app.
+
+<img width="378" alt="Image" src="https://github.com/user-attachments/assets/9130b6aa-c081-4162-88ce-2e22f8cbc3bc" />
+
 # 4. Evalueren
 
 ### Usertest met klasgenoten
